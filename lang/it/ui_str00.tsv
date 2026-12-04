@@ -1,0 +1,295 @@
+# Interfaccia, stringhe 300-790: nomi predefiniti di terreni e mostri (molti condivisi con gli scenari)
+787b27d0b3	Suolo di grotta
+da13c60d05	Erba
+49eddf9ea2	Parete di grotta
+c5d0fee476	Alte montagne
+06beda1f7f	Montagne
+e57f2a67f2	Colline
+de9b1be49d	Acqua
+1d8d0164d6	Isolotto
+bcac9932f0	Scoglio
+34214aaa54	Ponte
+b9a3fb9ac6	Lava
+f265571363	Cascata
+b55223c7bd	Portale magico
+7bdb09781a	Macerie
+bc15e0c811	Albero di grotta
+b4e93eccc1	Funghi
+60579a050b	Fossa/bordo combattimento
+53bcf9f013	Laghetto
+fb858d496a	Palude
+c692828166	Masso
+99f5ff6378	Albero
+d1e5a7d32f	Alberelli
+07ddc57646	Arbusto
+27782f85ca	Stalagmiti
+e70e123d4b	Piccole stalagmiti
+c4633c0967	Muro
+9fb34d9c99	Muro (porta segreta)
+b70526b2af	Muro con porta
+72ef8b6a82	Porta aperta
+a9b6f1206b	Saracinesca chiusa
+b3af8b4f0b	Saracinesca aperta
+756ba57b21	Muro con insegna
+f06c341893	Muro crepato
+24c57d78d1	Muro ammuffito
+c6069400d3	Muro con armi incrociate
+eef9b0d226	Muro con dipinto
+8cfdfb5c02	Muro con finestra
+e274f7c201	Muro di basalto
+abd57a5fef	Muro di basalto (porta segreta)
+2950bb2db7	Muro di basalto con porta
+4a71bb1aae	Muro di basalto, porta aperta
+947add7767	Muro di basalto, saracinesca chiusa
+cd1dff8153	Muro di basalto, saracinesca aperta
+40d1b8e87f	Muro di basalto con rune
+a8e141d134	Muro di basalto crepato
+96ce8da830	Muro di basalto ammuffito
+d21e67434b	Muro di basalto con finestra
+c2353a3605	Muro di mattoni crudi
+6af0ed3386	Muro di mattoni crudi (porta segreta)
+eebdab7007	Muro di mattoni crudi con porta
+40b26c4fc4	Muro di mattoni crudi, porta aperta
+14ea48ab7b	Muro di mattoni crudi, saracinesca chiusa
+895149088a	Muro di mattoni crudi, saracinesca aperta
+8742f5d044	Muro di mattoni crudi con insegna
+63ac888ba6	Muro di mattoni crudi crepato
+6f64a91523	Muro di mattoni crudi ammuffito
+fc3d4f2603	Muro di mattoni crudi con trofeo macabro
+3cc54f2cfa	Muro di mattoni crudi con finestra
+4e883667bd	Recinto di pietra
+7db82f7409	Pavimento
+e608a37d70	Pavimento con rune
+10ee1c42fe	Piedistallo
+5f9a85846f	Scrivania
+f4018045cf	Bancone
+6eb24343f6	Libro su piedistallo
+0f7bbd9159	Colonna
+6c89dc959d	Pianta in vaso
+237d114fd9	Statua
+0d88689cdf	Libreria
+db3107194a	Braciere
+5ca81dc343	Altare benevolo
+d8bfbca86c	Forziere
+9feb5376c5	Sedia
+1a706e2365	Letto
+a353afc8fa	Trono
+b7370ab6cf	Cassettone
+bdfc08d3e8	Tavola imbandita
+0424f6e702	Tavolo
+4836ea2067	Calderone
+0a208e15b6	Altare oscuro
+eba802a8f1	Tappeto
+f0537d9559	Incudine
+9ce9ab55d0	Pavimento piastrellato
+69eba08227	Piastrelle verdi
+6792b996ff	Statua vahnatai
+c7e07f6f0e	Giaciglio
+7d3ca220f9	Tappeto rotondo
+0870af63a0	Scrigno di cristallo
+3a0279bd33	Piedistallo con cristallo
+9254c4bba0	Teca
+0d2042952e	Piastrelle verdi con rune
+ac5cde5f06	Seggiolino delicato
+fe4c260c32	Tavolo di pietra
+5e948e3490	Buca del fuoco
+239ca5767a	Cassa
+718a7e8a58	Cadavere
+41439c173b	Mucchio di sporcizia
+32a57682e3	Falò
+42a7e4ce3c	Giaciglio
+8b3d8d665a	Insegna
+5d8fe08c07	Obelisco
+67c268a15e	Totem
+5d9c113b57	Paese
+9a06a5f05f	Torre
+5a85fde440	Edificio piccolo
+4271627f4f	Città
+c237674e2c	Caverna
+310f4fb80f	Fossa
+35a7d3325a	Strada
+e98420582c	Torcia sul muro
+4062f4ac75	Incontro speciale
+8c9b076444	Leva (a destra)
+05876aac0f	Leva (a sinistra)
+3d2a779998	Passerella
+85f88c62d1	Nastro trasportatore
+adb5811a42	Coltivazioni
+bf02e60e4d	Insegna sull'erba
+d2bc165084	Muro enorme
+4319aebb93	Cittadino
+6842c74c4d	Bambino
+3a679fbfd7	Mendicante
+6e66568583	Guardia
+e443046c7d	Soldato
+0a98b391c3	Capitano
+7881bf71d2	Campione
+10ea9277b9	Spadaccino
+9ca796c76a	Derviscio imperiale
+ab57870404	Brigante
+f75aedc160	Arciere
+04b4dfdea0	Arciere imperiale
+662068db9a	Accolito
+b45c5249d5	Sacerdote
+fa708e98c9	Sommo sacerdote
+29022130bb	Accolito malvagio
+1ab6aa6826	Sacerdote malvagio
+bc52a4f32b	Sommo sacerdote malvagio
+a0f4a9b4f4	Apprendista mago
+d14e0b7b71	Mago
+127a661b8e	Stregone
+ccb4e68de1	Mago dell'Ordine
+f4b9dd7d1e	Strega
+ac60fda709	Funzionario
+8940d66466	Assassino
+b0fa481855	Monaco
+ae3cf9ae98	Monaco pazzo
+42a2711c82	Goblin
+2db0e22f95	Combattente goblin
+a32aa63438	Nephil
+3356c95d75	Guerriero nephil
+362fa4f15b	Arciere nephil
+fdca66bdb6	Sciamano nephil
+3d47757c88	Capo nephil
+105bd2ca28	Orco
+dad8a33eee	Orco mago
+3aa4c093ce	Slith
+0eedf898e8	Guerriero slith
+4acd86187a	Sacerdote slith
+ebe0f466e0	Mago slith
+cce5a4a9ec	Sommo sacerdote slith
+12ff63d509	Arcimago slith
+fbb479943f	Capo slith
+6cdb235dca	Gigante delle grotte
+2ef8cca2d7	Sciamano gigante
+5970a21635	Capo dei giganti
+c82b9cf837	Gigante mutante
+4337ef337e	Scheletro
+17b2079aee	Scheletro di rubino
+490b32463c	Zombi
+bf44c9857b	Fantasma
+24caf6ba79	Ghoul
+768ad987d1	Ghast
+3551e6bdbc	Ghast rapido
+fe1e1fc935	Spirito
+a00696c4a2	Spettro
+b5b98ecb2d	Spettro oscuro
+729c85d6be	Vampiro
+e3596dcb95	Lich
+15045660d2	Hraithe
+9db8ccf113	Vahnavoi
+e623d2026c	Lucertola gigante
+50c9a987a7	Lucertola di fuoco
+c3c7a726d5	Lucertola di ghiaccio
+5baed0cc1a	Melma di grotta
+c44d09fe82	Melma di ghiaccio
+75bc3b4a59	Poltiglia viscosa
+95504b2420	Ratto di grotta
+9e3c3abb28	Ratto di vapore
+6d51464fe5	Ratto mung
+7032005b90	Barcollante
+acdf41b2a8	Pipistrello
+d6b1aa04a9	Drago
+5a205de467	Diavoletto
+7f9ec0ed23	Demone
+17c79168f1	Demone mung
+5af4085923	Haakai
+404cfcdc49	Hordling
+2cc193c739	Vahnatai
+2b0c13394c	Bambino vahnatai
+cbc3bb9454	Guerriero vahnatai
+ecb69a9cc5	Plasmatore vahnatai
+55f2a91319	Custode vahnatai
+99eb2e103b	Maestro di lama vahnatai
+3c223673ec	Signore vahnatai
+2602590405	Serpente
+503c1cf5ef	Aspide
+1b8ede0b9e	Osservatore
+1ee0b1b01d	Bestia occhio
+129c481ae1	Basilisco
+b956ed1b35	Ur-Basilisco
+09b6dfedc9	Statua vivente
+ba22377182	Anima di cristallo
+6eadf8d5a3	Lucertola
+cebe54c762	Gatto
+b866865be0	Cane
+5a1f26227a	Mucca di grotta
+33935f03e2	Mucca
+baaa18844b	Gallina
+02df9167bd	Pecora
+5b7c6cb414	Lupo
+ddcf9f867c	Mannaro
+7b9f56b445	Orso
+e61a98d76e	Ragno gigante
+dd28e04012	Ragno parlante
+a4ffb66735	Gremlin
+4dce537086	Ombra nera
+6809e8745e	Guardiano
+2da7136ed1	Guardia della rovina
+f4b48e2823	Funghi velenosi
+97389d1a0f	Ombra
+4fa6c71fa1	Deva
+b0484acd0b	Salamandra
+c1ac3a7c32	Drago di ghiaccio
+b80af89766	Budino di ghiaccio
+f171ad566a	Chitrach
+d31b610d68	Larva di chitrach
+6cbda5a9d7	Insetto nullo
+6d2e71dc8d	Lumaca gigante
+87b5104c94	Bestia delle spore
+d1fc168594	Rakshasa
+5e466f4ca8	Naga
+26de5f725a	Efreet
+6d25572e5a	Melma d'ambra
+cbcc574f12	Melma ocra
+a4e425b440	Melma smeraldo
+21ea1eb7c3	Melma malva
+6101417437	Melma aliena
+e1d2b8e64a	Scarafaggio
+af33fdca5f	Scarafaggio grosso
+1dd0578ff7	Scarafaggio gigante
+b89b4e941a	Scarafaggio mung
+0ee641eb5d	Scarafaggio guardiano
+6d30de22dc	Scarafaggione
+297fed1701	Troglodita
+ee8d7d7551	Guerriero troglodita
+4d317ecaa7	Sciamano troglodita
+04e209ce46	Khazi troglodita
+75f264ef69	Difensore troglodita
+a3f3ee639d	Signore troglodita
+098c54d8f0	Gigante delle colline
+699aea4615	Guerriero gigante
+e57d2ff628	Sciamano delle colline
+26ba89f0f3	Capo gigante
+84c565f31d	Golem di lame
+7c3dffdf33	Golem di fuoco
+11d3a8c51a	Golem di ghiaccio
+f77d511492	Golem ingioiellato
+419e78d9ea	Golem demoniaco
+8c71af1ac1	Cristallo del potere
+7e1459d113	Cristallo mentale
+8c9fa1c3a6	Bestia aliena
+11e389fd9e	Capobranco
+491a9d612f	Serpe oscura
+42c69a6b90	Driade
+98bacae379	Signore dei draghi
+d2b6b0b9c8	Verme spinoso
+82b9d70266	Ursag
+6ddfcec8ad	Gorgone
+c04888dcb0	Unicorno
+e23f4ab1f3	Zombi di melma
+1538fef47d	Melma mung
+66a4659fa3	Rentar-Ihrno
+d593763f45	Athron
+9074a703f6	Sulfras
+c13c1ef626	Erika
+96a4e90554	Chevyn
+a42eed5dcc	Solberg
+f908ae3cbf	Prazak
+e6e3af27bd	Khoth
+72e1db6715	Gunston
+6f90f10111	Carol
+674027e17b	Jordan
+2374b0c2b8	Elhioc
+6762f55047	Siobahn
+99683d47ea	Eurydice

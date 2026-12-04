@@ -1,0 +1,81 @@
+# Aiuto 7: la schermata di Nethergate
+e7a9caa692	Sezione 4 - La schermata di Nethergate:
+958e52d8b2	Quando avete cominciato una nuova partita o caricato una partita salvata, vedrete la schermata di Nethergate. È qui che passerete quasi tutto il tempo di gioco. Che emozione!
+857cca7dc5	La schermata di Nethergate è divisa in sette aree.
+8796ecc21d	Il nome:{0}{1} se i vostri amici vi arrivano alle spalle e chiedono: «Ehi! A che gioco stai giocando?», indicate questo e dite loro di andarsene. Siete occupati.
+ef1576f41f	L'area del terreno: {0}{1}probabilmente passerete quasi tutto il tempo a guardare qui. Vedete i vostri avventurieri. Begli omini, vero? Per muoverli fate clic sull'area del terreno nella direzione in cui volete che vadano. Potete anche muovervi con il tastierino numerico o con le frecce (di solito è molto più comodo che usare il mouse). Nell'area del terreno il nord è in alto a destra e l'est in basso a destra.
+db1171bde0	Se premete i pulsanti a freccia negli angoli dell'area del terreno, la visuale si sposta. Potete usarli per guardare o prendere di mira cose appena fuori vista.
+b039f05c94	Quando guardate, prendete di mira un incantesimo o un tiro o fate qualcos'altro che richiede di scegliere un bersaglio, sulle creature, gli oggetti o qualunque cosa possiate scegliere compaiono delle lettere. Per scegliere cosa guardare, con chi parlare o cosa disintegrare, premete la lettera corrispondente o fateci clic sopra.
+a9ff1f582e	L'area dei personaggi:{0}{1} mostra i ritratti dei membri del gruppo. Qui potete anche cambiarne l'ordine e guardarne le statistiche.
+e69f07c4f1	L'area dei personaggi
+087b03d617	Facendo clic in quest'area potete fare diverse cose utili.
+586828bdad	Il ritratto:{0}{1} quando fate clic sul ritratto di un personaggio, quel personaggio diventa attivo (potete farlo anche premendo da 1 a 6). Quando cercate di lanciare un incantesimo o di raccogliere oggetti, il personaggio attivo è il primo a provarci. Inoltre, quando lanciate un incantesimo su uno dei vostri personaggi, fate clic sul suo ritratto per sceglierlo come bersaglio.
+a4c13426c4	Scambia posto:{0}{1} per far scambiare di posto due personaggi, scegliete l'icona Scambia posto di uno e poi dell'altro. Il quinto e il sesto personaggio devono restare nello stesso posto nell'ordine del gruppo (quei posti sono per personaggi speciali che si uniscono al gruppo più avanti).
+b354635ae2	Schermata dei personaggi:{0}{1} scegliete il punto interrogativo per aprire la schermata dei personaggi. È una schermata importantissima: qui vedete le statistiche dei personaggi, vi addestrate e vedete tutti gli incantesimi, le ricette e gli oggetti speciali del gruppo. La schermata dei personaggi è descritta più avanti in dettaglio.
+5161a4135d	Barre della salute e dei punti magia:{0}{1} i due numeri sotto il ritratto del personaggio sono la sua salute attuale e i suoi punti magia. Più è lunga la barra a sinistra del numero, più punti vi restano.
+669966b703	Oro e cibo:{0}{1} in fondo a quest'area sono comodamente mostrati il numero di monete e di razioni di cibo che possedete.
+bb3773c9f7	Icona dell'aiuto: il piccolo pulsante metallico con il punto interrogativo apre sempre una finestra di aiuto.
+56515c37ca	Quando un personaggio subisce un effetto speciale (come veleno o malattia), accanto al suo ritratto compare un'icona. Per vedere tutte le condizioni possibili e le icone che le rappresentano, fate clic sull'icona dell'aiuto.
+aca660662a	L'area dell'equipaggiamento:{0}{1} in quest'area, decorata dal disegno di un Romano o di un Celta forte e robusto, vedete tutti gli oggetti equipaggiati (cioè che indossate o che sono pronti all'uso).
+b1ff6e4aa3	Per togliere un oggetto, fateci clic sopra. Passate il cursore su un oggetto per vederne la descrizione.
+76eb340628	L'area della lista degli oggetti:{0}{1} qui sono elencati tutti gli oggetti che non avete equipaggiato. Usate la barra di scorrimento per muovervi su e giù nella lista.
+58680377de	L'area della lista degli oggetti
+d7d7c6d9ab	Quando fate clic su un oggetto cercate di usarlo. Se è un oggetto da equipaggiare, compare nell'area dell'equipaggiamento (magari scambiandosi di posto con un oggetto dello stesso tipo che avevate già equipaggiato). Se è un oggetto da usare (come una pozione o una pergamena), lo usate.
+1a4a3fc8c9	Per dare un oggetto a qualcun altro, scegliete l'icona Dai e poi il ritratto del personaggio a cui darlo. Per posare un oggetto, scegliete l'icona Posa: potrebbe esservi chiesto dove metterlo. Infine, per una descrizione dettagliata dell'oggetto, scegliete l'icona Informazioni.
+7b241b7870	I pulsanti di gioco:{0}{1} in quest'area ci sono fino a nove pulsanti, e ognuno vi permette di fare qualcosa di molto importante. Passate il cursore su un pulsante per vedere cosa fa. Ogni pulsante ha una scorciatoia da tastiera. I pulsanti cambiano a seconda della modalità di gioco (all'aperto, in città o in combattimento). Ecco i vari pulsanti (con le modalità in cui si possono usare e cosa fanno):
+acbeee37c8	Guarda/Cerca/Usa (ogni modalità):{0}{1} quando premete questo pulsante, su tutto ciò che è interessante nella vista del terreno (mostri, forzieri, oggetti eccetera) compaiono delle lettere. Fate clic sulla lettera (o premetela) e nell'area del testo comparirà la descrizione di ciò che vedete.
+30c82e8ea1	Se guardate un contenitore (come un barile, una cassa, una scatola, una scrivania eccetera) mentre gli siete accanto, lo perquisite. A volte dentro troverete oggetti o cose speciali.
+fefa0508ca	Se guardate una porta mentre le siete accanto, la chiudete. Se siete accanto a un cartello, lo leggete.
+7d1b3fa5b3	Lancia magia (ogni modalità):{0}{1} il personaggio attivo cerca di lanciare un incantesimo. Ne saprete di più nel capitolo Lanciare incantesimi.
+d498146a19	Prepara pozione (in città):{0}{1} il personaggio attivo cerca di preparare una pozione. Ne saprete di più nel capitolo Cose da fare in città.
+1f6e8d89e8	Riposa (in città o all'aperto):{0}{1} vi fermate un po' a riposare. Se non ci sono mostri ostili in vista, il tempo passa e recuperate un po' di salute e di punti magia.
+85e1d7136b	Attenzione: se lo fate troppo spesso in una zona ostile, i mostri approfitteranno spesso dell'attesa per radunarsi e tendervi un agguato quando ripartite.
+e78ebe4a0a	Mappa (in città o all'aperto):{0}{1} prendete sempre nota di ciò che vi circonda e lo memorizzate. Quando premete questo pulsante compare una mappa del terreno vicino. Sulla mappa il nord è in alto; nell'area del terreno il nord è in alto a destra.
+e20555f016	Aspetta un turno (ogni modalità): in combattimento questo personaggio aspetta ad agire fino alla fine del round, dopo che tutti i nemici hanno fatto le loro mosse. In ogni altro momento quest'azione fa solo passare un po' di tempo.
+394e3eb2d3	A volte i personaggi restano avvolti dalle ragnatele, che ne ostacolano le azioni. Quando aspettate, un po' di ragnatele vengono tolte.
+2245984435	Parla (in città):{0}{1} cercate di parlare con qualcuno nei paraggi. Ne saprete di più nel capitolo Cose da fare in città.
+b4b4c9cb1a	Raccogli (in città o in combattimento):{0}{1} cercate di raccogliere degli oggetti vicini. Se ci sono mostri ostili nei paraggi potete raccogliere solo gli oggetti a portata di mano. Se non c'è nessun nemico in vista potete raccogliere qualunque oggetto entro quattro caselle.
+b3c701b18d	Per raccogliere un oggetto fateci clic sopra nella finestra per raccogliere. Per far raccogliere gli oggetti a un altro personaggio, scegliete il suo ritratto in quella finestra (o premete da 1 a 6).
+7679aa9589	Alcuni oggetti sono segnati con NY («non è vostro»). Sono oggetti che non vi appartengono e che il proprietario vuole tenersi. Se raccogliete un oggetto non vostro mentre qualcuno vi vede, la città diventerà ostile.
+4fcdd39f1e	Inizia lo scontro (in città):{0}{1} sguainate le armi e attaccate! Passate in modalità di combattimento. Ne saprete di più nel capitolo Picchiare la gente.
+82d5ce2d4e	Para (in combattimento):{0}{1} termina il turno del personaggio attuale, che riceverà un bonus in difesa quando i mostri attaccheranno più avanti nel round. Più punti azione vi restano, più alto è il bonus.
+b33d865a02	Uno/Tutto il gruppo (in combattimento):{0}{1} quando premete questo pulsante, il personaggio attivo diventa l'unico che fa qualcosa. Tutti gli altri salteranno automaticamente il turno finché non premete di nuovo il pulsante.
+5f3dddba26	Tiro a distanza (in combattimento):{0}{1} se avete equipaggiato un'arma da lancio (come una fionda o un giavellotto), premendo questo pulsante vi verrà chiesto di scegliere un bersaglio a cui tirare o lanciare.
+861800fb1a	Combattimento automatico (in combattimento):{0}{1} è una comoda funzione che fa risparmiare tempo. Se siete in uno scontro che siete abbastanza forti da vincere facilmente, premete questo pulsante e il gruppo si metterà subito a fare a pezzi i nemici senza bisogno di vostri comandi.
+c6c13f075d	Il gruppo esce dal combattimento automatico quando uno dei personaggi è gravemente ferito, quando non ci sono più nemici in vista o quando fate clic in un punto qualsiasi della schermata di gioco. Nel combattimento automatico i personaggi di solito usano solo attacchi in mischia (niente incantesimi o tiri).
+d652b4005c	Fine scontro (in combattimento): in città cercate di ricomporre il gruppo e di rinfoderare le armi. In città potete uscire dal combattimento solo quando tutti i personaggi sono entro 5 caselle dal capofila e c'è spazio per mettersi in fila.
+a536250905	All'aperto cercate di lasciare il campo di battaglia in cui vi trovate. Potete farlo solo quando tutti i nemici sono morti.
+5da012620c	L'area del testo: nell'area del testo, nell'angolo in basso a destra della schermata, compare il resoconto continuo di tutto ciò che vi succede.
+492cb8e0c9	I menu di Nethergate
+aaae521cbe	Oltre alla panoplia di pulsanti, interruttori e levette della finestra di Nethergate, in cima allo schermo c'è una barra dei menu con ogni sorta di altre opzioni.
+91a1da54ab	Il menu File
+bc02f8643c	Apri - Apre una partita salvata in precedenza. Verrete trasportati all'istante dove eravate nel gioco quando avete salvato l'ultima volta.
+79019a3840	Salva - Salva sul disco rigido la vostra situazione e la vostra posizione nel gioco. Questo comando scrive automaticamente i progressi sopra l'ultimo salvataggio che avete aperto.
+9eac2acf0f	Salva con nome - Salva sul disco rigido la vostra situazione e la vostra posizione nel gioco in un nuovo file. Vi verrà chiesto il nome del nuovo salvataggio. Vi consigliamo vivamente di tenere diversi salvataggi, ognuno a un punto diverso dell'avventura: così, se restate bloccati, potrete sempre tornare a un punto precedente.
+7a7dbc1179	Menu principale - Vi riporta alla schermata iniziale, dove potete creare un nuovo gruppo o usare l'editor dei personaggi.
+3d5440aa13	Preferenze - Vi permette di cambiare diverse impostazioni che stabiliscono come funziona il gioco. Queste sono le opzioni della finestra delle preferenze:
+7a28181d8b	Impostazioni delle preferenze
+bb58d0bf77	Difficoltà - Va da facile a molto difficile. Stabilisce quanto sono potenti i mostri e quanto è facile per voi colpire in combattimento. Se vi capita di morire spesso, non abbiate paura di passare a Easy.
+0d4a052287	Velocità di gioco - Con le velocità più alte spariscono certi effetti speciali che fanno perdere tempo e cambia la durata delle pause nel gioco.
+b46fc6eb67	Play Special Effects (effetti speciali) - Se Nethergate è molto lento sul vostro computer, disattivate gli effetti speciali per rendere tutto più scattante. Sui computer più vecchi, comunque, Nethergate potrebbe restare sempre un po' lento.
+12691bf777	Play Sounds (suoni) - Attiva e disattiva gli effetti sonori.
+9f395c9d75	Put Game Area in Center (area di gioco al centro) - Di solito l'area di gioco di Nethergate sta al centro del monitor. Sui monitor grandi potreste voler disattivare questa opzione: allora l'area di gioco si sposterà nell'angolo in alto a sinistra dello schermo.
+792bb0b335	Give Tip Of Day (consiglio del giorno) - Attiva e disattiva la finestra del consiglio del giorno che compare all'inizio della partita.
+c36b83d2a4	Show Instant Help (aiuto immediato) - Attiva e disattiva le finestre di aiuto immediato che compaiono ogni tanto.
+f9576e9f72	Reset Instant Help - Premetelo per far ricomparire tutte le finestre di aiuto immediato, nel caso abbiate bisogno di un ripasso su come fare le cose.
+00572c6391	Il menu Opzioni
+6a9a452ba2	Scegli un nuovo aspetto - Scegliete una nuova icona e un nuovo ritratto per il personaggio.
+d08c0c138d	Scegli un nuovo nome - Scegliete un nuovo nome per il personaggio.
+c97f4161ca	Crea un nuovo personaggio - Se c'è un posto vuoto tra i primi quattro, potete riempirlo con un nuovo personaggio. Per farlo, scegliete questa opzione mentre siete nella città di partenza (il Forte della Valle dell'Ombra o Nethergate). Potrete personalizzare le abilità del nuovo personaggio; quando avete finito, usate Scegli un nuovo aspetto e Scegli un nuovo nome per stabilirne nome e aspetto.
+83d0922b45	Elimina un personaggio - Vi permette di eliminare il personaggio attivo. Che tristezza.
+90254dd4ad	Vedi le note d'avventura - Quando premete il pulsante Record in una finestra di incontro speciale o mentre parlate, prendete nota di ciò che vi è stato appena detto. In questa finestra potete scorrere queste note. Potete ricordare solo un certo numero di cose, quindi premete il tasto Canc per dimenticare ciò che non vi serve più.
+4da4e19f99	Vedi le statistiche del gruppo - Mostra nell'area del testo il conto di quante cose avete ucciso, quanti punti esperienza avete guadagnato e così via.
+885c0c44c8	Il menu Aiuto
+c487db5808	Questo menu apre diverse schermate, ognuna con qualche informazione utile. Una guida comoda per chi non ha questo manuale.
+37ca4b75eb	Il menu Azioni
+225505e9df	Usa il pronto soccorso - Il personaggio con il Primo soccorso più alto cerca di curare il personaggio attivo (scegliete il personaggio attivo facendo clic sul suo ritratto o premendo da 1 a 6).
+a961e7e296	Riposa/Attendi a lungo - Funziona come il pulsante Riposa (vedi I pulsanti di gioco, in questo capitolo).
+cf6c74d10d	Chiama una bestia - Il personaggio attivo cerca di evocare una bestia selvatica in vostro aiuto (funziona solo se ha il vantaggio Signore delle bestie).
+88d2c77511	Chiama il famiglio fatato - Il personaggio attivo cerca di evocare un folletto in vostro aiuto (funziona solo se ha il vantaggio Fata familiare).
+3febfb9a3a	Avvia il combattimento automatico - Funziona come il pulsante del combattimento automatico (vedi I pulsanti di gioco, in questo capitolo).
+b332e80798	Mostra la posizione del gruppo - Scrive nell'area del testo le coordinate dei personaggi, nella forma X-Y. X va da ovest a est, Y da nord a sud, e l'angolo nordovest della zona attuale è X = 0, Y = 0.

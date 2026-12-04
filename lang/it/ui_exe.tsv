@@ -1,0 +1,913 @@
+# Stringhe dell'eseguibile (messaggi, pulsanti, schermate). Righe dei messaggi brevi: il riquadro dei testi è stretto.
+# Non tradotte di proposito: i nomi propri dei personaggi già pronti.
+b8db515e7a	Guarda
+f8e45b2be2	Nord
+e7c99f5a4b	Nordest
+9bb58b2d1b	Est
+e7efad5d1c	Sudest
+6ace449732	Sud
+987c899c5d	Sudovest
+dd322f2dc7	Ovest
+17fed8bd7e	Nordovest
+4f784a0394	Guarda/Cerca/Usa (l)
+772fe82cfd	Lancia magia (c)
+6e2f079973	Prepara pozione (a)
+8e20b88166	Riposa (r)
+a0c2fcfac4	Mappa (m)
+97f73241ec	Aspetta un turno (w)
+ee171b63ea	Parla (t)
+2176a950e1	Raccogli (g)
+7540a07049	Inizia lo scontro (f)
+b4be9b0c3c	Para (p)
+5f01774c89	Uno/Tutto il gruppo (o)
+6be03250b9	Tiro a distanza (m)
+4f7b85d7c2	Combatt. autom. (Ctrl-a)
+1851984d56	Fine scontro (e)
+fcc73c2674	Fine combatt. automatico.
+6f82d7c9ac	Fine scontro.
+2191dd4077	Tutti dormono o sono paralizzati.
+3b24e747c7	Non si cerca durante uno scontro.
+f072e7a38c	Parla: Non sembra avere
+2844bb4e47	voglia di parlarti.
+a341efcdde	Annullato.
+baa6ce618c	Immergi l'oggetto nella vasca.
+7c3e976cfe	Brilla per un attimo!
+385b9f1515	È troppo pesante.
+2446d35c14	Il bersaglio deve essere qui e vivo.
+f38bcf00b8	Il bersaglio deve essere qui e morto.
+99928013c2	Pronto soccorso: non sui morti.
+a7097975a3	Non puoi dare a un personaggio morto.
+fbf95ed8b0	Un morto non può farlo.
+3b613af838	attivo ora.
+0e4b302dba	Dare oggetto: annullato.
+c127d5f1bf	Non si può cambiare durante uno scontro.
+bf1d7c64b3	Ora fa acquisti: %s
+1f430d115f	Ora attivo: %s
+94d587b3df	Nessun personaggio in questo posto.
+0de19a4072	Questo personaggio deve restare qui.
+748da890ea	Scambio posti: prima finisci
+3e2536ca76	quello che fai.
+466855f14f	Scambio posti: impossibile
+86b9f5c107	in combattimento.
+8ea0d60ac8	Prima finisci quello che fai.
+22822fb4d2	Questo personaggio non è attivo.
+04709b3e59	Questo oggetto è maledetto.
+7288429e01	Posa: annullato.
+4fde0641c9	Posa oggetto: clic dove posarlo.
+0c3dcb466b	Dai oggetto: clic sul PG a cui darlo,
+980456eda4	o premi da '1' a '6'.
+bf05a835ad	Identifica: non hai abbastanza oro.
+759186cdd7	L'oggetto è identificato.
+e046e3be5c	Vendi l'oggetto.
+2724abb5ac	Guarda: annullato.
+7b989e54da	Guarda: scegli un punto. Ctrl+
+fbfa713bac	clic per guardare più volte.
+bec4cd50f5	Premi Esc per annullare.
+20fc6c21e3	Guarda: niente di insolito qui.
+d4386acd66	Lancia magia: annullato.
+036e57583a	Riposo: qualcuno è avvelenato.
+42e694e839	Riposo: qualcuno è coperto di acido.
+0cb8787d42	Riposo: cibo insufficiente.
+09283764b2	Riposo: mostro troppo vicino.
+4db973ca45	Riposo: qui è pericoloso.
+8c17b9425b	Riposo...
+82eb9c4b7d	Mostri vicini.
+6f676cc7c1	Riposo riuscito.
+7317b022ef	si pulisce.
+206de2960a	Riposo: non hai abbastanza tempo
+6032a6a665	per riposare qui al sicuro.
+f14b24b9e7	Lunga attesa: mostro in vista.
+99ec15b8a7	Lunga attesa...
+a442f98712	Attesa interrotta.
+ad7d78bb66	Mostro avvistato!
+4455f4160b	Aspetti.
+cb844ca9fe	Ti difendi.
+657b09ade7	Parla: annullato.
+d7de282339	Parla: scegli un personaggio amico.
+305d14c81b	Parla: nessuno vicino.
+59d8ddc576	Scontro!
+1e09d32359	Tutti i personaggi sono attivi.
+e0a1b07f8e	ora attivo.
+cc544526fd	Tiro: annullato.
+a84b07e8ae	Tiro: nessun proiettile pronto.
+42fb606163	Tiro: scegli un bersaglio.
+f8a56fd5a4	(Premi Esc per annullare.)
+b943f24049	Tiro: nessun bersaglio visibile.
+5830b23c96	Combatt. autom.: solo in scontro
+1e95d7e135	Combatt. autom.: prima finisci
+defadb85f9	Combatt. autom.: all'attacco!
+7b9a8853d8	Premi un tasto o il mouse
+bc99769340	per riprendere il controllo.
+98ad1397c9	Lo scontro non può ancora finire.
+e595fae680	Rilancia una magia ...
+5b0e5f294c	Non puoi più lanciarla.
+69c4491565	Valore: %d monete.
+d9c54772cf	Il Celta felice dice:
+9f61d65c72	Fai copie dei salvataggi!
+630a48d761	Visita www.spidweb.com!
+5f57a89c04	Lavati spesso le mani!
+634b256eef	Trova tutti i 12 oggetti di Sylak!
+2482a37dde	Azione annullata.
+cc4753bccb	Posizione del gruppo:
+0ebcaa0da3	Il capogruppo si trova a
+9c1665d621	(X = 0, Y = 0 è in alto a sinistra)
+579a1d0b91	I tuoi avventurieri sono a
+9b97191961	Salva: solo all'aperto o in città.
+6724b935a9	Salva: prima finisci quello che fai.
+045d9e105f	State morendo di fame!
+77fe037332	Il cibo è finito!
+6009b26cc0	Mangiate.
+08312bcf72	Scambio personaggi: OK.
+bbb8dc4462	Scambio: con chi?
+9b257ceb4c	(Premi la freccia del PG con
+3fdb254789	cui scambiare il posto.)
+a31adb38b7	Riuscite a cacciare.
+77f7f96d02	Non puoi lasciare la città
+91f16a5b6c	in combattimento.
+53e7ef30ab	Fuggite dallo scontro.
+599b1f648b	Bonus parata: %
+990bde7581	%s dà un pugno. (%%%d)
+4004778b1e	Attacco a vuoto.
+bae069af13	%s attacca. (%%%d)
+868018743e	%s fendente. (%%%d)
+68254b2388	%s graffia. (%%%d)
+2a1b7eb3e5	%s morde. (%%%d)
+4822558a1d	%s sbava. (%%%d)
+eec6ae1f98	%s punge. (%%%d)
+c07d32dd0f	%s colpisce. (%%%d)
+2c9c6f6c01	%s brucia. (%%%d)
+271f4bfb97	%s ferisce. (%%%d)
+776d9e5579	%s pugnala. (%%%d)
+84b9e52c00	Tocco gelido!
+fc2d5a934d	Tocco di fuoco!
+da81dc443c	Tocco mortale!
+24b113c414	%s scaglia. (%%%d)
+b185b89c45	%s tira. (%%%d)
+468164b968	Ora attivo:
+4ff2306cd0	Personaggio molto ferito.
+0c22328f9f	Nessun nemico in vista.
+06e922e237	Alcuni hanno ancora punti azione.
+2006f8e662	Inizia un nuovo turno.
+c9eff653dd	La creatura evocata scompare.
+f2886506f4	La penna nello zaino ronza.
+20d2a6e655	La penna nello zaino vibra.
+9ed29859bd	La penna nello zaino ronza,
+cd9cf0732d	ma non succede niente. Mah.
+88b6b77fbb	La ciotola si riempie di poltiglia. Gnam!
+73a0c10726	Il mortaio si riempie di erbe.
+fe26c95364	La candela si accende.
+63302b56c1	va in furia!
+91ce2f926a	Ti senti più pesante.
+deef593110	riceve:
+2420f55320	fuoco.
+79529808d3	gelo.
+0834de262a	acido.
+2f7901bbe3	soffia
+a4b0b79769	fissa!
+076b61ac18	resiste.
+ba2b08c5b2	è pietrificato.
+4af1122660	lancia ragnatele.
+181afa1274	spara un raggio di fuoco.
+0d6bfc58e6	spara un raggio prosciugante.
+cbe53796f6	Prosciuga:
+6bd0575d96	spara un raggio ammaliante.
+3324be1517	Nessun danno.
+fd7683870b	Malattia:
+e591cf687b	%s indenne.
+7595f550a3	Nessun bersaglio scelto.
+185d0929c0	lancia:
+9fda8371d6	Usi:
+5dc67a03e5	usa l'oggetto.
+6b8f7d9117	sta benissimo.
+f36b6b2284	si sente meglio.
+bf8adcbaed	si sente molto meglio.
+878e0bac5e	Magia fallita. Qualcuno deve avere
+8577776204	Balsamo della Vita.
+9a52381b67	Magia fallita. Il personaggio
+2b76087ec8	deve essere morto o pietra, non polvere.
+6ce82cdaf3	è vivo!
+686bf207b8	Magia fallita: il bersaglio
+b68fbd1e95	non è un mammifero.
+ff9fa57eff	non è non morto.
+7bffaab241	non è davvero vivo.
+4e7b9d82aa	brilla di rosso.
+70bf660734	Rito della Bestia: non puoi
+6220a11285	lanciarla con mostri ostili
+adfbc4846c	in vista. Ci vuole troppo tempo
+587054043e	per lanciarla.
+924ec9dbc2	Vi sentite tutti forti!
+3f19da6bcb	Ti senti un EROE!
+bf127bba45	Simulacro: annullato.
+0ad1419f15	non è una bestia.
+de73cb1241	C'è più luce.
+7024d1e277	Hai una visione.
+1e3586cef3	Porta sbloccata.
+7b9abe690d	Porta non sbloccata.
+62ec3220c5	Nessuna porta chiusa vicina.
+f14e75a757	Tutti i tuoi oggetti brillano.
+05ee7d4a2a	Un oggetto non è più maledetto!
+5143715ea8	Un oggetto resiste alla magia.
+ac9240c4c4	Niente era maledetto. Uff!
+48c0926a84	Magia fallita: il Teschio di
+affd8a401c	Pietra disturba la magia.
+a974655825	Magia fallita: l'Occhio di
+6c48b62c5c	Cathrac disturba la magia.
+8ac041c64d	Magia fallita: la Corona dei
+812de1cfe1	Guerrieri Perduti la disturba.
+9a820edb5c	di cibo.
+5a8001291f	Crei
+79e1013f57	La barriera magica resiste.
+03528e2322	Nessuna barriera magica vicina.
+88eeeb1062	Il sigillo di cera sul cancello
+c3b2aee640	si scioglie! Il cancello si apre.
+8bc396c6c6	Non succede niente.
+d78e7b7bd5	Rito dello Spirito: non puoi
+cdb34124cd	lanciarla se i nemici
+de5a635f33	Energia ti avvolge!
+e942d9d357	Ti senti molto meglio.
+1a5f4b48a5	Magia fallita: ti serve
+6f944cfc67	almeno un punto abilità.
+3423d879ae	Sei stordito. Per un attimo
+dcf8a3228f	le gambe cedono. Poi
+53791b3f9e	passa.
+07316f1a9e	La pelle ti brilla d'oro! Un campo
+74b3c496dd	protettivo ti avvolge.
+9d4d83c38b	Aaargh! La tua pelle diventa
+6149ca5286	di un grigio malsano e
+18fe4e8ab1	comincia a squamarsi.
+7f7d9ad065	Scegli il bersaglio.
+891292d0c7	(Spazio per lanciare la magia.)
+89a0200b5b	Bersaglio tolto.
+0380818ee2	Bersaglio aggiunto.
+2a7a4e33fa	Cura ferite
+b9213b612b	Cura veleno
+c351601311	Cura malattia
+bd2a7e2d65	Cura paralisi
+ddb5e088a4	Togli maledizioni
+937ed851c1	Cura pietrificazione
+a19b05f051	Resurrezione
+5ca6774783	Cura stordimento
+af1d91e33c	Concludi i tuoi affari.
+d9bd3acd05	Non puoi portare altro.
+a472834a73	Soldi insufficienti.
+bb5c42a5a1	Oggetto troppo pesante.
+09599bd1e9	Ne hai già troppi.
+de47a21b81	Conosci già quella ricetta.
+6ab22af443	Oro insufficiente.
+3c50bea1f7	Compri una ricetta.
+b3c625b15b	Paghi il guaritore.
+e6b6838f5f	Conosci già questa magia.
+2b8e8d5d4b	Compri una magia.
+a688adc742	Descrizioni: per le descrizioni
+5d41528492	di magie e ricette, vai alla
+8f26c3ca88	scheda del personaggio. Ci arrivi
+3b835f4b85	facendo clic sul '?' sotto
+8766a65ed5	il ritratto di un personaggio.
+852999d472	Non si può aggiungere alle note.
+97f4f03b80	Nessuna risposta.
+f7c0095b2a	L'hai già pagato.
+2b338829f0	Ce l'hai già.
+a6ce74ad7c	Lo stai già facendo.
+ebff39592b	Prima finisci
+b8348a2d3f	Magie: scegli una magia.
+6b12e7c0c9	Pozioni: scegli una pozione.
+7eacb4eff5	rune.
+a9aa036beb	Hai rotto
+e9b450d14b	Fatto
+3562777bc6	Chiedi
+466fc49274	Tieni
+77dfd2135f	Annulla
+7ceca51fca	Compra
+7e3520a973	Esci
+bfffd736cd	Prendi
+60745aef33	Lancia
+fa3cf2ad51	Vendi
+ad45ae87c5	Altre magie
+e6feb5eacc	Compra x10
+6643dce8e4	Razza
+3b278ea9e7	Allena
+44d25b5d1b	Oggetti
+6b99d4032e	Magie
+81f0664523	Cura gruppo
+56806a1ffd	Prendi
+6e157c5da4	Crea
+f6fdbe48dc	Elimina
+fbbfc4816b	Razza/Speciale
+ec9f630c86	Abilità
+709a23220f	Nome
+5830308226	Aspetto
+55af5f18d2	Sfonda
+bfffaaf401	Scassina
+e9891292f2	Ruba
+1b81f28b5a	Attacca
+816c52fd2b	No
+1896387f56	Entra
+1c54132b8e	Annota
+c71c49e444	Arrampica
+195fe3c8b3	Fuggi
+3ccadc0717	Avanti
+a16a4eda7c	Rispondi
+098ba28fa1	Bevi
+0d3907c725	Avvicinati
+98b9cd3c8f	Vantaggi
+528fb1c4e5	Nuova partita
+d9df90d800	Terra
+2a268b89b8	Sotto
+3cbe6d6b9a	Ripristina
+b134bd555a	Ricomincia
+9cf53aebca	Salva prima
+1fdb9eca0a	Esci e basta
+b79e5f4822	Riposa
+852b438f91	Leggi
+5219eb9a71	Tira
+08f100badc	Pozioni
+8f7f57b519	Spingi
+7ac0535ef5	Prega
+34dbd5c4c8	Aspetta
+fbefae1e96	Dai
+577ef7dc15	Distruggi
+80c37573af	Paga
+75f527181b	Libera
+2891aeaee1	Prossimo
+e3f139abb7	Tocca
+b64e744c77	Scegli icona
+45debff7ef	Crea/Modifica
+c78c9b032d	Togli speciale
+31b1cb3a2a	Modifica abilità
+78b7c9f6d6	Scegli
+f03e2d0768	Indietro
+42604ae58a	Crea nuovo
+9239ee2cda	Generale
+0dcd342ac3	Monouso
+70ba4b44cd	Effetti sui PG
+48f94378f8	Condizioni
+06c71dae37	Spec. città
+2db4c1b084	Spec. esterni
+4d06472695	Avanzate
+a04d79a74a	Abil. armi
+4cf9b23c5c	Abil. generali
+e7450ec506	Uso non magico
+2dff65cdd2	Uso magico
+e78d8b79af	Reagenti
+8f5125e09a	Proiettili
+0fb5bb719d	Abilità
+b6057afb84	Scegli immagine
+45dbdd7050	Animata
+2b9eceb7a8	Entra
+b96d6af117	Brucia
+95802daab3	Inserisci
+e963907dac	Togli
+bb54db510a	Accetta
+3eb80c1e86	Rifiuta
+bbfa773e5a	Chiudi
+83125c6119	Siedi
+726cea5bc1	Alzati
+75307c0d4d	Invisibile!
+69cd8d7ea3	Carica: file non chiudibile.
+73db09b807	Carica: partita caricata.
+68c2eed597	Non si salva durante uno scontro.
+8a5d96561e	Salva: impossibile scrivere il file.
+fb9bc4580d	Salva: impossibile chiudere il file.
+94ead2be66	Salva: partita salvata.
+ba6dc3b311	Incompatibilità nei file di dati di Nethergate.
+43fdb7ed8c	Lo scenario ha tentato di portarti in un punto all'aperto fuori dalla mappa.
+67e3ebcd8e	Reinstallare Nethergate potrebbe aiutare. Fai spesso copie dei salvataggi. Errore numero: %d.
+f9f4671b6e	Nethergate ha avuto un errore nel caricare, salvare o creare uno dei file dello scenario. Per evitare altri problemi il programma ora si chiude. Riprovare può risolvere il problema.
+e9e0f78021	%s (pa: %d)
+f6689f457b	Lancia una magia: %s
+573c3be07c	%s ora non può lanciare magie.
+97e9aebe0c	Fai clic sul ritratto di un altro personaggio.
+e6b526a6ed	Prepara pozioni: %s
+d18c35b5c8	%s non ha abbastanza abilità in Preparare pozioni.
+e8508b4b8c	Scegli un oggetto: %s
+0f4fbbaf72	Raccoglie: %s
+9ac4cce73e	%s porta %d libbre
+acac7cdab8	e ne può portare %d.
+92c5210ce0	Bloccato su %d.
+8c19bdb8d5	Immagine mancante
+ad85844588	Nethergate non ha trovato un'immagine. Può succedere se la memoria non basta: prova a chiudere Nethergate e a riavviarlo. È anche possibile che un file sia danneggiato: in questo caso può aiutare reinstallare Nethergate.
+689769b277	Errore. Immagine del PG fuori intervallo.
+117e01e434	Aiuto immediato
+bc7595a6ae	Errore!
+0486a9dd17	È già nelle note.
+6650b06e1f	Lo aggiungi alle note.
+22d560e124	Errore: il taccuino è pieno.
+6165b9daf4	Devi cancellare qualcosa
+c421922107	prima di aggiungerne altre.
+fbfa6bb85d	Posto vuoto.
+5829cef11e	Nessuna nota di gioco.
+3fc161838a	Oggetto troppo pesante.
+3d73299afa	Il personaggio ha troppi oggetti.
+413a2eb4b5	monete.
+53eb1352da	Ottieni
+d01abc0d1d	Non si indossa l'armatura in scontro
+542a058f7f	Indossa armatura: no. I giovani
+0abe676023	guerrieri celti non portavano
+7d4a727095	armature.
+ac99907d85	Non c'è posto per l'oggetto. Posa qualcosa.
+a07cd6ca58	Oggetto tolto.
+d81e77fdb4	Quello indossato è maledetto.
+c447e9a6ec	Non puoi toglierlo.
+e37623af0e	Equipaggia: mani insufficienti.
+19e07a13cd	Equipaggi l'oggetto.
+d9a1613f80	Posa: oggetto maledetto.
+db447c5542	Posa: OK
+e70b67b6dd	Posa: troppi oggetti a terra
+7ba8b87166	Posa: oggetto riposto
+acae527e14	Dai: durante uno scontro i
+2dd10413c9	personaggi devono essere vicini.
+5e64952234	(oggetti riuniti)
+3b591d9c87	(Al massimo 100 pezzi di ogni oggetto.)
+39f60a30e8	Raccogli: lo stai già facendo.
+9bd650a308	Raccogli: prima finisci quello
+14e49c7c0f	(Sapere sugli oggetti ne identifica.)
+99d068b91a	Raccogli: niente qui vicino.
+76e530bbef	Il furto è stato visto!
+067cff7d26	Non è tuo.
+77c1f09626	Nessun oggetto
+5ffebaf094	un'arma a una mano
+5d789a3192	un'arma a due mani
+c57604db58	Oro
+35b259290e	Cibo
+6deca960ef	un'arma da lancio
+8b5602f6aa	Fionda
+05f7dfa862	una pozione
+6df2163163	una pergamena
+e8119df0b9	una bacchetta
+41eaa5ebe2	un set di grimaldelli
+3f271f3228	un paio di brache
+8baac225af	uno scudo
+6648c29421	un'armatura
+35a5616fa6	un elmo
+78990ecd84	un paio di guanti
+705060ac22	un paio di stivali
+45e23d20dd	un mantello
+cf26ad8392	un anello
+fc63d2fb05	una collana
+6f572209d5	un bracciale
+a0cbfac0d2	un oggetto
+457e5c90b9	un bastone col cristallo
+644b308e60	%d monete.
+fef40fe3f4	%d di cibo.
+c51102ec4a	Pesa %d
+1ac42167e7	(%d)   Pesano %d l'uno
+12a80937a0	Clic sull'oggetto per usarlo.
+44d41f0228	Non identificato.
+101d863340	Fa 2-%d danni %s.
+8c99701087	Fa 1-%d danni %s.
+15c8d53aa6	+%%%d a scassinare.
+471856af89	Para 1-%d danni %s.
+d5ea69cfb4	Serve per le pozioni.
+c245425166	Non è identificato.
+088e39657c	Pesa %d libbre. Vale %d monete.
+8480dc3f4f	Pesa 1 libbra. Vale %d monete.
+787c154460	Pesa %d libbre.
+ccfdf8c992	Pesa 1 libbra.
+50698884b3	Questo è %s. %s%s%s
+ee4ab94ff8	Non saprai quali qualità ha l'oggetto finché non lo identifichi.
+e6df6a7a5f	Quest'arma fa %d-%d %spunti di danno a colpo. La probabilità di colpire dipende dall'abilità Armi da mischia.
+4a25cb31d0	Quest'arma fa %d-%d %spunti di danno a colpo. La probabilità di colpire dipende dall'abilità Lance.
+b6a510b6bb	Quest'arma fa %d-%d %spunti di danno a colpo. La probabilità di colpire dipende dall'abilità Giavellotti.
+b718620470	Quest'arma fa %d-%d %spunti di danno a colpo. La probabilità di colpire dipende dall'abilità Fionde.
+81a82fc96f	Quest'arma fa %d-%d %spunti di danno a colpo. La probabilità di colpire dipende dall'abilità Scettro di cristallo.
+d5fecbaf32	Quando è equipaggiato, la probabilità di scassinare aumenta di +%%%d.
+b400c88cb7	Se lo indossi, in combattimento hai il %%%d di probabilità in meno di colpire.
+103a0c4b59	Se indossi questo oggetto e vieni colpito in combattimento, evita 1-%d %spunti di danno. %s
+4d3fa48251	Questo oggetto vale %d monete d'oro.
+060d0108dd	Sono %d di cibo.
+7ea581a120	Quanti? (0-%d)
+8a5978c192	non può prenderlo.
+60e7f7bf0d	riceve
+f259e0378a	(Sapere sugli oggetti identifica
+d48401423c	alcuni oggetti nell'inventario.)
+9733cf7efc	Affonda nell'acqua.
+18e205e3e3	Cade nella fossa.
+e7af04ec61	I blocchi non si spostano in diagonale.
+e9483696fa	Il passaggio è ostruito.
+77fae404e1	Cattura anima: non funziona
+efb7ce1b75	su umani comuni o fate.
+2b6483c309	Cattura anima: fallita.
+2abad017d3	Cattura anima: riuscita!
+6c36af853d	Catturata nel posto %d.
+9e6ed1d7f1	Ci sono troppi mostri.
+3438ca1a71	Il mostro non si evoca.
+7d11c37fde	è evocato.
+030d5f3f77	Esperienza: %d     Punti abilità: %d
+8422b8852a	Abilità di base:
+8d4e397c5e	Base:
+ee4b44ac6d	Comprate:
+24ab018b53	Costo:
+d8e7170f94	Totale:
+aae60a9f7d	Armi:
+d8063cbe85	Druidismo:
+c72df0b6d0	Abilità utili:
+27d8293b88	Abilità utili
+8625258760	Tratti
+52ced3966b	Oggetti speciali
+3703cd2168	Salute
+f3c59920b1	Guerra
+99adcab287	Arte
+6f606f326c	Nether
+6f81a970ac	Magie:
+180ea377e5	Tratti:
+0cb43facf7	Oggetti speciali:
+84824a773f	Magie del Cerchio Salute
+32fc8f12e3	Magie del Cerchio Guerra
+1c6365f7bd	Magie del Cerchio Bestia
+f8928124e6	Magie del Cerchio Arte
+3bc63f588c	Magie del Cerchio Spirito
+2c8d272948	Magie del Cerchio Nether
+ec7e2a04f6	Ricette di pozioni:
+cd99450f56	Clic sul pulsante per
+4d23691db6	aggiungere o togliere.
+1d4eea496d	Penalità esperienza: %%%d
+0b958868a8	Bonus esperienza: %%%d
+c1a4b08770	Le magie che conosci sono
+1b8ad02339	scritte in nero.
+aec3e92042	Abilità misteriosa
+ddda2d8f42	Magia sconosciuta
+0c7de152eb	Per lanciare questa magia ti serve almeno %d nel Cerchio Salute. %s
+d1b000e5c5	Per lanciare questa magia ti serve almeno %d nel Cerchio Guerra. %s
+38633a32d4	Per lanciare questa magia ti serve almeno %d nel Cerchio Bestia. %s
+7def769215	Per lanciare questa magia ti serve almeno %d nel Cerchio Arte. %s
+ebea2c438a	Per lanciare questa magia ti serve almeno %d nel Cerchio Spirito. %s
+5915266c4d	Abilità Preparare pozioni necessaria: %d
+8c76f5e387	Nessun oggetto speciale.
+8a3cde836a	Non hai ancora trovato oggetti speciali.
+44f1eceb7c	stracciati
+7d5b641807	molto convenienti
+de2d2ec4d5	nella media
+556d14c8b7	un po' cari
+b0a3481e61	cari
+822baf62b4	esorbitanti
+d24d28baee	assolutamente ridicoli
+0f4647d51a	Cure per:
+8de17d82cc	Magie per:
+b08a99b796	Acquisto ricette.
+c15a22b9d8	Acquisti per:
+e1e2062c62	Qui i prezzi sono %s.
+2a803bb24c	Clic sul nome dell'oggetto (o tasto 'a'-'g') per comprare.
+633badea11	Premi Fatto (o Esc) per uscire.
+2fc83413ce	Creazione del gruppo:
+2560f4049e	Modifica del gruppo:
+3e28bb1b76	Scegli Apri dal menu File.
+ca5f6857b9	Oro: %d   Cibo: %d
+ec59ff811b	Il gruppo è in città.
+4d8febe2b9	Il gruppo è all'aperto.
+4f1e667c9d	Il gruppo ha un 6° membro.
+c2133bd011	Il gruppo non ha un 6° membro.
+5f5a3fc65a	Inventario:
+1b91d507f2	Clic sul ritratto per modificare il personaggio.
+77a73ce3bc	Oggetti maledetti in rosso.
+69e7b0db39	Oggetti non identificati scuri.
+64e025048a	Clic sull'oggetto per identificarlo.
+f97511a34e	Statistiche
+21c4f80787	Cura
+3e3cb69dee	Rinvigorisci
+94e40b5703	PV: %d/%d   PM: %d/%d
+32c82542e5	%s è morto.
+3128b66ed1	%s è polvere.
+94de2ccd5e	%s è pietra.
+ea1fc23885	Cambia nome
+b8870ceffc	Cambia aspetto
+769ec88cea	Posto vuoto
+24256fc7a4	Crea personaggio
+43b8141ef3	Romani o Celti?
+e39262defe	Conclusione
+ce4b789007	Clic per continuare.
+2473e96bc6	Introduzione
+174bcab42f	L'aspetto di questo personaggio
+0e26293996	non si può cambiare.
+185e174e04	Nuovo PG: solo in città.
+40677919ea	Crea personaggio: prima finisci
+397f8f2d29	quello che fai.
+b51215d73c	Crea personaggio: ne hai già
+b6a6ec1f9a	4.
+c2b1587183	Nuovo personaggio: puoi crearne
+b77ef556ad	solo nella città in cui
+a64ec83db6	hai iniziato.
+07371b8993	Leggi note: prima finisci quello
+e7ec6459df	Pronto soccorso: non in scontro.
+3142974716	Pronto soccorso: a chi?
+397357a2ad	(Clic sul ritratto del PG o
+e82c3eea00	tasto da '1' a '6')
+31329a6901	Riposo: non in scontro.
+aec11fec8d	Chiama bestia: solo in scontro.
+24859c070c	Chiama bestia: il personaggio
+bc498e73bb	non ha il tratto Domatore.
+548b898f9b	Chiama bestia: non puoi ancora
+e0f81ccb77	usare di nuovo il potere.
+6a64262576	Chiama bestia: arrivano rinforzi!
+3c19e194f8	Chiama fata: solo in scontro.
+744975de7f	Chiama fata: il personaggio
+cf1ee1e15d	non ha il tratto Famiglio
+5c6cc864c5	fatato.
+adbfeb865f	Chiama fata: non puoi ancora
+3724f87701	Chiama fata: arrivano rinforzi!
+329fd8d76a	Pochi colori!
+f6e91850b0	Nethergate richiede almeno i colori a 16 bit. La scheda video è impostata su meno colori. Nethergate potrebbe essere giocabile lo stesso, ma avrà un aspetto un po' strano.
+e2dbeb220b	Per impostare i colori a 16 bit, fai clic destro sul desktop, scegli Proprietà e, nella finestra che si apre, scegli Impostazioni.
+2c0809c7dd	è in piena salute.
+b31cf143ce	recupera
+1ca9777d16	è curato.
+b4e00561ba	è guarito.
+38852e3578	%s maledetto.
+2c6ffac0ed	%s benedetto.
+9da5d5febc	%s resiste.
+71da8ba961	%s indebolito.
+7c2f449146	%s protetto.
+4344206469	%s guarito.
+00f4d30a3a	%s ammalato.
+17aee62eba	%s si addormenta.
+3e7730d5ce	%s è più sveglio.
+2373a27d8d	%s paralizzato.
+290c8ce3e8	%s è ammaliato.
+7c33156ac1	%s resiste all'ammaliamento.
+51583a4332	%s rallentato.
+08d52c2754	%s accelerato.
+ca580de7d0	%s è invischiato.
+60afe260a8	%s si libera.
+0b70557611	%s è coperto di acido.
+48a5d87784	%s si ripulisce.
+672ca83284	%s è protetto.
+f32377f423	%s è protetto dalla magia.
+a0aba0afff	%s va in furia!
+88b8bfd489	ha già il massimo dei PM.
+8b8856688f	punti magia.
+8c5985719a	guadagna
+32e4b77be1	esperienza.
+8e76b9fa7d	Guadagnate tutti
+87861ef359	Errore. Esperienza errata.
+90f6eae522	guadagna un punto abilità.
+2e8d39f63d	%s è prosciugato.
+3fba291745	%s impara la magia.
+ea0974208d	Pozione: non puoi portare altro.
+30e8d42f26	Prepara pozione: mancano
+312f6f3374	ingredienti.
+e7dac7cade	Prepara pozione: fallita. (%
+15642c755c	Inventario pieno.
+b164d36909	Pozione posata a terra.
+a7be74f5b5	Prepara pozione: riuscita.
+038165bf1d	Pronto soccorso: è troppo presto
+5b8b64012e	per curarlo di nuovo.
+14e0982212	fa pronto soccorso. (%
+0980a23fd1	(Niente kit di soccorso.)
+dfd2e89aac	Finisci per fare danni!
+6bef577b89	Riuscito! (Cura
+dca79cd23a	Pronto soccorso: fallito.
+b5d82707e5	Consumi un kit di soccorso.
+0fe972721f	%s è avvelenato.
+c89012da90	%s è guarito.
+2805605925	%s resiste al veleno.
+57d9b73967	Errore. Creatura fuori intervallo ferita.
+c17f73acfc	non subisce danni.
+0fe18094fa	danni.
+69e0d06ab2	subisce
+dea9fc3213	ha fortuna!
+1b5b9cbbbd	%s deve liberarsi.
+36c808d28c	Deve iniziare con una lettera.
+306bf49d0e	Errore audio
+b3788588c0	Impossibile avviare i suoni: nessuna periferica audio. Si può giocare lo stesso, ma senza audio.
+64172db017	Impossibile avviare i suoni: nessun driver installato. Si può giocare lo stesso, ma senza audio.
+0eb181ff98	Impossibile avviare i suoni: memoria insufficiente. Si può giocare lo stesso, ma senza audio.
+0b17961e9d	Impossibile avviare i suoni: scheda audio già in uso. Si può giocare lo stesso, ma senza audio.
+a836341f71	Impossibile avviare i suoni: errore interno. Si può giocare lo stesso, ma senza audio.
+ee3d9d779b	Impossibile avviare i suoni: errore sconosciuto. Si può giocare lo stesso, ma senza audio.
+30544b1f6a	Impossibile riprodurre i suoni: errore a. Si può giocare lo stesso, ma senza audio. Controlla che i driver audio siano aggiornati e integri.
+ec8818c45e	Impossibile riprodurre i suoni: errore b. Si può giocare lo stesso, ma senza audio. Controlla che i driver audio siano aggiornati e integri.
+c82540a04a	Impossibile scambiare posto.
+65dd911667	Il secondo personaggio ha agito.
+7068d0da81	Vi scambiate di posto.
+608bd553ab	Non puoi saltare giù in scontro.
+236526aeb6	Scendi fluttuando a terra.
+65bc8659a3	Cadi.
+fc8d04daca	Bloccato: barriera magica
+83f777cb41	Ragnatele!
+0ce6b349f0	Barriera magica!
+d932fefac4	Spingi una cassa.
+2155efb248	Spingi un barile.
+02f7941001	si brucia!
+ad5de69fdb	sente freddo!
+b0d313cd32	prende la scossa!
+d4dd0dd429	Usa: oggetto non utilizzabile.
+92a4581b1e	Usa: no, Mente razionale.
+adfc5a7a3a	Usa: non all'aperto.
+5f181f8808	Usa: non in città.
+208a32fa7d	Usa: non durante uno scontro.
+d3510be60f	Usa: solo all'aperto.
+031d56313e	Usa: %s
+1303bde055	Guadagni 4 livelli del Cerchio Bestia!
+25c3918ec0	Guadagni 4 livelli del Cerchio Arte!
+bd165e3d9e	Acquisisci sapienza druidica!
+75afc480a8	Errore. Non ancora programmato.
+6b73e23893	Tiri un
+3196e36e0b	Il corno emette un suono forte.
+bcc73d200f	Non arriva nessun aiuto.
+d4ef9e495f	Arrivano rinforzi!
+bfd078332c	Ti gratti di dosso lo sporco
+8444539273	con lo strigile. Più pulito.
+e21ebcb725	Ti senti goffo.
+b92481ecd2	Ti senti benedetto.
+9c53dbd18e	Ti senti esposto.
+8dde3c56d0	Ti senti protetto.
+d24c176d19	Ti senti fiacco.
+5138e40509	Ti senti veloce.
+089e823993	Ti senti strano.
+3d2954bc63	Ti senti appiccicoso.
+ebb6102262	La pelle formicola.
+952ad408aa	Ti senti ottuso.
+64aef6a6fb	Cominci a brillare un poco.
+214a62526c	Ti senti meglio.
+1cdea69d4d	Ti senti male.
+7adf79f06b	State tutti meglio.
+816303f01f	State tutti male.
+d0f0cdd750	Ti senti in salute.
+948b4649ab	Ti senti malato.
+1500072ed8	State tutti in salute.
+9b44229383	Vi sentite tutti malati.
+c4eb018a0a	Ti senti sveglio.
+01e24db7d5	Ti senti stanchissimo.
+d0c82f4a7f	Siete tutti svegli.
+a661f273a3	Siete tutti stanchissimi.
+2f187565fd	Ti muovi più facilmente.
+4c8acf52d6	Ti senti molto rigido.
+7c42fb812d	Vi muovete tutti più facilmente.
+4b622fa43d	Vi sentite tutti rigidi.
+8491046634	La pelle formicola piacevolmente.
+e386668306	La pelle brucia!
+98feeffeb7	Un piacevole formicolio per tutti.
+4f110dfed5	A tutti brucia la pelle!
+a7f262b879	Ti senti benissimo!
+cfbae89da7	Tutti si sentono benissimo!
+4c7d390d76	Ti senti ristorato.
+2ca838d5fb	L'energia ti attraversa!
+c5175f6ee8	Ti senti molto più sveglio.
+da48759050	Ti senti smemorato.
+b550bd5b73	Vi sentite tutti più svegli.
+01876447de	Vi sentite tutti smemorati.
+d952056fa5	Ti senti pieno di energia.
+ad26ae4ac9	Ti senti svuotato.
+0b7de415cb	Tutti pieni di energia.
+be8211f55a	Vi sentite tutti svuotati.
+ee55a99b75	Aargh! Ti senti malissimo.
+fc637dd4c4	Aargh! State tutti malissimo.
+79f7f7d67e	Hai più luce.
+1facb56936	Ti senti più leggero dell'aria!
+862f5c48e5	Dici sul serio? Spalmarti
+b9ead714b5	addosso questa poltiglia barbara?
+a8b73918e9	Nessun vero Romano si
+841d5163d8	abbasserebbe a tanto!
+e99c424592	Ti spalmi il guado sul petto.
+031f7f2bb9	Presto la sacra furia di battaglia
+41e15f496a	ti invade.
+003ec95d33	Ti senti indebolito.
+0aebe70e9d	La furia di battaglia ti invade!
+6539797857	Lancia magia: non puoi lanciarla
+1983ef8a7f	con indosso un'armatura
+145d2fff8d	ingombrante.
+7910418235	Su quale personaggio?
+e007ec24b1	Chi vuoi rianimare?
+eb7045e0dd	(Clic sul ritratto o tasto
+c357aefa71	da '1' a '6'. Esc per annullare.)
+44d385e848	Lancia magia: nessun bersaglio.
+83f372e61d	Togli le ragnatele.
+2efd6e160c	Cerca: non trovi niente.
+3ac9e4456b	Lo scenario ha chiamato un nodo speciale mentre ne elaborava un altro. Il secondo sarà ignorato.
+43a9a2cfd7	Un incontro speciale può avere al massimo 50 nodi. Il 50° è appena stato elaborato: l'incontro finisce qui.
+d3104ca281	Lo scenario ha chiamato un nodo speciale di scenario fuori intervallo.
+4008bc81d4	Lo scenario ha chiamato un nodo speciale esterno fuori intervallo.
+6c08ccdc56	Lo scenario ha chiamato un nodo speciale di città fuori intervallo.
+6affd7c458	Non puoi andarci all'aperto.
+1bb46371c4	Non puoi andarci in città.
+e7cf2af481	Non puoi andarci in scontro.
+4d686a6806	Indicatore di stato fuori intervallo.
+459e36e25a	Riposo: non in scontro.
+36bc83a0bf	Oggetto speciale fuori intervallo.
+08e0a71838	La finestra di dialogo non ha pulsanti.
+fb4b8490e3	Ottieni un oggetto speciale.
+162a3494f5	(Gli oggetti speciali sono nella
+854acd868b	scheda del personaggio.)
+a9b1e29045	Incontro esterno speciale fuori intervallo. Deve essere 0-3.
+7a31f95dd9	Scrigno con trappola. Impossibile
+6804c5be0a	disinnescarla in scontro.
+2a47c9a75a	punti abilità.
+c7c2b4a2e0	Guadagni
+1053af3ea5	Un indicatore di stato è fuori intervallo.
+05b1423d5b	Non puoi entrare qui
+f32ad8193c	in combattimento.
+fb3ad2d12d	Ora non puoi usare la leva.
+c31bf69491	Ora non puoi teletrasportarti.
+1589071875	Non cambi livello in scontro.
+3c84fd92c0	Ora non puoi cambiare livello.
+423b0f13f1	Lo scenario ha tentato di cambiare un indicatore di stato fuori intervallo.
+993e390523	Lo scenario ha cercato un messaggio fuori intervallo.
+a8f9449844	Non hai dadi, ma
+3706177732	te ne prestano un paio.
+47af392f39	Loro tirano un
+c40a7668b8	È un pareggio.
+aed333e7ff	Vinci 5 monete d'oro!
+0bab94f333	Perdi 5 monete d'oro!
+a66ea21715	Lei non può venire con te.
+2a72592ca5	Il 6° posto è occupato.
+bd4228f177	Non puoi entrare qui durante uno scontro.
+f3bdb0677b	Lui non può venire con te.
+d708baf4d5	Devi scrivere una parola di
+0a6f7273c3	cinque lettere, e ogni lettera deve
+2ea17e9c44	essere A, L, E o T.
+13b2d858f3	rune.
+3949b61214	Ora hai
+4898e8f3f7	Primo dado:
+95885d1aa2	Secondo dado:
+68d4f22691	Terzo dado:
+739d886470	Modifica oro
+7d68fa48e5	Modifica cibo
+df37ad1b51	Porta il gruppo fuori città
+f776144e40	Rappacifica le città
+5b5ef8f496	Disattiva editor personaggi
+fc16629e31	Armatura borchiata benedetta
+862c7a765d	Cotta di maglia benedetta
+9ce60247ee	Spada benedetta
+ce8da7e9da	Lancia benedetta
+ea47cdbcb9	Scudo piccolo benedetto
+2be16ad47a	Scudo grande benedetto
+c730f22f3f	Elmo di metallo benedetto
+2475dc31c4	Guanti benedetti
+2bd79a87d7	Stivali benedetti
+c3d7bb6b7e	Pergamena - Protezione maggiore
+b41f887241	Anello di protezione
+783257d4b7	Anello di rigenerazione
+444c01701f	Anello di resistenza
+d4b49fb2ce	Anello di abilità
+81deb9bd64	Bacchetta di rovina
+357945ada0	Collana protezione dal fuoco
+625bf84089	Collana protezione dalla magia
+7bc145322a	Collana protezione pietrificazione
+114bf5b816	Grimaldelli magici
+1c9a8c6afe	Cristallo perforante
+c7e9fb2ea6	Editor
+35e65f6d62	Aggiungi oggetti
+964cee2ed6	Oro: %d
+4e25eb9a51	Cibo: %d
+17fa478f18	STATO DEL GRUPPO:
+eedebbe073	Nemici uccisi: %ld
+8211b13814	Esperienza totale: %ld
+a48c02de22	Danni inflitti in totale: %ld
+681fb064eb	Danni subiti in totale: %ld
+99296badf8	Missioni compiute: %d
+f0aff994de	Osservi questo punto e vedi:
+d69a2c7b72	I tuoi avventurieri.
+b81a416424	Ostile, ferito
+49ce5de18c	Ostile
+e9496d8086	Ferito
+c25b2cf94c	Oro.
+c03bec5cee	Cibo.
+8369705b29	Molti oggetti
+f894fe97e5	Ragnatela.
+c2863a032d	Cassa.
+9dfe4684ac	Barile.
+b5bed4b8dd	Barriera magica.
+04a3e4e5f1	Blocco di pietra.
+dec55318a5	Macchia di sangue.
+245b2450c1	Tracce di bava.
+aead359eaa	Sangue rappreso.
+bf063246dd	Ossa.
+102936053a	Macerie.
+0a817bc578	SCONTRO!
+38d8ef3ba9	Errore di Nethergate
+0ebc084fd1	Lo scenario ha tentato di portarti in una città che non esiste.
+723f0830ce	Ora entri in:
+acf92d492b	Per finire lo scontro, tutti
+e7479103c3	devono essere entro 5 caselle
+4a1e7b45dc	dal primo personaggio.
+e77702d109	Per finire lo scontro, serve
+b1cd408d20	spazio per disporre il gruppo.
+e4aac556e1	Disposizione del gruppo fallita.
+2fafbf2563	Scassinare: fallito. Nessuno
+cba1101977	ha un grimaldello.
+69d972ac06	Scassinare:
+0fd74a44db	non ha grimaldelli.
+704e6e39d4	Scassinare: fallito
+f77498de37	Grimaldello rotto.
+f62836024c	Apri la serratura.
+2970b6897a	Sfondare: questo personaggio è morto!
+16a01da557	Sfondare:
+42a133dee4	Sfondare: fallito
+c3f77ec3a8	La serratura si rompe.
+cafc6267e5	La tua mappa:
+c7f628a457	ERRORE TRAPPOLA! SEGNALALO!
+5500914901	Disinnesco di una trappola:
+a33ef0fef7	Trappola disinnescata!
+807cf7c348	Disinnesco fallito.
+95c019230b	Esce un coltello volante!
+1f8bf7a687	Esce un dardo.
+f34ea98946	Esce del gas velenoso.
+05bf66b0e5	C'è un'esplosione.
+fcfab49bff	Esce un raggio viola.
+2aa44640db	Ti senti debole.
+6744acd61d	Scatta un allarme!!!
+78a036806f	Dalle pareti escono fiamme.
+f433e9406b	Un raggio nero ti colpisce.
+5f3e67fdc4	Ti pungi un dito.
+ae64eb76e6	Esce una sostanza disgustosa.
+30c8cb83b9	Lavoro
+f1a6f54e20	Chiedi di...

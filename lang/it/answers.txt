@@ -1,0 +1,26 @@
+# Risposte digitate agli indovinelli: l'exe confronta le prime lettere con parole inglesi fisse (FUN_0044d590).
+# Riga "inizio<TAB>parola inglese": se la risposta digitata (in minuscolo) comincia così, la DLL la sostituisce.
+# Statue di Samael (shared_t10): scudo, elmo, guanto/manopola
+scud	shield
+elmo	helm
+guan	glove
+mano	gauntlet
+# Statua di Annwn (roman_t22): ossa, scheletro
+ossa	bones
+osso	bones
+ossi	bones
+sche	skeleton
+# La ragna senza figli (shared_t14): zero, nessuno, nulla, niente
+zero	0
+ness	none
+null	none
+nien	none
+# Parola d'ordine dei goblin (shared_t16): Esilio
+esil	exile
+# Il messaggio del Corvo (shared_t13)
+corv	raven
+# La scrivania di Iltanor (celt_t19): grifone
+grif	gryphon
+# L'anagramma della statua di Annwn (celt_t22): CREATE, RECATE, CERATE -> tacere; anche sorridere
+tace	smile
+sorr	smile

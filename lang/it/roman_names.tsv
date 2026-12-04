@@ -1,0 +1,451 @@
+# Romani: nomi di oggetti, mostri e terreni (limiti 19/29 byte)
+dfd17a20a2	Monete di rame
+2bef474e8a	Monete
+72001b6cda	Monete d'argento
+260cea6207	Monete d'oro
+c61eb5df5d	Pane
+8e28983cdc	Carne secca
+c90399f41b	Carne
+17ef0695ba	Mele
+427a5171e6	Montone
+ac793bbdf6	Bistecca
+bd3e7e2cda	Bistecca strana
+cd8d616546	Verdure
+74699219cd	Pere
+49949d8448	Pesce nel piatto
+3030e8ec76	Pesce
+7cc2145b4a	Panino imbottito
+f2a9af1010	Panino
+ce43d434ad	Tunica bianca
+8d7cca222a	Tunica
+265fb6e177	Tunica rossa
+4c72d95ef8	Tunica verde
+0ca142835a	Stola
+123f3aafa1	Toga
+e8e05bdea8	Mantello
+e18669a6ed	Pantaloni
+56cc042a91	Camicia
+b4045744b1	Veste da druido
+798bd0514e	Veste
+630d0fc47e	Armatura di cuoio maledetta
+aea7c76799	Armatura di cuoio
+f33d18c4be	Armatura di cuoio scadente
+cc38ec72be	Armatura di cuoio comune
+7174e1b4f1	Armatura di cuoio pregiata
+a8419994ee	Armatura di cuoio benedetta
+880d407f75	Armatura borchiata maledetta
+263f6702f5	Armatura borchiata
+6ca59fc577	Armatura borchiata scadente
+a837aab0b8	Armatura borchiata comune
+dc88b578ff	Armatura borchiata pregiata
+6768c0abea	Cotta di maglia maledetta
+877e5a7cec	Cotta di maglia
+d29939ea36	Cotta di maglia scadente
+a77608de58	Cotta di maglia comune
+1ca9868ae6	Cotta di maglia pregiata
+63cca242d6	Pugnale maledetto
+8e0e5961c9	Pugnale
+7f3c6e9d3d	Pugnale scadente
+ac3cf1fede	Pugnale comune
+a8ec69489d	Pugnale pregiato
+61ba4f3853	Pugnale benedetto
+cac9b6e457	Spada maledetta
+4a126f4379	Spada
+44a68ff55c	Spada scadente
+e504f729ea	Spada comune
+558bc2ded1	Spada pregiata
+affd6b90bc	Lancia maledetta
+2bcb85de00	Lancia
+67293c5ca4	Lancia scadente
+2ddbc95ad9	Lancia comune
+adc8e20958	Lancia pregiata
+79678f83c6	Ascia maledetta
+7ed611de7d	Ascia
+6842082ea2	Ascia scadente
+6a33313c2b	Ascia comune
+cc1a356f50	Ascia pregiata
+eee90b6879	Ascia benedetta
+bbafb3fa31	Ascia da battaglia
+02f995b272	Randello maledetto
+65989cffd5	Randello
+6dd915c31d	Randello scadente
+bec07752ac	Randello comune
+5c47b096ba	Randello pregiato
+0d31235b51	Randello benedetto
+41460ebaa0	Bastone
+58ba6ada3c	Pugnale cerimoniale
+9104a27714	Coltello da cucina
+7ac760d101	Coltello
+a4730a22cf	Bastone da viaggio
+ab7b8ea47e	Martello
+57d1046bfc	Fionda maledetta
+518b8a958e	Fionda scadente
+9606434ea1	Fionda comune
+c6f56fc741	Fionda pregiata
+6dd22d0142	Fionda benedetta
+e9c55309d8	Giavellotto maledetto
+64140760a9	Giavellotto
+7f92386d41	Giavellotto scadente
+530026214b	Giavellotto comune
+d31ea4332f	Giavellotto pregiato
+59f6e0ad30	Giavellotto benedetto
+6ddd1d99fa	Bastone di fuoco
+468d79c2e0	Sasso
+abdfb9ee9d	Sandali
+eadb83a60c	Stivali
+f330da1273	Scudetto di legno maledetto
+1ed7dc3cee	Scudetto di legno
+95549f0079	Scudetto di legno scadente
+9882aa95bb	Scudetto di legno comune
+429b9ef856	Scudetto di legno pregiato
+d5c6d1c218	Scudetto di legno benedetto
+9f960f90b4	Scudetto metallo maledetto
+0cabc14bb5	Scudetto di metallo
+ed248711e3	Scudetto metallo scadente
+4069517cbd	Scudetto di metallo comune
+99959efcc1	Scudetto metallo pregiato
+3f6d1a9358	Scudetto metallo benedetto
+4d7e1f1b6a	Scudo di legno maledetto
+9e6857f508	Scudo di legno
+39c27fd1e8	Scudo di legno scadente
+591555f49f	Scudo di legno comune
+a781654365	Scudo di legno pregiato
+196d1beb5f	Scudo di legno benedetto
+4b4c00ffca	Scudo di metallo maledetto
+4f8a42d351	Scudo di metallo
+38cb80a681	Scudo di metallo scadente
+94af4c81f8	Scudo di metallo comune
+1cdfe14af8	Scudo di metallo pregiato
+3224f3decd	Scudo di metallo benedetto
+82fdf0e067	Elmo di cuoio maledetto
+2a04567e36	Elmo di cuoio
+b0d9f52d69	Elmo di cuoio scadente
+7d20f2225f	Elmo di cuoio comune
+4cd7a7fc34	Elmo di cuoio pregiato
+5e45013037	Elmo di cuoio benedetto
+0b00b7d2f4	Elmo di metallo maledetto
+7c6912ee0d	Elmo di metallo
+a1d0ca301a	Elmo di metallo scadente
+68400b9d66	Elmo di metallo comune
+e7d46d82d7	Elmo di metallo pregiato
+5736188597	Guanti di cuoio
+90f236e139	Sacco di grano
+815853150b	Ciotola
+556473af7d	Brocca
+492dc4005b	Pentola
+a26a00ed50	Pezza di stoffa
+da1604cc27	Fibule di bronzo
+6feb55a2fe	Fibule d'oro
+3dafb8d67f	Tenaglie
+dedd6a90d1	Pinze
+01b1e0c641	Barra di ferro
+78a21c3264	Punta di lancia
+3888969a68	Secchio di legno
+2103c39733	Secchio d'acqua
+62e848148d	Caraffa
+bf8549c207	Corno
+41c51687f3	Anfore
+c8767b6235	Anfore di vino
+66cc8f53a4	Calice d'oro
+2db331cefa	Piatto
+bbf736b499	Lucerna
+140bb2e6a1	Cucchiaio
+24af4ecffc	Cuscino
+6258e9d26b	Coppa d'argento
+556901418d	Mortaio e pestello
+8ef0d9ea68	Foglio di papiro
+25a6aa866a	Pergamena di registri
+090a3c8078	Pergamena
+bb289b2e55	Pergamena di svago
+7927f13871	Dadi
+d4ffad49b5	Strigile
+16a931b45d	Bisturi
+dd60283dde	Ago
+7863f7503e	Filo
+17fae78a76	Cazzuola
+bdb525090e	Teschio
+58fad162b7	Ossa
+da8ee85554	Frusta
+b2ab4dc8b6	Penna e inchiostro
+400a8e1a7f	Orecchini
+e3bf62bb7f	Spazzatura
+8d8fd6765e	Candela
+b1f1b0b473	Barra di stagno
+3f5a28124f	Barra di piombo
+97993d8e0d	Barra d'argento
+27a01d4772	Ambra
+da32ecab00	Smeraldo
+b217e98c3b	Rubino
+a95e7e23f1	Anello d'argento
+885e65033c	Anello d'oro
+275398093d	Anello ingioiellato
+2c2fe99eb0	Bracciale d'argento
+de388a3ff5	Bracciale d'oro
+ec220b7220	Collana d'argento
+2e5d4d2c69	Collana d'oro
+c09911f38c	Torque
+08eb2742a2	Vischio
+27c40010e3	Erbe curative
+bd629b8423	Erbe
+17fc0cc1ee	Erbe spirituali
+408f2b2139	Erbe energetiche
+2fd6b45560	Infuso
+03ccacefa8	Elisir curativo
+c0c7bf1430	Elisir
+96aec4d67b	Elisir risanante
+9603e0c7f9	Elisir di rapidità
+b3b001d7f8	Elisir d'energia
+7195af1269	Elisir di forza
+c7568fc99f	Balsamo
+722669ce04	Pozione della conoscenza
+5f4632af95	Pozione
+6de0b0c656	Veleno
+646d3b5118	Pozione dell'idiozia
+4c41c8521f	Perg.: Furia di battaglia
+24d793c620	Perg.: Scudo
+e68241d037	Perg.: Lancia di fuoco
+ceab4ddab7	Perg.: Dardi di ghiaccio
+15fd0548e6	Perg.: Eroe d'altri tempi
+024164e22e	Perg.: Chiama aiuto
+fad4ef6133	Perg.: Richiamo bestiale
+a64c9b616b	Perg.: Morso del serpente
+4999ab2c60	Perg.: Apri varchi
+41f149b482	Perg.: Spezza barriera
+c63a94e5ca	Perg.: Guardiano di pietra
+4d1e95cb1e	Perg.: Disgrega spirito
+2ea199d15f	Perg.: Domina vita
+11c7da93a8	Perg.: Devasta vita
+958ff6dcaa	Perg.: Condanna
+4717bc1a0f	Perg.: Protezione maggiore
+21244d2dfd	Perg.: Perdita amara
+893f7e16c4	Perg.: Avvizzimento
+d8d20276b6	Anello protezione maledetto
+96ddaccf58	Anello
+795aaed73b	Anello rigenerazione maled.
+a787b63812	Anello abilità maledetto
+3c9925193f	Anello resistenza maledetto
+bb84f43178	Anello del dolore maledetto
+56ac1d1670	Anello precisione maledetto
+e7f6f1a3c7	Anello del dolore
+652f2e92ee	Anello di precisione
+d4a9215892	Anello protezione benedetto
+51aa3e0b70	Anello rigenerazione bened.
+c3f6290e5d	Anello abilità benedetto
+55b49f2edc	Anello resistenza benedetto
+a0dd99c9fc	Anello del dolore benedetto
+a55f074bb0	Anello precisione benedetto
+e5f6f387b1	Bacchetta di fiamma
+2af4fc97b8	Bacchetta
+4b38eeddda	Bacchetta di ghiaccio
+cb3fc68c33	Bacchetta delle spire
+681ea5367f	Bacchetta del veleno
+2ada66ddf8	Bacchetta disgregante
+8619af0032	Bacchetta di Carrunos
+4d172ac623	Guanti agili
+1fb2c11ac7	Guanti
+b7f670c812	Manopole devastanti
+63673e3584	Manopole
+0b6193d5ee	Guanti maledetti
+fbd55b95de	Stivali delle sette leghe
+cd16f55881	Bracciale della forza
+08b9fcb7a3	Bracciale
+86558d4854	Bracciale della destrezza
+1b788bd5f1	Bracciale dell'intelligenza
+b00f5cf615	Bracciale della resistenza
+4927f4fac1	Bracciale del druido
+c18de91a38	Bracciale del guerriero
+624725756c	Bracciale fortunato
+beb6988c8b	Bracciale della scimmia
+c2ed8533f0	Collana di rubini
+200b37cbaa	Collana
+0ea7da14da	Collana di zaffiri
+9c12492025	Collana di opali
+85802bb809	Collana di giada
+0a59832a83	Collana di rame
+ff1c1ab046	Collana di cristallo
+c8ae58e891	Collana d'osso
+ace5e59e29	Collana d'onice
+e10d934e34	Collana d'ottone
+12759b80cb	Pantaloni potenti di Sylak
+ce2ff610d1	Teschio parlante di Sylak
+a55387593e	Penna astuta di Sylak
+cf6c07e705	Penna
+a087e352e4	Dadi caotici di Sylak
+85dd34e836	Ciotola nutriente di Sylak
+cef29fe737	Mortaio magnifico di Sylak
+766a669d64	Mortaio
+2f250cd6f4	Bisturi etereo di Sylak
+f1d725b574	Rifiuti esuberanti di Sylak
+751d350526	Corno d'aiuto di Sylak
+72cc5ea20b	Stoffa danzante di Sylak
+7369058ae9	Stoffa
+3d0806c394	Ambra illuminante di Sylak
+2eca2312c2	Candela eterna di Sylak
+3e2475d1f0	Lama fomoriana
+5b301b7f5e	Interiora
+8126cb84f1	Amuleto d'ambra
+917904ac8c	Torcia
+43ee9c7f72	Grimaldello
+80ef877596	Grimaldello pregiato
+f8fa0f7fde	Grimaldello magico
+c4a911118a	Pezzo di carta
+fd47b1b965	Vecchi registri
+b0204b6957	Pronto soccorso
+958b01b948	Lama della vendetta
+c4d93702fd	Elmo della furia
+29b791a35b	Elmo
+76f9b4c7ae	Anello della libertà
+103822fa87	Pietra che apre
+e4f2547ade	Stivali maledetti
+ba7cd17668	Verga della discesa sicura
+6e6399e7ba	Pergamena fomoriana
+31f0e185ed	Pergamena delle vegliarde
+c1eb5e5826	Diamante enorme
+b3850e04b5	Diamante
+c2e88915ff	Lama radiosa
+99b5ac03a4	Scudo di Glahz
+0827141931	Scudo
+4d67d97c3e	Cristallo
+4c1eda86ca	Pelliccia scadente
+f53e76b2da	Pelliccia
+09c666f718	Pelliccia pregiata
+5defc21cdb	Pelle di selkie
+4afb55a3ab	Elisir contro la paralisi
+8fa702ff89	Scudo di cristallo
+26352db6aa	Perg. Cerchio delle Bestie
+1321842324	Perg. Cerchio dell'Artificio
+a1826f97a6	Perg. di tutti i Cerchi
+55928d4861	Mantello di pelle di drago
+6e1cf3a2f1	Mantello di seta di ragno
+16369c421f	Rubino del ritorno
+0a88948a4e	Ammazzafomori
+cd78d68801	Soldato romano
+d79f133228	Centurione
+cafcdaf856	Tribunus militum
+db04158b7c	Uomo celta
+9f8f131d8a	Donna celta
+872c91a9d3	Guerriero celta
+c9e4322801	Capo celta
+cd770cb0f1	Druido
+650bec4cf2	Megera
+2c30557d61	Sommo druido
+c9d8692bfc	Vegliarda
+50b6a2c213	Uomo fatato
+24e54814de	Donna fatata
+f54acc1d5b	Guerriero fatato
+b7ceabac01	Signore fatato
+2520830250	Fomoriano
+dcdaeb5523	Grosso fomoriano
+39a8e5c64e	Guerriero goblin
+2ac5c65d18	Capo goblin
+536bfa6328	Sciamano goblin
+9bb6b0f80b	Capo fomoriano
+f895d178f3	Reptrakos
+7d09d488b5	Ragno
+465da38d72	Ragno oscuro
+0e54c726b5	Regina Vedova
+00406b2612	Selkie maschio
+49bbd34d60	Selkie femmina
+ec250edcb1	Grifone
+e4f111bc7d	Corvo
+8f4f722910	Bel
+418c43c7dd	Bestia oscura
+e103439d99	Guerriero spettrale
+d986c9b2a0	Cariatide
+2e910fefcc	Lupo spettrale
+d7f29f6b41	Guerriero del vento
+24c94e321e	Ratto gigante
+ab2c99ed9b	Ratto della peste
+9a21c7b25f	Ratto immondo
+2c3d04a98e	Lupo oscuro
+b6b52cb47d	Folletto
+8ae04bd703	Ragno cattivo
+f1622b3720	Anima perduta
+65d35826af	Dolojan
+7406fa787c	Lucertola di lava
+e1b181d8ab	Hathwisa
+123cc63c5c	Lupo della palude
+6b33132692	Gobo
+011efdeab0	Zombi fomoriano
+674a8e2d6c	Brigid
+1ba8b462b6	Numerius
+323866ff0c	Marcus
+b47734f232	Rhian
+f778d65e33	Signore Relatur
+f8fe020e31	Signore Borak
+0a936ec683	Boutell
+226124617d	Aranea
+96197c545a	Dama delle Rose
+03eb9a2141	Carog
+acb46f8f48	Sylak
+958c2d3177	Ombra di druido
+684dea4ae2	Zombi spirito
+298ffd6fd9	Irnan
+e7d721bc9a	Terreno
+f8b31d59ae	Muro, porta aperta
+8ba403e571	Muro con finestra
+0514f9059f	Muro, varco chiuso
+08d6b50221	Muro, varco aperto
+65129b423a	Muro crepato
+abc488f37a	Albero contorto
+778627418c	Pozza
+a785299162	Recinto
+4c099cffa1	Cancello recinto
+d56de48aea	Sporcizia
+78baebfcb4	Fuoco
+46468b73b1	Legna da ardere
+50efb42de6	Mais
+ea3580dfef	Grano
+d69cc39cfa	Dipinto
+1075c086b7	Trofeo
+f32d0645a8	Armi
+486459596b	Torce
+5910817150	Pavimento con runa
+ce3cb33d48	Altare malvagio
+ec2b14a7dc	Grande pietra
+e36b9765a7	Calderone vuoto
+94a9343436	Calderone con braci
+4ef16dc8e8	Pilastro di legno
+bbf1bbb0cd	Macina
+62f1958ced	Forno ad alveare
+128becceb2	Mucchio di fieno
+02e8701777	Focolare
+213df318da	Cratere
+1b5ef53023	Tappeto di pelli
+3147ddcdbc	Pendio di caverna
+d6ece923b3	Mucchio di teschi
+dbcf803d5d	Triclinio
+f4ba70cf98	Tavolo di marmo
+1bede05d39	Mucchio di sacchi
+c9730b7378	Giara di succo
+63a6d8fccf	Sarcofago
+7d5624d7c4	Pilastro funebre
+379481b029	Scale
+99613c74ce	Bloccato
+de9225f68e	Scogliera
+e57965f736	Forte
+a6fe4bd72f	Edifici
+dc9b19b947	Edifici di legno
+94315c2253	Ingresso di grotta
+70e9038672	Collina con albero
+e7fceb75f4	Ragnatele fitte
+7efa5d84e0	Capanna
+2f168ca563	Pilastri gemelli
+794b762ba8	Moli
+61aa354922	Cerchio di pietre
+acc2fbe321	Muro di legno
+addfc29b82	Torre splendente
+e3b00459a3	Sala di pietra
+27567cb950	Terra
+2ba2b4834c	Terra con ossa
+f7e400b52f	Erba e terra
+0b7eaa708b	Riva
+7f186245bb	Terreno devastato
+abd11534be	Pavimento a mosaico
+4b7caac2db	Oscurità
+e04be92f09	Terreno arato
+abf4331cd5	Pavimento di torba
+1f7a7a64c1	Tappeto
+554df09fac	Rocce
+2dd481c472	Ghiaccio lucente
+c1abbbefa9	Fossa ghiacciata

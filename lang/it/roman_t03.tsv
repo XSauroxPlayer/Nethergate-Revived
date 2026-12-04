@@ -1,0 +1,61 @@
+# Romani, città 3: furiere, palestra e fucina del forte (Quintus, Gnaeus, Brennus)
+7d6a146aea	Quintus
+74bbee97f3	Gnaeus
+d92eccbc24	Brennus
+e59353d4c6	In un forte romano molti hanno potere, chi più chi meno, ma il furiere è padrone assoluto del suo regno vitale. Controlla gli attrezzi e le armi da cui dipende la vita dei soldati, e in genere è trattato con il massimo rispetto.
+3f274ac6bc	Riconoscete subito l'aria cupa e assillata di un centurione preoccupato per lo stato delle sue truppe. Quando un soldato è assegnato a un forte, ci vogliono sforzo e vigilanza continui per tenerlo in forma.
+a5dfca31a6	Con tipica efficienza romana, questo soldato lavora sodo come fabbro del forte. Dalla vita in su è a torso nudo, dalla vita in giù è ancora in tenuta da battaglia, pronto a un attacco. È fradicio di sudore e martella una punta di lancia.
+32b643fb8c	"Chiamatemi Quintus. Benvenuti nel mio magazzino."
+cb66e70c9e	Il centurione vi squadra con qualcosa che somiglia quasi all'approvazione. "Sono Gnaeus. Benvenuti nella sala d'addestramento."
+5ca22e3032	Risponde senza perdere il ritmo del lavoro. Clang. Clang. "Brennus." Clang. Clang. Tap. Tap. Clang.
+fea86d825d	"Be', sono il furiere. Tengo il conto delle provviste e mi assicuro che ognuno abbia quanto basta per il suo lavoro, non di più. Dovreste sapere quanto siete fortunati." Alza le spalle. "Avete qualcosa da vendermi?"
+359832b315	"Cerco di tenere in forma le truppe. Le porto qui, le faccio sgobbare e le rimando strisciando in camerata." Ride.
+e14a908e2c	Si acciglia. Siete chiaramente una distrazione sgradita. "Martello." Clang. Clang. "Quest'arma."
+5a010749ae	"Be', siamo quaggiù in mezzo al nulla e, quasi sempre, dobbiamo arrangiarci. Devo commerciare e racimolare di tutto per avere l'equipaggiamento che ci serve per tirare avanti. Già solo procurarsi carne fresca è una gran seccatura."
+21a29a67da	"Be', gran parte dell'equipaggiamento dobbiamo racimolarlo. Quaggiù ci arrangiamo. Però il buon vecchio comandante Vibius in persona ha detto che devo trovarvi degli oggetti extra. Dovete essere proprio speciali."
+a1507aaf45	Vi squadra da capo a piedi. "Chissà perché?"
+d36413052a	Sorride furbo. "Diciamo solo che non siamo il primo forte romano a nutrirsi soprattutto di bestiole del bosco. O di qualunque altro posto dove le troviamo."
+1cff648132	"A proposito, se vi servono razioni, posso darvi la vostra parte."
+64ca0411c8	Sembra perplesso. "Sapete, sto per conto mio e cerco provviste. Non mi dicono molto. Faccio quello che dice il comandante. Ma di equipaggiamento ce ne arriva davvero poco, soprattutto per un forte di queste dimensioni."
+ee74befaaa	"Non so perché non ce ne mandino di più ma, be', il mio compito non è preoccuparmi, è risolvere il problema. E lo risolvo."
+8de3afd4bd	"Devo commerciare parecchio con i Briganti, la tribù del posto. E con chiunque passi. E con le carovane. Be', con quasi tutti." Ci pensa. "Sapete, siete fortunati, con tutto quello che vi danno."
+3550d0ead6	"Ma posso anche commerciare per conto mio. Se volete fare qualche baratto o comprare altre provviste, ditemelo. Potete anche vendermi delle cose. E me ne intendo: posso identificare gli oggetti che non riuscite a capire."
+ebfd6cea2e	Provviste romane
+06d260ae49	Quintus ha vari oggetti ottenuti in cambio negli ultimi mesi. È un'accozzaglia di provviste. Quasi tutto è rotto o senza valore, ma qualcosa sembra potervi servire.
+8a50eb1e4c	Quintus esamina i vostri oggetti con la sua lunga esperienza di provviste d'ogni genere e fa un'offerta per ognuno di quelli identificati. (Se vi serve identificare degli oggetti, chiedete a Quintus dell'identificazione.)
+afa922f49c	Quintus valuta ognuno dei vostri oggetti. "Sapete, alcune di queste cose sono un po' insolite, ma sto nella Valle dell'Ombra da un po' e ho imparato un paio di cose. Vi dico cos'è ogni oggetto per 5 monete."
+21986afc9a	Alza le spalle, seccato. "Sapete, devo rifornire un forte intero! Senti, tornate tra un po' e avrò qualcos'altro per voi, d'accordo?"
+db164de8a7	Vi dà un fagottino di carne secca e frutta. "Ecco qua. Tornate tra un giorno o due e avrò un altro fagotto per voi."
+982af8a405	"Tornate più tardi! Non ho ancora altro cibo per voi. La frutta non cresce sugli alberi, sapete!"
+385a1de169	Piega la testa e sorride. "Ascoltate. Si sentono i muscoli che si ammosciano, qui intorno. Le armature che si gonfiano per la ciccia che spinge da dentro." Contrae un muscolo. "Ultimamente le truppe si stanno rammollendo."
+a561aa4499	"Voi sembrate ben allenati. Siete stati in marcia di recente, si vede. Comunque usate pure questa sala per esercitarvi. Affinare le proprie abilità non fa mai male. È la via romana. Mai riposare. Andare sempre avanti."
+058ef5ec66	(Qui potete addestrarvi. Per addestrare un personaggio, fate clic sul '?' sotto il suo ritratto.)
+d4fbe90289	Scuote la testa. "Giuro, i soldati sono ogni anno più fiacchi." Prende una palla medica e la lancia un paio di volte, svogliato. "Oggi basta farli lavorare un pochino e crollano."
+5e610ef823	Sorride debolmente. "Be', questo è un forte qualunque. Come di sicuro sapete. Quindi le truppe rallentano. Si adagiano. Niente di strano. Se non le punisco un po', non serviranno all'Impero quando arriverà una battaglia."
+77eb1522bf	"Ultimamente si rammolliscono tutti, anch'io. Da quando siete arrivati il comandante non manda più pattuglie. Sono le creature della Valle: troppo imprevedibili, troppo pericolose. Lascia fare a voi finché non capisce cosa succede."
+f87503b054	"Pessimo modo di gestire la situazione, se volete saperlo."
+40a48aed15	"Siamo Romani! Non dovremmo tenere il grosso dei guerrieri chiuso in un recinto a ingrassare mentre un gruppetto esce a fare il lavoro che dovremmo fare tutti."
+07147758c1	"Non pretendo di capire cosa succede o cosa cerca di fare il comandante. Ma non mi sembra giusto. Tutto qui."
+e455857fe5	Clang. Clang. Clang. "Riparo le cose." Clang. "Qualcuno deve farlo." Clang. Clang. Clang. "Così voi potete andare a esplorare."
+15b0ecfb75	Solleva con le tenaglie la punta di lancia rovente, la esamina, si acciglia e ricomincia a martellarla.
+32523a5ea0	Clang. Clang. Clang. "Sì." Clang. "La gente combatte." Clang. "Le cose si rompono." Clang. "Le armi." Clang. "La gente." Clang. Clang. "C'è chi ripara l'una. Io riparo le altre." Clang. Clang.
+6abf1e99e9	Clang. Clang. "Brutto posto, la valle." Clang. Clang. Clang. "Non mi dispiace passare il tempo qui."
+0a1938115b	Clang. Clang. "Brutto posto, la valle." Clang. Clang. Clang. "Non mi dispiace stare qui." Clang. "Dicono che c'è una creatura." Clang. "Che fa arrugginire le armi." Clang. Clang. "Attenti." Clang.
+1b319466b8	"Potrei parlarvi delle cose là fuori, cose da incubo, ma non mi credereste. Quindi andate a vedere da soli! Vedrete."
+467d37e9b1	"È sempre la stessa storia. In qualche modo dei Romani finiscono quaggiù. Li avvertiamo delle creature della Valle. Ci ridono dietro. Poi vedono i goblin, i folletti e le altre cose, uscite dritte da un incubo."
+d2bc6b7562	"Voglio andarmene da qui. In questo posto c'è magia, e io non ne voglio sapere."
+8d430dd33a	"Sì, magia. Non una maledizioncella da santuario. Parlo di magia vera, che si vede e si sente, che brucia e uccide. Riti oscuri e immondi che possono tentare anche il soldato più fedele."
+405d74ef83	"Mpf. Di certe cose non voglio parlare. Certi saperi hanno un prezzo. Un prezzo alto. Nella Valle potete usare i poteri delle fate. Forse sarà perfino necessario. Ma siate pronti a pagarne il prezzo."
+9b1c1e1a7d	"Niente è gratis. Certe cose si pagano in denaro. Altre col sangue. E per certe cose non basta niente di meno della vostra anima."
+2c0bde62db	"In questi ultimi giorni, con gli attacchi sempre più fitti, i poteri malvagi della valle tentano più che mai. Alcuni soldati hanno provato a scimmiottare i riti oscuri dei druidi," dice con gran disgusto.
+b8fe3db33c	"Altri cercano manufatti magici da usare. Altri ancora hanno provato a portare dalla nostra parte quelle cose malvagie. Nei momenti di prova è più importante, non meno, restare puri da Romani."
+497623601a	"Di sicuro conoscete già i poteri che si possono evocare, se ci si lascia corrompere abbastanza dalle pratiche selvagge della Valle dell'Ombra."
+554ce898d4	"I Romani non hanno conquistato il mondo con la debolezza. Ciò che abbiamo ce lo siamo guadagnato con le nostre credenze, non con le loro."
+4da2e2691c	Incredibilmente, smette di martellare per un attimo. "Una pattuglia, di recente. Valius. Era un... un caro amico. È morto. Una delle creature grosse, quelle pelose, gli è arrivata alle spalle." Parla di un fomoriano. "Gli ha spaccato la testa."
+4b2a50dfca	"Potete farmi un favore. Un grande favore."
+6fc42c237d	"Uccideteli. Uccideteli tutti. Nessuno di loro merita di vivere. Niente pietà. Devono pagare tutti." Riprende a martellare.
+2eca12b758	"Abbiamo servito insieme a lungo. Ci siamo guardati le spalle in molte campagne. Di sicuro capite."
+896cb13d9a	Si volta e assesta un colpo feroce alla spada su cui lavorava, ammaccandola. Poi, ancora più irritato, sospira e si rimette a riparare il danno.
+4451eacb0e	"Non fatemi perdere tempo!"
+e1eaa45017	"Mpf. Non ho tempo per queste cose."
+0119a6c25a	Continua a martellare, ignorandovi.

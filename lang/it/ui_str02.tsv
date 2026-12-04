@@ -1,0 +1,303 @@
+# Interfaccia, stringhe 2100-2734: incantesimi, abilità, tratti
+0dc960544e	Cura lieve
+39699ce35d	Purga veleno
+76298e5a93	Vigilanza
+87272fae49	Guarigione
+ea924f72d3	Ripresa
+09ddceb297	Libera mente
+418f7fc43e	Guarigione totale
+6291d8758a	Risveglia morti
+8aa6bcd35c	Furia di battaglia
+7c1e410c1a	Scudo
+a23d6b251f	Lancia di fuoco
+22d749bbb5	Piedi d'argento vivo
+50b6a5f563	Cerimonia bestiale
+6e41ef6810	Dardi di ghiaccio
+ae25628b41	Colpo al cuore
+8055cee40c	Eroe d'altri tempi
+e4a849b9b7	Chiama aiuto
+73b722ce76	Morso del serpente
+b91ed6a973	Spire del serpente
+bc920c08a9	Ammalia bestia
+d7f00a916d	Richiamo bestiale
+b74a589b44	Cattura anima
+8e1c9a6539	Simulacro
+26dcf0baf6	Bestia possente
+90aec9be49	Crea luce
+e78fa57555	Vista penetrante
+4e3e6cf7b7	Apri varchi
+23dd98e5ca	Togli maledizione
+24bc166897	Parola di ritorno
+83bfed53ee	Crea cibo
+cedf3a44c5	Spezza barriera
+aafdbcb822	Guardiano di pietra
+7f6435e251	Disgrega spirito
+625c3333f7	Spezza sigillo
+ad98fdbb4c	Cerimonia spirituale
+342cbfb68a	Devasta vita
+eace838099	Domina vita
+ed01b73f50	Lancia dell'anima
+859d60702b	Chiama spiriti
+b3e6719cf8	Condanna
+22ca54391e	Resurrezione miracolosa
+db251a7672	Guerrieri del vento
+3b1a0dbe50	Chiama la caccia
+cacba22824	Crea elisir
+11a6277398	Nubi di notte
+20f640951f	Evoca aiuto
+f6ac539d64	Spruzzo corrosivo
+45205d921b	Legami invisibili
+0d680b7c25	Ragnatele saltanti
+fa01978f91	Raggio di Carrunos
+c5a8f91b58	Perdita amara
+62a4658a40	Protezione maggiore
+6139262da0	Avvizzimento
+949c03ff99	Cura 2-8 punti di danno.
+255fbecc62	Questo potente ricostituente cura (2-8 + Bonus/2) punti di danno a un personaggio.
+99bcfcaea9	Allevia gli effetti del veleno.
+83681d54a5	I colpi di qualche creatura vi riempiono le vene di un veleno letale e lento. Per fortuna questo incantesimo previene 3-12 + Bonus punti di danno da veleno a un personaggio avvelenato.
+3aaf17a940	Sveglia un personaggio addormentato,
+4120449695	o protegge un personaggio sveglio dal sonno.
+9f7537e942	Quando uno dei vostri personaggi viene addormentato con la magia, questo incantesimo lo sveglia. Se viene lanciato su un personaggio sveglio, lo protegge dal sonno.
+8b85de0feb	Cura 3-18 punti di danno.
+403ec85250	Quando una ferita è troppo grave per Cura lieve, potete provare questo incantesimo. Cura (3-18 + Bonus) punti di danno, rimettendovi in azione molto più in fretta.
+75f70cf88a	Cura veleno e malattie.
+0950c1db7e	Sostanze impure vi intasano le vene? Questo potente incantesimo elimina del tutto veleno e malattie da un personaggio colpito.
+85265e05e5	Cura un personaggio ammaliato o paralizzato.
+9de23b8309	Certi mostri molto pericolosi possono paralizzarvi o annebbiarvi la mente e mettervi contro i vostri alleati. In quel caso, questo incantesimo riporta una vittima di questi effetti in uno stato vigile e lucido.
+cc00fa0328	Cura le ferite, il veleno
+9983735ecc	e le malattie.
+dd61347a69	È l'incantesimo di guarigione più potente del Cerchio della Salute. Ripristina tutti i punti salute di un personaggio, cura ogni veleno ed elimina ogni malattia.
+1df38318b9	Riporta in vita un personaggio morto.
+fe7dc652f4	Il potere di alcuni druidi basta perfino a riportare i vostri alleati da oltre il velo della morte. Per lanciarlo serve il Balsamo della vita. Non funziona sui personaggi ridotti in polvere.
+f25eb1e06a	Benedice un personaggio.
+ccdfff5d45	Dà a un personaggio (1-3 + Bonus/3) livelli di benedizione. Ogni livello aumenta la probabilità di colpire in combattimento del %5 e il danno di 1. La benedizione svanisce lentamente col tempo.
+049f3b8ae4	Protegge un personaggio.
+b6952dbdae	Dà a un personaggio (1-3 + Bonus/3) livelli di scudo. Ogni livello riduce la probabilità di essere colpiti in combattimento del %5 e il danno di 1. Lo scudo svanisce lentamente col tempo.
+96f94d7bb5	Scaglia un proiettile di fuoco.
+8afd74936e	È il primo degli incantesimi che infliggono danni. Colpisce un nemico con una lancia di fuoco, infliggendo un discreto danno.
+3ac98842f0	Velocizza un personaggio.
+5326ab7319	Fa muovere un personaggio molto più in fretta, raddoppiando il numero delle sue azioni in combattimento. L'effetto dura (3-5 + Bonus/3) turni di combattimento.
+6846d7958a	Benedice, protegge e velocizza
+681c2ffeb5	tutto il gruppo.
+c83ea407bc	Questo potente rito riempie il gruppo del potere di bestie feroci. Ogni personaggio riceve gli effetti di Furia di battaglia, Scudo e Piedi d'argento vivo. Avanti!
+3d38d75e26	Scaglia diversi proiettili di ghiaccio.
+b99d8add16	Devastate i nemici con lance di ghiaccio scagliate nell'aria contro di loro. Questo incantesimo crea (1 + Bonus/4) schegge di ghiaccio, che devono colpire nemici diversi.
+09d6c45092	Infligge un colpo enorme
+5580ae2da1	a un bersaglio vivente.
+a29c47956f	Alcuni druidi sanno afferrare e fermare il cuore di un nemico vivente, infliggendo un danno devastante. Non è un bello spettacolo. Funziona solo sugli esseri viventi che hanno davvero un cuore.
+ab2b880716	Rende un personaggio
+4c37ac1dfe	incredibilmente potente.
+f08f07fe9d	Questo potente rito rende uno dei vostri alleati incredibilmente potente, rapidissimo e ben protetto. Si dice che, per poco tempo, renda il personaggio perfino indistruttibile.
+2b08592416	Evoca alcune piccole bestie.
+68ade95ee0	I druidi esperti nel Cerchio delle Bestie sanno evocare bestie che aiutano in battaglia. Questo incantesimo porta (1 + Bonus/5) piccoli animali, che restano e combattono dalla vostra parte per poco tempo.
+a4fa27dd3c	Avvelena diversi nemici.
+a063f7c4ce	Non solo i nemici a volte vi avvelenano, ma potete ricambiare il favore. Questo incantesimo riempie di veleno (1 + Bonus/3) bersagli, danneggiandoli di continuo durante il combattimento.
+d74449092f	Rallenta diversi nemici.
+111d7de169	Questo potente incantesimo stringe (1 + Bonus/3) nemici in legami invisibili, facendoli muovere più lentamente. Avranno solo metà del numero normale di azioni in combattimento.
+deb7d735ec	Ammalia una bestia.
+4746e7b594	Un druido esperto sa controllare e domare un animale con la magia. Questo incantesimo può ammaliare una bestia, facendola combattere dalla vostra parte per poco tempo. Funziona solo sugli animali (giganti o normali).
+d778fdc294	Evoca diverse bestie.
+aa3ab8dc95	Con l'aumentare del vostro potere potrete chiamare in aiuto creature sempre più grandi. Questo incantesimo evoca (1 + Bonus/6) animali di taglia media che combattono con voi per poco tempo.
+caa7da3e21	Copia un mostro da evocare
+7a07b57b1b	lanciando Simulacro.
+1d0543b30b	Se l'incantesimo riesce, la vostra mente conterrà un'immagine perfetta del bersaglio. Potrete poi clonare la creatura lanciando Simulacro. Non funziona sui normali umani o sulle fate.
+0f37ff95ea	Evoca un mostro catturato
+4e332c04fd	con Cattura anima.
+7287c21c09	Con questo incantesimo potete creare una copia di una creatura catturata con Cattura anima. Più la creatura evocata è potente, meno tempo resterà ad aiutarvi.
+82d3218a45	Evoca diverse bestie enormi.
+97e036408c	Questo incantesimo evoca le creature più grandi nei dintorni e le porta a combattere possenti dalla vostra parte. Porta (1 + Bonus/7) bestie enormi.
+2fc5d98352	Crea luce.
+3a9d246a75	Non dovete più temere il buio di grotte e sotterranei. Questo incantesimo crea una luce magica che dura (50 + 5 * Bonus) turni.
+d80c483a81	Aggiunge alla mappa il terreno
+c415b9df1c	circostante.
+4060036df4	Avete una visione magica di tutto ciò che vi circonda, anche di ciò che sarebbe nascosto dai muri. Queste zone compaiono poi sulla vostra mappa. Può aiutarvi a trovare zone nascoste.
+0080521131	Apre tutte le porte vicine.
+71a14d95ac	Quando lanciate questo incantesimo, ogni porta chiusa a chiave entro due spazi può aprirsi. Alcune porte richiedono più lanci, e alcune poche sono immuni a questo incantesimo.
+4b5cf054fe	Toglie la maledizione agli oggetti
+cd9a9aceef	del personaggio.
+1d1bc6f1d5	Alcuni oggetti sono maledetti. Quando li equipaggiate, non si possono togliere. Lanciato su un personaggio con un oggetto maledetto, questo incantesimo può togliere la maledizione.
+edef9b0bfc	Vi riporta dove siete partiti.
+86cd0049a6	Questo incantesimo porta all'istante i vostri avventurieri appena fuori dalla città da cui siete partiti.
+fdf44ba083	Crea del cibo.
+ddd49b2163	Le avventure a volte possono portarvi dove il cibo scarseggia pericolosamente. Questo incantesimo fa comparire dal nulla pasti commestibili (anche se poco appetitosi). Crea (2-8 + Bonus/2) unità di cibo.
+592a62ac02	Distrugge le barriere magiche vicine.
+b39d8f9773	A volte una potente barriera magica vi sbarrerà la strada. Questo incantesimo ha una piccola probabilità di distruggere ogni barriera del genere entro due spazi da chi lo lancia.
+c1d618c4bb	Evoca un guardiano di pietra.
+3b1c552e22	Il rito più potente del Cerchio dell'Artificio rivolge la terra stessa contro il nemico. Plasma la terra in una statua letale, che combatte per voi per poco tempo.
+c944dcab94	Danneggia gravemente uno spirito
+569ed501ef	(non morto o demone).
+7972889410	Questo incantesimo scaglia un dardo di energia luminosa, lieta e positiva, che infligge un duro colpo a un non morto o a un demone. Gli altri esseri non vengono colpiti.
+71121da7af	Spezza i sigilli magici vicini.
+3ff0d6c5cf	Ogni tanto, molto di rado, troverete un oggetto o un luogo su cui è stato posto un sigillo magico. Quando un oggetto del genere è entro due spazi da chi lancia questo incantesimo, il sigillo si spezza.
+0166e830e4	Cura tutto il gruppo ed elimina
+6808130fb2	gli effetti negativi.
+5a0bb2365a	Cura tutti i membri del gruppo ed elimina ogni effetto negativo che vi affligge (veleno, malattia, paralisi, ecc.).
+6f7e564829	Danneggia, rallenta e maledice
+2ce0d1bfe7	un bersaglio vivente.
+d6b58669db	Questo incantesimo crudele e maligno danneggia, rallenta e maledice un bersaglio vivente. Ma funziona solo sui nemici vivi, non per esempio su statue o non morti.
+377e8dd76b	Ammalia un bersaglio vivente.
+714130915e	Cercate di impadronirvi del cervello di un nemico e di costringerlo a combattere dalla vostra parte per poco tempo. Potrebbe non riuscire, e funziona solo sugli esseri viventi (non, per dire, sui non morti).
+4f32af3c31	Scaglia diversi potenti
+92430d648c	dardi magici.
+d279e1f3ff	Scagliate (1 + Bonus/7) potenti dardi di energia magica, ognuno dei quali infligge un duro colpo al suo bersaglio. Ogni dardo deve colpire un nemico diverso.
+81d58e8637	Evoca diversi spettri.
+ea6b1cc02c	Quando lanciate questo incantesimo, compaiono vicino a voi diversi spettri che distruggono i vostri nemici. Restano per un po' e poi scompaiono.
+ea4a16433e	Devasta un bersaglio.
+5168b08007	Infliggete (10-100 + Bonus) danni a un bersaglio. Questo danno non si può ridurre né prevenire. Questo incantesimo straordinario è noto solo nelle leggende. Probabilmente nessuno lo conosce più, se mai qualcuno l'ha conosciuto.
+c6acd41d46	Riporta in vita un personaggio morto,
+98fb872e89	ridotto in polvere o in pietra.
+b430fc86ae	È il ricostituente definitivo. Riporta in vita uno dei vostri personaggi, anche se è stato ridotto in pietra o in polvere. Per lanciarlo serve il Balsamo della vita.
+04bd193907	Evoca diversi guerrieri del vento.
+bff7170fc3	Evocate (1 + Bonus/8) guerrieri del vento che combattono dalla vostra parte. I guerrieri del vento sono velocissimi, difficilissimi da colpire, e colpiscono in modo devastante.
+f3109f0a86	Evoca diversi lupi spettrali.
+b49cc3e2f9	Fate scendere una piccola parte della Caccia del Vento. Compaiono diversi segugi del vento di Carrunos, che dilaniano e uccidono chiunque vi si opponga.
+d8d8e2dd46	Trasforma un punto abilità in un
+dee8c91d9f	potente elisir curativo.
+9b4b19c604	Questo straordinario incantesimo prende parte della vostra energia vitale e la trasforma in una pozione ricostituente incredibilmente potente. Chi lo lancia perde un punto abilità e ottiene l'oggetto.
+b737d50b9b	Danneggia gravemente alcuni bersagli.
+bc60215318	Questa formula leggendaria è il più potente incantesimo di danno conosciuto. Colpisce ciascuno di (1 + Bonus/2) bersagli per 5-50 punti di danno.
+47a4e81003	Il Bonus di un incantesimo è la vostra Intelligenza più la vostra abilità nel cerchio di quell'incantesimo.
+456ee7c12c	Gli incantesimi del Cerchio Oscuro sono bizzarri e arcani, ben oltre la comprensione di mortali come voi. Finché non riuscirete davvero a impararli, non potrete scoprire che cose meravigliose fanno.
+f11b61bc6f	Si può lanciare in qualunque momento.
+e9ef9a2b86	Si può lanciare all'aperto.
+a246bb575c	Si può lanciare in modalità Città.
+f380430626	Si può lanciare in modalità Combattimento.
+5010452d5d	Si può lanciare in modalità Città o Esterni.
+87211abb63	Si può lanciare in modalità Città o Combattimento.
+24d3e4fdd9	Forza
+585f02aaec	Destrezza
+c698f940a0	Intelligenza
+cf64271426	Costituzione
+488af0a5a7	Armi da mischia
+ee200b3d8a	Lance
+6fac5eadf3	Giavellotti
+0eb796e65c	Fionde
+405eb5a965	Uso armatura
+7d812b6c0c	Furia
+839bf63d50	Robustezza
+3c284a10d0	Difesa
+c188083222	Addestram. romano
+1129692222	Bacchetta di cristallo
+9517dd9474	Druidismo
+373f84eb22	Cerchio Salute
+1d7347f676	Cerchio Guerra
+0b508a6bdb	Cerchio Bestie
+587f007d05	Cerchio Artificio
+3634c6f089	Cerchio Spirito
+016e9266cd	Primo soccorso
+c66d9369cd	Erboristeria
+ce6f243539	Uso attrezzi
+2639b3aa7f	Conosc. delle fate
+2e7d5fc0ef	Arte dei boschi
+79b3c157ee	Commercio
+1c295a8aa5	Fortuna
+45a7fe0b04	Salute massima
+e74edd0ce8	Energia magica
+1d2a38a8a9	Resist. al veleno
+ffd6140e94	Resist. alla magia
+dcd5abfb0d	Volontà
+9b2999d3b7	Lettura rune
+a24f2be392	Conosc. oggetti
+9da4211bce	Pozioni
+0739e36ddc	Alcune abilità all'inizio non sono disponibili, ma più avanti potrete impararle in circostanze speciali. Non potete mai allenarvi in queste abilità: dovete farvele insegnare da certi personaggi.
+3ffd67f55f	Quanto siete muscolosi. Influisce su quanto potete trasportare e su quanto danno fanno i vostri colpi in combattimento.
+b443e4c157	Quanto siete svelti. Vi aiuta ad agire prima in combattimento, a colpire più spesso con armi da mischia e da lancio e a essere colpiti meno dai nemici.
+998f5e2ba8	Quanto siete bravi a ragionare e a risolvere problemi. Un personaggio con intelligenza alta avrà incantesimi molto più potenti.
+472a8a8546	Misura quanto siete robusti. Più costituzione avete, più salute avrete, e meno vi colpiranno veleni e afflizioni simili. Aiuta anche a resistere alla magia nociva.
+5d8c8d6d28	La probabilità base di colpire in combattimento con un'arma da mischia (es. spada, ascia, mazza) è %30 + %5 per ogni livello di Armi da mischia. Il valore base di questa abilità è (FOR + DES) / 4.
+b4d4ed6000	La probabilità base di colpire con una lancia in combattimento è %30 + %5 per ogni livello di Lance. Il valore base di questa abilità è (FOR + DES) / 4.
+8f2272891b	La probabilità base di colpire con un giavellotto lanciato è %40 + %5 per ogni livello di Giavellotti. Il valore base di questa abilità è (DES) / 3.
+038841b773	La probabilità base di colpire con un sasso da fionda è %30 + %5 per ogni livello di Fionde. Il valore base di questa abilità è (DES) / 3.
+5f5521b7e2	Indossare un'armatura riduce la probabilità di colpire in combattimento. Ogni livello di Uso armatura riduce questa penalità del %5. Il valore base di questa abilità è DES / 4.
+3bb5f87c4b	Ogni livello di Furia vi dà un %5 in più di probabilità di colpire in mischia e fa fare un punto di danno in più ai vostri colpi, ma rende anche i nemici più probabili del %5 di colpirvi. Il valore base di questa abilità è 0.
+261a873e88	La Robustezza fa da armatura naturale. Ogni livello di robustezza ha una probabilità di ridurre di 1 il danno delle armi nemiche. Il valore base di questa abilità è COS / 3.
+98eef6ab57	La Difesa vi aiuta a evitare i colpi dei nemici. Ogni livello di Difesa riduce del %4 la loro probabilità di colpirvi in mischia. Il valore base di questa abilità è DES / 3.
+ffb57029d5	L'addestramento militare romano era senza pari ai suoi tempi. Ogni livello di Addestramento romano aumenta del %4 la probabilità di colpire con qualunque arma. Il valore base di questa abilità è 0.
+8b148efd32	La probabilità base di colpire in combattimento con uno degli strani bastoni di fuoco magici delle fate è %30 + %5 per ogni livello di Bacchetta di cristallo. Il valore base di questa abilità è DES / 3.
+88b7b3c14d	È la conoscenza di base necessaria per lanciare incantesimi druidici. Non potete impararne nessuno finché non acquistate un po' di questa abilità. Il valore base di questa abilità è INT / 2.
+7a1295ef7a	Per ogni livello di questa abilità potete lanciare un incantesimo del Cerchio della Salute. Il valore base è 0. Non può superare la vostra abilità di Druidismo.
+5a34f79cfe	Per ogni livello di questa abilità potete lanciare un incantesimo del Cerchio della Guerra. Il valore base è 0. Non può superare la vostra abilità di Druidismo.
+8bcef09265	Per ogni livello di questa abilità potete lanciare un incantesimo del Cerchio delle Bestie. Il valore base è 0. Non può superare la vostra abilità nel Cerchio della Guerra.
+d4754d2ea1	Per ogni livello di questa abilità potete lanciare un incantesimo del Cerchio dell'Artificio. Il valore base è 0. Non può superare la vostra abilità nel Cerchio della Salute.
+b07be916f5	Per ogni livello di questa abilità potete lanciare un incantesimo del Cerchio dello Spirito. Il valore base è 0. Non può superare la più bassa tra le vostre abilità nel Cerchio delle Bestie e nel Cerchio dell'Artificio.
+edfa693169	Potete usare il Primo soccorso (nel menu Azioni) per curare i personaggi feriti. Più abilità dà più cura. Se l'abilità è bassa, potreste fare danni. Il valore base di questa abilità è INT / 4.
+2837cbe7f3	Indica quanto ne sapete di erbe e pozioni. Vi aiuta a trovare erbe nelle terre selvagge e migliora la vostra abilità con le Pozioni. Il valore base di questa abilità è INT / 4.
+23162f71a1	Quanto siete bravi con semplici congegni meccanici, per esempio scassinare serrature e disinnescare trappole. Basta che ce l'abbia un solo personaggio. Valore base: (INT + DES) / 4.
+070d85fd4d	Quanto ne sapete del funzionamento dei regni fatati. Aiuta con diverse abilità di conoscenza, e potrebbe tirarvi fuori dai guai in incontri speciali. Più ce n'è nel gruppo, meglio è. Valore base: 0.
+4cca3407ea	Quanto siete bravi a orientarvi nelle terre selvagge. Vi aiuta a evitare i mostri erranti all'aperto e a trovare le erbe per le pozioni. Il valore base di questa abilità è 0.
+653eae2044	Quanto siete bravi a trattare con i mercanti. Più ce n'è nel gruppo, più denaro ricavate vendendo i vostri oggetti. Il valore base di questa abilità è INT / 2.
+7a3be45fc2	Vi aiuta ogni volta che intorno a voi succede qualcosa di casuale. Cioè spesso. Il valore base di questa abilità è 0.
+48c06a732e	Quanto danno potete sopportare prima di morire. Il valore base di questa abilità è 7 + COS + la somma di tutte le vostre abilità con le armi.
+24cd9a6e56	Quanta energia avete per lanciare incantesimi. Il valore base di questa abilità è INT + la somma di tutte le vostre abilità di Druidismo.
+2b88928a38	Vi aiuta a resistere agli effetti del veleno. Ogni livello aumenta del %5 la probabilità di resistere a un attacco velenoso. Il valore base di questa abilità è COS + ROB + FRT.
+8211ea3091	Vi aiuta a resistere agli effetti degli attacchi magici. Ogni livello aumenta del %5 la probabilità di resistere alla magia. Il valore base di questa abilità è COS + DRU + FRT.
+6de62c0e3a	Vi aiuta a resistere agli effetti di ammaliamento e paralisi. Ogni livello aumenta del %5 la probabilità di resistere. Il valore base di questa abilità è INT + DRU + FRT + ROM.
+bf517d922e	Vi aiuta a capire le rune e le scritte strane che trovate nei viaggi. Più ce n'è nel gruppo, meglio è. Il valore base di questa abilità è INT + DRU + FAT.
+7ad88d8268	La Conoscenza oggetti vi aiuta a identificare gli oggetti trovati nei viaggi. Se ce n'è abbastanza nel gruppo, gli oggetti che trovate verranno identificati. Il valore base è INT + DRU + ATT + FAT.
+ea8e45ae08	Serve a preparare pozioni. Per usare una ricetta, l'abilità Pozioni del personaggio dev'essere abbastanza alta. Più è alta, più è probabile riuscire. Valore base: ERB + FAT + SOC / 2.
+6094f7875c	Forza (FOR)
+8d36f7565c	Destrezza (DES)
+a7281c4f2c	Intelligenza (INT)
+18a29f581b	Costituzione (COS)
+2beac22dee	Armi da mischia (MIS)
+2da3ceee7d	Lance (LAN)
+0e588bda7a	Giavellotti (GIA)
+41f3cac827	Fionde (FIO)
+7863071827	Uso armatura (ARM)
+5a1c7045b7	Furia (FUR)
+4873e1eb54	Robustezza (ROB)
+52dc5369e8	Difesa (DIF)
+9b8c41e829	Addestram. romano (ROM)
+77bc841c39	Bacchette (BAC)
+615c5f718e	Druidismo (DRU)
+0e82d405e2	Cerchio Salute (CSA)
+2671bedfa3	Cerchio Guerra (CGU)
+83ad7aa50f	Cerchio Bestie (CBE)
+0afdbe5070	Cerchio Artificio (CAR)
+0e43a0a780	Cerchio Spirito (CSP)
+ed48ab18c6	Primo soccorso (SOC)
+bdeb98f605	Erboristeria (ERB)
+0bf0281456	Uso attrezzi (ATT)
+48d1e89ba9	Conosc. delle fate (FAT)
+8e9b6adfab	Arte dei boschi (BOS)
+bcfbc118ce	Commercio (COM)
+b76426a58d	Fortuna (FRT)
+8d82f4f5c2	Salute massima (SM)
+c8a5a3909f	Energia magica (EM)
+27f21741bd	Resist. al veleno (RV)
+392b963ef3	Resist. alla magia (RM)
+b76aa64eba	Volontà (VOL)
+3d9b2871d8	Lettura rune (LR)
+d3e5dc7b6b	Conosc. oggetti (CO)
+18e916ae6f	Pozioni (POZ)
+ef36331439	Sangue fatato
+95e6dab2c8	Tempra d'acciaio
+ecf72e8386	Dita agili
+cc40d037ce	Recupero
+03523484c3	Signore delle bestie
+48f5eb03a9	Piè veloce
+78a70a6392	Fata familiare
+bb374df192	Conosc. della natura
+b1d30384cc	Molto vigile
+0097d20c4c	Guerriero possente
+23d0e33f4d	Nato sfortunato
+78b3877a35	Fiacco
+8d39bb6791	Gracile
+aeb315dee0	Furia cieca
+ff6f8cdfea	Mente razionale
+d6ed652100	Siete nati sull'isola di Britannia, e uno dei vostri antenati era un po' esotico. Per questo la magia ha meno effetto su di voi, e a volte il popolo fatato vi tratterà con più gentilezza.
+05e9b693ab	A guardarvi non si direbbe, ma siete nati con una costituzione eccezionalmente forte. Armi e veleni avranno meno effetto su di voi.
+962730678f	Avete un talento naturale con quelle nuove diavolerie chiamate serrature, e le trappole sono molto meno pericolose per voi.
+bc4d64dcf1	Quando qualcosa vi ferisce, vi riprendete più in fretta. La vostra guarigione naturale è più rapida, e le malattie vi colpiscono meno.
+6ab847d837	Piacete agli animali. Molto. Anzi, a volte, quando siete nei guai, potete chiamare degli animali in vostro aiuto. (È un comando del menu Azioni.)
+5b601a0639	Su di voi non cresce il muschio. Vi muovete molto più in fretta degli altri. Agirete prima in combattimento, e a volte potrete perfino fare azioni in più.
+738da55425	In passato avete avuto la fortuna di ricevere una benedizione. Per questo ogni tanto potete chiamare una fata in vostro aiuto. (È un comando del menu Azioni.)
+a295343912	Gli uccelli, i cespugli e tutti gli animaletti del bosco sono vostri amici. Potete approfittarne. Sapete cacciare e trovare cibo all'aperto.
+4f178ba57d	Per dirla con gentilezza, siete un po' iperattivi. Per fortuna, proprio per questo, resistete meglio al sonno e alla paralisi magici.
+d9ca226690	Siete combattenti nati. Ogni arma è vostra amica, e ogni bersaglio si butta incontro ai vostri colpi. In combattimento colpite molto più spesso, e i vostri attacchi fanno più danni.
+90bf232137	Siete nati sotto una cattiva stella. Siete giù da quando avete cominciato a gattonare. Se non fosse per la sfortuna, non avreste nessuna fortuna.
+2362d2a1a0	Avete sempre un po' sonno. Siete fiacchi. Un po' lenti. Per questo in combattimento avrete sempre meno punti azione. Almeno avete più tempo per fermarvi ad annusare i fiori.
+27ea323e78	Eravate un bambino malaticcio, e il duro mondo antico non vi ha trattato bene. Malattie e veleni avranno su di voi un effetto più forte, e la vostra tosse continua darà fastidio agli amici.
+bfd35aeac5	Avete un carattere esplosivo. In combattimento siete sempre sul punto di andare su tutte le furie. Quando succede, i vostri attacchi fanno più danni, ma i nemici vi colpiscono molto più facilmente.
+9ca63b1c68	I Greci hanno portato un'epoca più scientifica e razionale, e voi ci avete creduto in pieno. Tutta questa roba magica vi infastidisce. Non potete usare oggetti magici, e ogni incantesimo che lanciate sarà debolissimo.

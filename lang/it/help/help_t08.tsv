@@ -1,0 +1,15 @@
+# Aiuto 8: la schermata dei personaggi
+fb727e10be	Sezione 5 - La schermata dei personaggi:
+42aabdb583	Quando fate clic sul punto interrogativo sotto il ritratto di un personaggio, aprite la schermata dei personaggi, una delle funzioni più utili di Nethergate. Potete scoprire quasi tutto sui vostri personaggi, e anche addestrarli.
+2151d764e7	Queste sono le aree della schermata dei personaggi:
+4524b5d004	Elenco delle abilità -{0}{1} le abilità del personaggio sono elencate nella metà sinistra della schermata. Fate clic sul nome di un'abilità per vederne la descrizione in alto a destra. La prima colonna indica il livello base dell'abilità, la seconda quanti livelli avete comprato, la terza quanti punti abilità costerà il livello successivo e la quarta il valore totale dell'abilità.
+7d969107ed	Quando siete nella sala d'addestramento del Forte della Valle dell'Ombra (per i Romani) o di Nethergate (per i Celti), facendo clic sul nome di un'abilità compaiono a destra una freccia in su e una in giù. Usatele per comprare altri livelli dell'abilità. In fondo vedete quanti punti abilità avete.
+ed0fb8448b	Alcune abilità sono indicate come ???. Sono abilità in cui non potete addestrarvi: dovete farvele insegnare apposta in certi luoghi nascosti delle città e dei sotterranei della Valle dell'Ombra.
+f7aa436b91	Area della descrizione -{0}{1} ogni volta che volete sapere cos'è qualcosa, sceglietelo, e la sua descrizione comparirà in quest'area.
+251100c765	Altro -{0}{1} in quest'area sono descritte tutte le altre caratteristiche del personaggio. Fate clic su una delle opzioni in basso (altre abilità, Pozioni eccetera) e vedrete cosa avete. Gli argomenti sono:
+0c669cd655	Altre abilità:{0}{1} elenca le 8 abilità secondarie (come Salute e Pozioni) e i loro valori.
+2b2aaf91e4	Tratti:{0}{1} i vantaggi e gli svantaggi di questo personaggio.
+4867437436	Oggetti speciali:{0}{1} gli oggetti speciali trovati durante le avventure, come chiavi e manufatti rari. Quando siete in un luogo dove uno di questi oggetti serve, lo usate automaticamente.
+89ada568fb	Pozioni:{0}{1} le ricette di pozioni che avete trovato. Le ricette che conoscete sono scritte in scuro.
+67618b5ded	Cerchi di incantesimi:{0}{1} le sei classi di incantesimi. Gli incantesimi che conoscete sono scritti in scuro. Non potete sapere cosa fanno gli incantesimi del Cerchio Nether finché non li trovate.
+1d4fbb48c7	Quando avete finito con la schermata dei personaggi, scegliete Done.

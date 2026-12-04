@@ -1,0 +1,101 @@
+# Romani, città 0: dialoghi del forte (Decimus, Servius, Appius)
+4135b65a2a	Decimus Didius Fulvus
+9d1dfbaaac	Tesserarius Servius
+cd6bd5e2f0	Appius
+0d6762349f	Incontrate il Praefectus Castrorum, l'organizzatore del campo. È un giovane sui venticinque anni, sorprendentemente giovane per un incarico così importante. Ha però occhi vivaci e sembra calmo, organizzato e competente.
+533b32965c	Incontrate un soldato piccolo e nervoso, con lunghi capelli unti. Sta vicino alla porta ovest e tiene d'occhio con attenzione quello che succede intorno.
+8ffc7c1ec8	Questo soldato romano ha l'armatura lucidata a specchio, al punto che quasi risplende, e cammina con un orgoglio e un portamento insoliti per un semplice principalis.
+e90c91a662	"Mi chiamo Decimus Didius Fulvus. Benvenuti nel mio ufficio. Ditemi pure se posso aiutarvi." Sembra contento che siate qui, ma osserva con attenzione ogni vostra reazione.
+bac80f81d2	"Sono Servius, il Tesserarius. Salve." Il Tesserarius è il soldato incaricato di dare a tutti gli altri le parole d'ordine del giorno.
+0907b2c75a	"Mi chiamo Appius. Sono il Signifer della mia centuria." Questo spiega il suo portamento fiero. Il signifer porta l'insegna della centuria: un grande onore e una responsabilità solenne.
+d5c87e5b15	"Sono l'organizzatore del campo. Aiuto il comandante tenendo in ordine gli affari quotidiani della fortezza." Indica le pile di pergamene sulla scrivania, fitte di minuzie burocratiche.
+806275b553	"Be', do le parole d'ordine ai soldati. E tengo d'occhio le cose per il comandante."
+ae25124cab	"Oh, le solite cose da soldato. E poi," aggiunge con modestia, "porto l'insegna della mia centuria."
+b8f77fa9d8	"Mi assicuro che abbiamo abbastanza cibo e armi, che i buchi nelle mura siano riparati, che non vada a fuoco niente, cose così. I dettagli importanti e noiosi. Poco che vi riguardi."
+cacf12fad3	"Però, oltre agli altri compiti, raccolgo anche informazioni. Posso darvi un aiuto prezioso per le missioni che vi affida il comandante."
+88e97e652b	"Ho il grande onore di servire sotto il mio mentore, Vibius Valerius. Anzi, servo direttamente sotto di lui da alcuni anni. È un grande Romano e un capace amministratore di questa fortezza."
+bef12d724f	"Andate da lui il prima possibile. È nel grande ufficio a est."
+4405e0bd92	Sembra intuire che state per chiedere delle stranezze del Forte e si affretta a interrompervi. "Sì. Il Forte della Valle dell'Ombra. Una fortezza romana, ben equipaggiata e fedele al servizio dell'imperatore Nerone."
+dc8dd102f8	Vi fissa con aria inespressiva, come a dire: "E su questo non ho altro da aggiungere."
+a970091484	All'improvviso sembra sospettoso, come se lo preoccupassero domande sul comandante. "Sì. Comanda questa fortezza e io lo aiuto. Il suo stato di servizio è impeccabile, tra l'altro. La sua condotta è irreprensibile."
+d44022ffaf	"Tengo i contatti con i Briganti del posto e con chi attraversa la valle. So molte cose di quello che succede."
+2f5e1d82e5	Sorride asciutto. "Certo, questo può aspettare. Per ora dovete andare dal comandante per la vostra missione."
+8e0870228f	"Siamo nel cuore delle terre dei Briganti, una grande tribù di selvaggi fedele all'Impero Romano. Qui siamo abbastanza al sicuro dalla ribellione di Boudicca. Per ora."
+cff287c32f	"Un bagno di sangue a est, che probabilmente ci accompagnerà per un pezzo. La Legione XIV Gemina sta marciando là adesso. Spero che abbia più fortuna degli altri nostri soldati."
+48304fa6bd	"Ah, sì. La vostra missione. Il motivo per cui siete qui. Prima andate dal comandante Vibius, nel grande ufficio a est. Vi manderà in una miniera a ovest del forte, a cercare una borsa che portava uno dei nostri soldati."
+d653ed04fc	"Solo un consiglio. Il soldato ha portato la borsa dentro la miniera. Cercate le tracce del suo passaggio. Potrebbero condurvi alla borsa."
+3bb6f89dfa	"Quando trovate la borsa, portatela a Vibius. Deve vederla al più presto."
+e5bcc627cc	Sembra preoccupato che gli chiediate cosa pensa dell'Imperatore. Risponde secco: "È la nostra guida divina. Lo seguo in tutto."
+233556f921	"Non vi servono le parole d'ordine. Va bene così. Ospiti d'onore come voi possono andare e venire a piacere." Mentre parla, sembra evitare il vostro sguardo.
+9c2533b4c3	"Passo quasi tutto il tempo sulle mura, a parlare con i soldati che partono e tornano dalle pattuglie, così raccolgo molte notizie su quello che succede nella valle. Poi le riferisco al comandante."
+cb5bf18573	"Mi rende la vita più interessante, certo. Poche cose sono più noiose che aspettare in un forte che succeda qualcosa." Sapete per esperienza quanto sia vero.
+6168a58218	Distoglie lo sguardo. "Il comandante Vibius Valerius Rufus. E il suo vice Decimus Didius Fulvus. I nostri capi. Brave persone." Mmm. Una risposta stranamente secca.
+ea2bc1e8b9	"Sì. Ospiti come voi vanno trattati con il massimo rispetto e la massima cortesia." Non capite cosa intenda con "ospiti come voi", e lui non sembra voler spiegare.
+d9aa87281e	All'improvviso sembra molto nervoso. "Sì. Osservo cosa succede nella Valle. Ma è stato tutto molto tranquillo. Non è successo niente. Tutto calmo e pacifico. Tanto perché lo sappiate."
+87b4931890	Detto questo, sorride sereno.
+f26ac39f56	All'improvviso sembra nervoso, come se avesse detto qualcosa di sbagliato. "Be', sapete. Con la rivolta? Tutto quello che succede è un po' strano. Ma solo le stranezze che vi aspettereste. No?" Sorride debolmente.
+1bcac7f2d1	"La rivolta di Boudicca? Sentiamo delle voci, ma qui i combattimenti non sono ancora arrivati. Non ne so molto. Altri ne sapranno di più."
+3ed12c3c73	"Nel forte ci sono tre centurie, circa trecento uomini." Pochi, per un forte così grande. "Porto l'insegna della mia centuria. È il nostro emblema, e faccio in modo che, qualunque cosa accada, non la perdiamo."
+5534baa6f7	Sorride. "Mi occupo anche del collegio funerario. Quindi sono una persona che vi conviene conoscere."
+58a348cbbb	Vi guarda come se doveste sapere tutto. "Ma l'insegna è l'onore della centuria! Se la perdo, in battaglia o in qualunque altro momento, be', ne dovrò rispondere." Batte la mano sulla spada e vi guarda con intenzione.
+b93d4d2fe8	"Già ... quando morite, non volete mica che la vostra carne resti in pasto a lupi e cani randagi, no? A questo serve il collegio funerario. Mi pagate solo cinquanta monete e, alla vostra morte, avrete una sepoltura degna di un Romano.
+a7b0784e0f	"Se mai vorrete spendere le vostre 50 monete per iscrivervi, ditemelo."
+235491c0b9	Appius conta le monete e si inchina. "Ottimo! Ora fate parte del collegio. Avete la mia parola di Romano ... se gli dèi non vi assistessero nelle vostre imprese, faremo il possibile per recuperare il corpo e seppellirlo con onore."
+02a0ebf5be	Scuote la testa. "Sapete, vorremmo tanto aiutarvi, ma recuperare e trattare il vostro corpo ha un costo. Non potete iscrivervi finché non pagate."
+3c0f14017f	"Tengo i contatti con i Briganti del posto e con i mercanti della valle. So molte cose di quello che succede. Con le creature mostruose di qui ci serve ogni briciola di informazione, ogni indizio possibile."
+1bdb5a20ca	"Ho imparato molto. Ogni volta che ricevete una nuova missione, venite a parlarmene. Forse posso aiutarvi."
+5488bc68d1	"Il comandante Vibius vi manda alla Sala in rovina. È a nord, a metà strada tra qui e Nethergate. Ci sono stato. Allora era vuota. Un posto strano, enorme e antico. Mi sembrava quasi di sentire i fantasmi degli antichi osservarmi."
+3ecd0e5b34	"Sapete, sotto la sala ci sono delle catacombe. Non le abbiamo esplorate. Sentivamo dei rumori. Ringhi. Non valeva la pena. Voi però, se nella sala non trovate niente, potreste dare un'occhiata là sotto."
+e0268fe601	"Superstizione, lo so. Ma la Valle dell'Ombra è un posto che incoraggia la superstizione."
+64aa11c99a	"Qualcuno penserà che non scendere sia stata vigliaccheria. Quella gente dovrebbe vivere per un po' nella Valle dell'Ombra. L'ho visto con i miei occhi: chi non impara la prudenza si guadagna una morte orribile."
+d32303dfbd	"Ah, sì. Il Forte della Valle dell'Ombra. Un posto strano, in un luogo strano. Parlate del forte con Vibius. Vi garantisco che ora vi dirà più di quanto vi ha detto prima."
+2d63367880	"Seguo il comandante Vibius da un incarico all'altro da dieci anni. Non c'è uomo più integro o più leale alla causa di Roma. Direi perfino che è stato più leale a Roma della maggior parte di quelli che l'hanno governata."
+ed97164c54	"Dovete andare alla Cripta di Goagh-Nar, all'angolo nordovest della Valle. Di recente un prigioniero di Nethergate ne ha parlato. È piena di creature di cui la gente del posto ha un gran terrore superstizioso."
+7f0b823183	"Quelle creature odiano i Britanni, e il sentimento è del tutto reciproco. Potreste provare a parlarci. Forse vi aiuteranno. Dopotutto abbiamo un nemico comune."
+9a42a9821a	"Il prigioniero che ci ha raccontato tutto chiamava quelle creature Fomori. Sono una specie di bestie orribili di epoche remote. In qualsiasi altra situazione direi che è solo superstizione. Qui non ne sono così sicuro."
+e70d36fe36	"Niente parole d'ordine per quelli come voi. Il comandante ce l'ha detto appena siete arrivati. Potete andare e venire a piacere. Un bel po' di libertà. Non ve la invidiamo."
+d8a5e3ef37	"Non so cosa abbia in mente il comandante. Nessuno di noi può mandare messaggi fuori o andare in licenza. Dobbiamo restare tutti qui, di guardia. Comunque, gli ordini sono questi e li seguirò."
+8f0ca3e8f0	Ride. "Siete i nostri ospiti d'onore. Avete l'onore di andare nella Valle dell'Ombra quando volete. E, credetemi, qui non c'è un solo uomo che vi invidi."
+b56a9fe520	"Ultimamente avvistiamo molti più Briganti, pattuglie che vengono da Nethergate. I selvaggi si muovono. Sono attivi. Stanno tramando qualcosa. Ricordatevi le mie parole."
+95afb27064	"Amico, qui tutti hanno visto che razza di cose vivono nella Valle dell'Ombra. Cose orribili. Stiamo tutti benissimo qui dentro, se non vi dispiace."
+128bb403cb	Vi guarda in modo strano, ancora indeciso se fidarsi di voi. "Non serve che vi parli delle strane creature della Valle. Le avete affrontate. E ce ne sono di peggiori. Molto peggiori."
+df21763e76	"Guardatevi le spalle. È tutto quello che voglio dire."
+53bbe7f858	"Ho saputo del vostro incontro con i folletti. Bravi." Ride. "Ora avete un'altra commissione, al Castello Aethdoc, che dovrebbe essere all'angolo sudovest della Valle. Io non ne so niente, ma Appius sì."
+9fcc22be15	"Il comandante era furioso. Non preoccupatevi. Fa così, a volte. Avete ancora due tentativi. Imparate dall'esperienza."
+b960943767	"A volte nella Valle dell'Ombra succedono cose contro cui non si può fare niente. Il meglio che si può sperare è sopravvivere."
+b0db02b81e	Sospira. "Appius Arnensis era un vero Romano. Un soldato coraggioso, bello e onorato."
+28c43e0361	"Lavorava nell'ufficio accanto al mio. Poco prima del vostro arrivo fu richiamato a Roma, e l'imperatore Nerone lo fece uccidere. Sono tempi tristi."
+630e9c7183	"Me ne parlò Appius. Non ha senso. Non ci sono castelli nella Valle. Almeno, non ne abbiamo mai visti. Ma Appius sentì alcuni del posto parlarne. È un centro del potere fatato, all'angolo sudovest della Valle."
+e018bfdc70	"Andate là e guardatevi intorno. Forse troverete qualcosa. Entrare potrebbe essere difficile, ma dei soldati romani dovrebbero cavarsela contro qualunque cosa possano fare i selvaggi della Valle dell'Ombra."
+dbf0ac8516	"Sono soldato a vita. Ma chi non lo è? Prendo la paga. Vado di pattuglia. Aiuto a sorvegliare le stranezze della Valle."
+b349665be1	Spalanca gli occhi. "Non credereste alle cose che vediamo di pattuglia. È cominciato tutto negli ultimi giorni. Là fuori è una follia! Voglio dire, alle stranezze eravamo abituati. Questa è la Valle dell'Ombra, dopotutto."
+f1eeba6481	"Ma ora ogni notte vediamo una creatura diversa aggirarsi tra gli alberi vicino al forte."
+659d6f8bec	"Ora vediamo di continuo quei piccoli esseri volanti. Folletti, ho sentito che si chiamano. Piccoli esseri marroni e verdi che ci osservano ogni minuto di ogni giorno. Sono piccoli e veloci. Velocissimi."
+b8943d0b18	"E vediamo anche altre cose. Cose grandi. Non sono l'unico soldato qui che comincia a preoccuparsi."
+34d3dd781b	"Tutti ridono di come vi siete fatti prendere il Teschio dai folletti, ma nessuno si stupisce. Sono velocissimi. E difficili da vedere. Scommetto che potrebbero rubarmi i molari senza che me ne accorga."
+c41b1210d4	"La rivolta di Boudicca? Dubito che durerà ancora a lungo. Già arrivano notizie di ottime truppe romane in marcia verso est contro il nemico. Certo, i ribelli possono massacrare i nostri vecchi, le donne e i bambini."
+573ee0b13f	"Ma contro i nostri guerrieri? Non hanno speranze. Sono già morti. Ne sono sicuro."
+05fbd2e839	"C'è una caverna a nordovest. Ci vivono tre vecchie. Sono venute qui! Hanno parlato con il comandante Vibius! Non dobbiamo avvicinarci alla loro caverna, e meno male. Non c'è un uomo qui che non ne abbia il terrore."
+8332292bac	"Sapete cosa sono? Streghe! Ne sono sicuro!"
+be675f526e	All'improvviso sembra terrorizzato, come se avesse detto qualcosa che avrebbe fatto meglio a tacere. Si volta di scatto.
+13388b0016	"Sta succedendo qualcosa. Qualcosa di grosso. Abbiamo attirato l'attenzione e sta per arrivare una battaglia. Presto ce la vedremo brutta."
+91c6836790	"Ah, sì. Ora dovete andare in un luogo chiamato Annwn. Ne ho sentito parlare, ma non credo vi piacerà." Sembra imbarazzato a dirlo. "È ciò che i Britanni chiamano la terra dei morti. Dove vanno quando muoiono."
+b0903d26c6	"Quindi vi chiediamo di andare a camminare tra i morti. Una prospettiva poco rassicurante."
+e4247695a1	"Credono che sia, be', come dire? Un luogo vicino a noi, dove vivono i loro antenati e che possono visitare, se hanno un buon motivo."
+472c393d5b	"Sembra tutto assurdo, naturalmente. Ma un prigioniero ci ha detto, dopo un interrogatorio molto duro, che nella Valle dell'Ombra c'è una porta per arrivarci. Ha senso, immagino."
+709a33d12b	"La porta dovrebbe essere a nord, tra qui e Nethergate. Che aspetto ha? Come funziona? Non ne ho idea. Ho sentito solo un avvertimento."
+adea76ccb5	Scuote la testa. "Annwn. La terra dei morti. Temo molto che presto ci andremo tutti."
+6891fe0412	Sembra molto preoccupato. "Vibius è malato. Gravemente. Sono sempre in pena per lui. Lo nasconde bene, ma qualcosa lo divora. Non so cosa farei se lo perdessi." Vorrebbe dire altro, ma non ci riesce. Si volta.
+1b7e7fd046	"Ho solo sentito dire che mangiare qualunque cosa cresca ad Annwn sarebbe una pessima idea. Davvero pessima."
+6f203e7710	Si tira su la manica e vi mostra una ferita recente. Sembra un'artigliata feroce. "È cominciata. La valle ci attacca. Ogni pattuglia ed esploratore che mandiamo fuori ora viene aggredito."
+ef21cbe26f	"Le creature della valle un tempo ci temevano. Ora non più. L'altro giorno mi ha ferito un lupo. Enorme. Più grande di quanto possiate credere. Altri sono caduti in agguati di Briganti e di uomini alti, magri, pallidi e con le orecchie a punta."
+b908f56101	"Proprio così! Orecchie a punta! Non sappiamo cosa siano, ma sono feroci. Abbiamo dovuto ucciderne decine."
+8da599ee09	"Folletti. Gente con le orecchie a punta. Britanni. Lupi. Basta uscire dal forte e qualcosa ci attacca. Abbiamo quasi venti morti, e altri feriti. Ma resistiamo."
+85b4035c90	"Siamo ancora guerrieri migliori di loro, meglio addestrati, e quelle cose crollano bene quando le colpiamo con la spada. Ma è meglio che vi sbrighiate a fare quello che dovete. Non reggeremo queste perdite ancora a lungo."
+7cab1f4600	Scuote la testa, molto confuso. "Il comandante ha perso il controllo della situazione. E, a dire il vero, anch'io. Andate a parlare con Gaius. Dice di aver scoperto delle cose. Non ne sono sicuro."
+d0021c50cb	"Il comandante Vibius morirà presto. Gli oggetti sono perduti. Nethergate ha fatto la sua parte del patto. Gli attacchi al forte sono ogni giorno più feroci." Lascia cadere la testa sulla scrivania, un pietoso esempio di mancanza di risolutezza.
+b829126958	"Non lo so. Il comandante mi ha detto di prepararci a un attacco, ma non ha detto chi ci attaccherà, né quando." Scuote la testa. "Può solo peggiorare. Non c'è speranza."
+f9b0ecbe73	Fate fatica a resistere alla voglia di colpirlo. Che spettacolo penoso per un soldato di Roma.
+49c600cc30	"Scusate. Sapete, qui ho molto da fare."
+1773ab0c59	Scuote la testa, confuso.
+efd2440a7e	"Cos'è? Non capisco."

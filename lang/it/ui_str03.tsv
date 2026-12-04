@@ -1,0 +1,101 @@
+# Consigli e creazione del gruppo
+5b33cc6560	Benvenuto in Nethergate! Se ti serve aiuto per cominciare, leggi il capitolo _Beginners Tutorial_ dell'aiuto (menu Aiuto). Per ora, procurati l'equipaggiamento e parla con il comandante Vibius.
+1ea2e1566a	Muoviti facendo clic sul terreno o con il tastierino numerico (di solito molto più comodo). Se Nethergate è troppo difficile o troppo lento, puoi regolare velocità e difficoltà nella finestra Preferenze (menu File).
+dcef7d65cd	Prima di iniziare puoi modificare i tuoi avventurieri. Si parte con quattro personaggi già pronti: per personalizzarli, scegli Statistiche e passa alla scheda del personaggio. Quando sei pronto a giocare, premi Done.
+b0c6169aec	Romani: comprate molti punti di Addestramento romano. La vostra superiore abilità con le armi è il vostro vantaggio principale.
+406570ad64	Scegli se giocare con i Romani o con i Celti (fai clic su una delle immagini qui sopra). Le due avventure sono molto diverse: ciò che sembra misterioso giocando da una parte spesso diventa chiaro giocando dall'altra.
+a80cf87450	Siete un piccolo drappello di soldati romani, mandati nella Valle dell'Ombra per una missione misteriosa. Da Romani, addestramento militare e abilità con le armi sono eccellenti, ma attingere alle energie magiche della Valle sarà molto difficile.
+49ae0fe655	Siete un gruppo di giovani guerrieri celti, mandati dal vostro capo al villaggio di Nethergate per ragioni misteriose. Abilità in battaglia ed equipaggiamento non valgono quelli dei Romani, ma saprete attingere al potere magico della Valle.
+# aiuti contestuali e consigli (3003-3625). Non tradotti di proposito: 3310-3322 (crediti di Exile III),
+# 3654-3682 (consigli di Blades of Exile) e 3901-3924 (alchimia di Exile): residui che il gioco non mostra
+# (i consigli sono solo 3601-3625, vedi FUN che usa DAT_004ad3f8 % 25).
+4d5c280871	Benvenuti in Nethergate! Se vi serve aiuto per cominciare, aprite la guida di Nethergate (pulsante Help) e leggete il capitolo _Beginner's Tutorial_. Per ora dovreste procurarvi l'equipaggiamento e parlare con Cormac il druido.
+fe19431da8	Tutti rispondono a 'Guarda', 'Nome' e 'Lavoro' (i pulsanti in basso). Per chiedere d'altro, cliccate sulle parole evidenziate. Alcuni rispondono a 'Compra' e 'Vendi', che vi portano in modalità acquisti.
+72214183b5	Scorciatoie: per la risposta precedente premete Indietro (o la barra spaziatrice). Per chiedere di qualcosa di speciale usate Chiedi di. Scegliete Annota per scrivere nel diario e Fatto (o Esc) per smettere di parlare.
+54cf3778fa	Cliccate sul nome dell'incantesimo da lanciare. Poi, se va lanciato su un membro del gruppo, cliccate sul ritratto di quel personaggio. Se è un incantesimo offensivo, cliccate sul bersaglio.
+3e6ab07a5f	Scorciatoia: la lettera accanto al nome sceglie l'incantesimo. Per cambiare chi lancia, cliccate sul suo ritratto. Il numero dopo il nome è il costo. La 'C' maiuscola fa ripetere a un personaggio l'ultimo incantesimo lanciato.
+4563d83f05	Ora potete vedere e modificare le abilità del personaggio. Cliccate sul nome dell'abilità da cambiare (in alto a destra ne compare la descrizione) e usate le frecce Su e Giù per cambiarla.
+17032a2087	Usate la sezione in basso a destra per aggiungere o togliere Vantaggi e Svantaggi. Lì vedete anche gli incantesimi e le ricette che conoscete e gli oggetti speciali che avete. Scegliete Fatto quando avete finito.
+d2c89b9496	Questa è la scheda del personaggio, dove vedete le statistiche dei personaggi e vi allenate. Potete allenarvi e migliorare le abilità negli edifici d'addestramento del Forte della Valle dell'Ombra o di Nethergate.
+598ec9da8e	Per vedere oggetti speciali, incantesimi, ricette ecc. che avete, usate le opzioni in basso a destra. Cliccate su qualcosa per vederne la descrizione in alto a destra. Quando avete finito, scegliete Fatto.
+b29c53b751	A volte, all'aperto o nei negozi, troverete erbe per fare pozioni con le ricette comprate dai saggi in città. Per fare una pozione, scegliete un personaggio cliccando sul nome o con i tasti '1'-'6' e premete il pulsante delle pozioni.
+71cdb92f5f	Cliccate sul nome della pozione da preparare. Il personaggio deve avere abbastanza abilità Pozioni e l'ingrediente giusto. Per la descrizione di tutte le pozioni, andate alla scheda del personaggio e scegliete le varie ricette.
+da6610b939	Cerchio della Salute e della Guerra non possono superare il Druidismo. Il Cerchio delle Bestie non può superare quello della Guerra, l'Artificio non può superare la Salute, e lo Spirito non può superare le Bestie o l'Artificio.
+03b794ff91	Non vi restano abbastanza punti abilità per comprare questa abilità. I punti per comprare un livello sono il numero nella colonna Costo. Quando uccidete abbastanza mostri, cominciate a guadagnare punti abilità.
+456d2692e8	Qui potete spendere il vostro sudato denaro in articoli vari. Per scegliere chi compra, cliccate sul suo ritratto (o premete '1'-'6'). Cliccate sul nome di un oggetto o premete 'a'-'g' per comprarlo.
+3755cf9d4e	Per informazioni su un oggetto (se disponibili) cliccate sul pulsantino 'I' accanto all'oggetto. Quando avete finito gli acquisti, premete Esc o il pulsante Fatto.
+9019c12eb6	Uno dei vostri personaggi si è appena ammalato. La malattia provoca lentamente molti effetti dannosi. I guaritori e alcuni incantesimi (come Ripresa) curano le malattie, che col tempo svaniscono lentamente.
+88a97d9b34	Uno dei vostri personaggi è appena stato addormentato con la magia. Prima o poi si sveglierà, e l'incantesimo Vigilanza può accelerare il risveglio.
+10ee6d7eea	Uno dei vostri personaggi è appena stato coperto di ragnatele. In combattimento sarà più lento e combatterà molto peggio. Per togliere le ragnatele, aspettate più volte (pulsante Aspetta).
+93318b35bf	Uno dei vostri personaggi è appena stato paralizzato. Non potrà muoversi per parecchio tempo. Si cura con l'incantesimo Libera mente o andando da un guaritore. È un effetto piuttosto brutto.
+4a1c1b72b1	Uno dei vostri personaggi è appena stato avvelenato. Subirà danni a intervalli finché il veleno non passa. Diversi incantesimi (come Purga veleno) curano il veleno.
+b695586b70	Uno dei vostri personaggi è appena stato benedetto o maledetto. Questo cambia quanto spesso colpisce in combattimento e quanti danni fanno i suoi colpi. Gli effetti svaniscono gradualmente col tempo.
+0b89e3fef5	Uno dei vostri personaggi è appena stato rallentato o velocizzato. Un personaggio rallentato perde un turno su due in combattimento. Uno velocizzato ha il doppio dei punti azione. Entrambi gli effetti passano piuttosto in fretta.
+32fdbb7e9b	Da qui potete scegliere quali oggetti vicini raccogliere. Cliccate su un oggetto (o premete 'a'-'r') per raccoglierlo. Per far raccogliere a un altro, cliccate sul suo ritratto (o premete '1'-'6').
+6c74009deb	Se non ci sono mostri ostili vicini, potete raccogliere tutto ciò che c'è intorno. Altrimenti solo gli oggetti negli spazi adiacenti. Alcuni oggetti non sono vostri (sono segnati 'NY'): prenderli può far arrabbiare la gente.
+c88068dc89	Ogni personaggio può portare solo un certo peso, e state cercando di raccogliere troppo. Aumentando la forza di un personaggio aumenta il peso che può portare.
+1454eaebf8	Indossare armature, scudi, elmi, guanti o stivali ingombranti ostacola il lancio degli incantesimi. Impediscono di lanciare incantesimi che non sono del Cerchio della Salute o della Guerra.
+b6fb8be446	Uno dei vostri personaggi ha appena imparato un nuovo incantesimo. Ma prima di lanciarlo gli servono abbastanza punti magia e un'abilità abbastanza alta nel cerchio dell'incantesimo.
+caed502ecb	Questa persona ha esaminato i vostri oggetti e forse si è offerta di comprarne qualcuno. Cliccate su 'Vendi' per venderlo, al prezzo a destra del pulsante. Alcuni comprano solo certi tipi di oggetti.
+54ebaf810d	I mercanti comprano solo oggetti identificati. Se volete vendere qualcosa, forse dovrete trovare un saggio che lo identifichi (come Quintus al Forte della Valle dell'Ombra o Morgan nella Valle dell'Ombra).
+e63daf5b01	Questo personaggio, a pagamento, identificherà alcuni vostri oggetti di cui ancora non conoscete la natura. Cliccate sul pulsante 'ID' accanto all'oggetto per farlo identificare.
+27aa7ed1f3	Avete appena aperto una porta. Per aprire una porta, camminateci contro. Alcuni muri hanno porte segrete. Per cercarle, camminate contro il muro. Nei sotterranei sono nascoste molte cose speciali.
+bdb6aadb18	Siete entrati in modalità combattimento! Per equipaggiare un'arma, cliccateci sopra. Ora ci si muove uno alla volta, prima i più veloci. Per attaccare un nemico, camminategli contro. Per saperne di più sul combattimento, premete '?'.
+280ce5c848	Se siete Celti, all'inizio del gioco potreste dover contare molto sulla magia (abbiate un personaggio con Cerchio della Guerra a 3). I vostri combattenti a lungo non saranno forti. Premete 'Fine' per uscire dal combattimento.
+b37f92ca2a	Uno dei vostri personaggi è appena stato protetto o indebolito. Questo cambia quanto spesso viene colpito in combattimento e quanti danni fanno i colpi nemici. Gli effetti svaniscono gradualmente col tempo.
+79d090ed6b	Uno dei vostri personaggi è appena stato ammaliato. Comincerà a combattervi. Si cura con l'incantesimo Libera mente o aspettando un po'. Può essere molto brutto.
+136e673eca	Uno dei vostri personaggi è appena stato colpito da uno spruzzo d'acido. Subirà danni sempre minori a ogni turno finché l'acido non svanisce.
+1e5a34bb7f	Avete appena fatto arrabbiare questa città, rubando qualcosa o ferendo una persona amica con un'arma o un incantesimo. Potete ancora finire il gioco, ma ora potrebbe essere più difficile.
+edcb3991ec	Avete trovato un incontro speciale. Alcuni si attivano calpestandoli, altri cercando nel punto giusto (per cercare, mettetevi accanto a un punto e guardatelo). Cose speciali possono essere nascoste in ogni tipo di terreno.
+bc4570963a	Nella finestra Preferenze potete scegliere opzioni per velocizzare il gioco, cambiare la posizione della finestra di gioco, attivare o disattivare il suono e rendere il gioco più facile o più difficile.
+3ffca7302e	State creando un nuovo personaggio, che parte con le stesse abilità del personaggio predefinito da cui siete partiti. Potete poi modificarne abilità e tratti. Poi, dal menu Opzioni, impostate nome e aspetto del personaggio.
+27d019bb7f	Avete appena scritto nel diario delle conversazioni ciò che questa persona ha detto. Per rileggerlo, scegliete Vedi le note d'avventura dal menu Opzioni.
+db6adfdb80	Avete appena scritto nel diario d'avventura ciò che dice questo incontro speciale. Per rileggerlo, scegliete Vedi le note d'avventura dal menu Opzioni.
+5898dbcf6a	Uno dei vostri personaggi è appena stato maledetto. Per un po' combatterà peggio, verrà colpito più facilmente e subirà più danni. Le maledizioni passano piuttosto in fretta.
+215806a5fb	Questo comando mostra una mappa della zona in cui siete. In genere le mappe dei sotterranei e degli esterni vengono ricordate. Ma se una città subisce un grande cambiamento, perderete la mappa di quella città.
+a9f3aa3192	Avete appena perso un po' di salute. La salute misura quanti colpi potete subire prima di morire: più è, meglio è. Ogni volta che venite colpiti perdete salute. Subire danni con la salute a 0 vi uccide.
+75910951a4	I punti magia sono ciò che spendete per lanciare incantesimi. Ogni incantesimo consuma alcuni punti magia. Il tempo e il riposo li ripristinano. Creando un personaggio, ricevete punti magia extra per ogni livello delle abilità magiche.
+6a43e9893b	Alcuni tipi di porte sono molto più difficili da aprire. Per esempio, i cancelli chiusi si aprono trovandone i comandi. Altre porte sono immuni a grimaldelli e incantesimi e si aprono solo con le chiavi.
+49dd89dfd0	Questa porta è chiusa a chiave. Potete provare a scassinarla (serve l'abilità Uso attrezzi e dei grimaldelli) o sfondarla (rischiando di farvi male). Potete anche provare l'incantesimo Apri varchi, quando l'avrete imparato.
+be1eb21f38	Questa porta è chiusa a chiave. Potete provare a scassinarla (servono Uso attrezzi e grimaldelli, ed è difficile per i Celti) o sfondarla (rischiando di farvi male). Potete anche provare Apri varchi del Cerchio dell'Artificio.
+cf7738bf80	Uno dei vostri personaggi è ora temporaneamente invulnerabile. Per poco tempo sarà immune a ogni danno.
+09a6c4da70	Uno dei vostri personaggi ora resiste temporaneamente alla magia. Gli effetti di danni magici, ammaliamento, paralisi ed effetti simili saranno ridotti.
+84b567955d	Uno dei vostri personaggi è ora temporaneamente in preda alla furia. Combatterà meglio, ma i nemici lo colpiranno più facilmente.
+e747d1f7f1	Uno dei vostri personaggi ha appena guadagnato un punto abilità. I punti si scambiano con abilità più alte nell'edificio dell'addestratore, al Forte della Valle dell'Ombra (nell'angolo nordovest).
+ec05b462c2	Uno dei vostri personaggi ha appena guadagnato un punto abilità. I punti si scambiano con abilità più alte nella capanna dell'addestratore, a Nethergate (subito a est della vostra capanna).
+15f2d1df5e	Ops. Uno dei vostri personaggi è appena morto. Un guaritore (come Mugain a Nethergate) può riportarlo in vita. Oppure potete tornare a un vecchio salvataggio. Oppure potete eliminare il personaggio e crearne uno nuovo.
+d4fd659cab	Ops. Uno dei vostri personaggi è appena morto. Un guaritore (ce n'è uno nella palude a sud delle Caverne delle vegliarde) può riportarlo in vita. Oppure potete tornare a un vecchio salvataggio, o crearne uno nuovo.
+c52cd30f48	Si lancia ovunque.
+2d8fe878cb	Solo in combattimento.
+2f753f802f	Solo in città.
+cd71e7a90e	Solo in città e all'aperto.
+cea7bd2112	Solo in città e in combattimento.
+5074ba2266	Solo all'aperto.
+75d73123c2	Incantesimi
+8a7615b87d	Incantesimi
+72b6821e3a	Di solito ottenete un punto abilità ogni 12 punti esperienza (più o meno). Questo numero sale o scende in base a quanti Vantaggi e Svantaggi avete.
+dfcdc5f199	Aumentare la Destrezza di un personaggio lo fa agire prima in combattimento. Migliora anche la precisione con le armi.
+3ee4a39c01	Celti: prendete molte abilità druidiche. La capacità di usare la magia è il vostro principale vantaggio.
+ac9ebe4d28	Alcune porte sono chiuse con la magia. I Celti possono aprirle con l'incantesimo Apri varchi. I Romani dovranno trovare un grimaldello magico per scassinare queste serrature.
+07659eee35	Alcuni passaggi sono bloccati da barriere magiche. Alcune si possono attraversare (subendo danni). Altre sono invalicabili. Alcuni oggetti magici possono distruggerle, così come l'incantesimo Spezza barriera.
+275e0b49d7	All'aperto ci sono molti luoghi nascosti dove trovare ingredienti per le pozioni. Se trovate anche una ricetta, potete usare il pulsante Prepara pozione in città. Sono utili nelle lunghe avventure.
+12ccc17465	I Celti usano facilmente le fionde. I Romani preferiscono i giavellotti. Entrambe le armi da lancio possono fare molti danni in combattimento.
+29bd1a36a9	L'abilità Primo soccorso vi aiuta a curarvi. Usate il comando di primo soccorso del menu Azioni. Vi serve un kit di pronto soccorso (o un oggetto simile). Per un Romano può essere la migliore fonte di cure.
+5d9c84f8cc	Non riposate troppo spesso in una città ostile. Darete ai nemici il tempo di radunare rinforzi.
+d00273d786	Ricordate: Nethergate e caffè. Due grandi cose che insieme sono ancora più grandissime.
+9b9439f6b1	Avete un consiglio, una segnalazione d'errore, una domanda o un commento? Mandateli a SpidWeb@spidweb.com.
+449f66f338	La Conoscenza oggetti fa identificare gli oggetti quando li raccogliete. Molto utile. Comprare livelli di Druidismo, Uso attrezzi e Conoscenza delle fate fa aumentare questa abilità.
+bddd99fc00	Alcuni oggetti sono maledetti. Sono più difficili da identificare, non si possono togliere e vi rendono la vita difficile. Per liberarvene serve un guaritore o l'incantesimo Togli maledizione.
+f1e1ee6292	In alcuni luoghi ci sono dei guaritori. Possono curare il veleno, liberare i personaggi pietrificati, togliere oggetti maledetti e perfino riportare in vita i vostri guerrieri.
+68c015edaa	Cercate di arrivare al più presto al villaggio di Vanarium. È al margine ovest della Valle dell'Ombra. Lì si vendono molte cose buone, e potete far unire al gruppo altri avventurieri.
+d31f1bb462	Esistono incantesimi rarissimi e potenti chiamati Arti oscure. Si trovano solo in luoghi remoti e pericolosi, e serve molta abilità per lanciarli. Non potete scoprire cosa fanno finché non li ottenete.
+54d815d739	Se non riuscite a uccidere qualcosa, provate con molte armi da lancio o con gli incantesimi Piedi d'argento vivo e Lancia di fuoco.
+d08b5b390d	All'inizio gli incantesimi Furia di battaglia e Scudo possono essere molto utili. Lanciatene diversi sul vostro combattente più forte e mandatelo nel cuore della battaglia.
+b6b2cbf5ac	Comprare Intelligenza rende i vostri incantesimi più efficaci. Inoltre, più è alta la vostra abilità in un cerchio, più forti saranno i suoi incantesimi.
+6020dafbc3	Se non riuscite a vincere una battaglia, provate altre tattiche. Invece di gettarvi nella mischia, indietreggiate e lasciate che vengano da voi, o vedete se c'è un modo per evitare del tutto lo scontro.
+72c21c7603	Quasi ogni villaggio, città e sotterraneo ha qualcuno (o qualcosa) che ha bisogno di aiuto. Queste missioni possono esservi molto utili. Parlate con tutti!
+bdb65e5068	Alcune battaglie all'aperto sono difficilissime. Non sentitevi obbligati a combattere tutto ciò che incontrate.
+3590baa4c0	Volete un'altra avventura? Provate la famosa e premiata serie Exile. Trovate le demo su http://www.spidweb.com.
+8e43e1659a	Quando uccidete un mostro in un sotterraneo, quasi sempre resta morto. Se un gruppo di mostri è troppo forte, uccidetene qualcuno, fuggite dal sotterraneo e tornate più tardi. Quelli uccisi non ci saranno più.
+1fb586ed37	Una comoda scorciatoia: la 'M' maiuscola fa ripetere l'ultimo incantesimo da mago a chi l'ha lanciato. La 'P' fa lo stesso per gli incantesimi da sacerdote.
+5cacf457a7	Attenzione al riposo lungo nei sotterranei. I mostri approfittano di quelle pause per radunare rinforzi.

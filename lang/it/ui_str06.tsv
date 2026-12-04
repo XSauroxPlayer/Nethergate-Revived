@@ -1,0 +1,122 @@
+# Abilità dei mostri, tipi di attacco e di creatura (6001-6164), proprietà degli oggetti (6902-6992).
+# Non tradotti di proposito: 6050-6095 e 6301-6830, testi dell'editor di scenari che il gioco non mostra.
+a7c873c9b6	Nessuna abilità speciale
+9d9fbd1421	Lancia dardi (danno 1-6)
+1a2d4fa686	Scaglia frecce (danno 2-12)
+c83d4c4805	Lancia giavellotti (danno 3-18)
+947216549c	Lancia massi (danno 4-24)
+babe7cfb7c	Lancia massi (danno 5-30)
+a85450de94	Lancia massi (danno 6-36)
+80a4b2875d	Lancia dischi affilati (4-24)
+520dc6467d	Raggio pietrificante
+054cc9146d	Raggio che prosciuga energia
+0b27134252	Raggio di calore
+d632dba903	Invisibile
+59213566dc	Si divide se colpito
+34d422abb3	Senza mente (resiste alla paura)
+0f4618f37d	Soffia nubi fetide
+d60c36394d	Tocco gelido
+fda6103e3f	Tocco che prosciuga esperienza
+fa8343bdb6	Tocco gelido e prosciugante
+9088ccd900	Tocco rallentante
+1e381ff53a	Spara ragnatele
+99d21d7fe1	Buon arciere (danno 7-42)
+6695113eb1	Ruba cibo quando colpisce
+b8fefef3ce	Scudo del martire permanente
+3922b40938	Raggio paralizzante
+cdc0df8ebd	Tocco che istupidisce
+9539b536a5	Tocco che infetta
+d895aa035a	Assorbe incantesimi
+5f9c2d5acd	Tocco di ragnatela
+61df6e70c6	Tocco soporifero
+46aa424f78	Tocco paralizzante
+eb003b3728	Tocco pietrificante
+1bad8120bb	Tocco acido
+2e9d7aa599	Soffia nubi soporifere
+55a87fa93d	Sputo acido
+45189620c9	Scaglia aculei (danno 7-42)
+8b2ddbba8d	Tocco mortale (usare con cautela)
+90249006b7	Invulnerabile (usare con cautela)
+a6179b4c31	Colpisce
+73c5eab26e	Artiglia
+0a6707908b	Morde
+c2677cd18b	Invischia
+d77901ae10	Prende a pugni
+51ceb25a10	Punge
+1be893ca34	Bastona
+b1389325b4	Brucia
+625d803d53	Ferisce
+9678174d5c	Trafigge
+e31663b107	Umano
+9bb0203455	Rettile
+10c4f2dbd6	Bestia
+4b6d6a3015	Importante
+0a24920c46	Umanoide
+a53cc9c68e	Non morto
+7d5ea7ddb5	Gigante
+1d4b2499dc	Melma
+029690b00b	Pietra
+271befc09e	Insetto
+eb22c5e28a	Drago
+055e6c2d1f	Creatura magica
+7d826fe403	Quest'arma è sempre avvolta dalle fiamme, che rendono i suoi colpi più dannosi.
+5d8eead771	Quest'arma fa danni extra ai fomoriani.
+887a902361	Quest'arma fa danni extra ai non morti.
+6f8733788a	Quest'arma fa danni extra agli umani.
+191c8d48dd	Quest'arma fa danni extra alle fate.
+4059c680ae	Quest'arma gocciola sempre acido, che finisce su tutto ciò che colpisce.
+6f425ec4d6	Quest'arma meravigliosa prosciuga energia alle vittime e la usa per ridarti salute.
+61e62b7819	Quest'arma gocciola sempre veleno, che colpisce tutto ciò che tocca.
+32390cdd2a	Quest'arma ha una strana, misteriosa capacità. Non riesci a capire quale.
+8b9549c3ce	Questo oggetto protegge magicamente dai colpi delle armi.
+15789be3aa	Questo oggetto protegge magicamente da fuoco, freddo e vari altri effetti magici.
+c85e2bb516	Questo oggetto protegge magicamente dal fuoco.
+0c09bab6c6	Questo oggetto protegge magicamente dal freddo.
+61ffaf4db2	Questo oggetto protegge magicamente dal veleno.
+fd44c74bd2	Questo oggetto protegge magicamente dalla magia.
+7e5194d28f	Questo oggetto protegge magicamente dall'acido.
+9acf716a17	Questo oggetto aumenta precisione e danni in combattimento.
+28c7188001	Questo oggetto aumenta i bonus della Forza (così fai più danni in combattimento ecc.).
+958336ae7d	Questo oggetto aumenta i bonus della Destrezza (così sei più difficile da colpire ecc.).
+97e87bd859	Questo oggetto aumenta i bonus dell'Intelligenza (così i tuoi incantesimi hanno più effetto).
+c60d05feea	Questo oggetto aumenta i bonus della Costituzione (così resisti meglio agli effetti magici).
+069a880f4e	Questo oggetto aumenta i bonus della Fortuna (qualunque cosa voglia dire).
+0681ef7532	Questo oggetto aumenta la potenza dei tuoi incantesimi.
+6638755eb5	Questo oggetto rende più precise le tue armi da lancio.
+3c3d5879b1	Questo oggetto aumenta le probabilità di scassinare serrature e disinnescare trappole.
+0a2e32b1fb	Questo oggetto aumenta molto le probabilità di colpire e i danni in combattimento.
+66051d68ce	Questo oggetto ti permette di portare più oggetti, e più pesanti.
+4f6b08d150	Questo oggetto riduce il peso che puoi portare.
+af6f30b680	Questo oggetto ti protegge da ciò che cerca di trasformarti in pietra.
+9142049b82	Questo oggetto accelera il recupero della salute perduta.
+2406e261c2	Questo oggetto impedisce ai mostri ostili di paralizzarti o addormentarti.
+d1756f66ac	Questo oggetto ti fa muovere più in fretta e ti dà più azioni in combattimento.
+910943e17e	Questo oggetto protegge magicamente dai colpi dei non morti.
+ea18221b44	Questo oggetto protegge magicamente dai colpi delle fate.
+a8c30b3e6b	Questo oggetto protegge magicamente dai colpi degli umanoidi.
+e7cb10f874	Questo oggetto protegge magicamente dai colpi degli umani.
+0ce7d1df25	Questo oggetto ti fa sentire debole. Molto debole.
+e32d906091	Questo oggetto ha una strana, misteriosa capacità. Non riesci a capire quale.
+4564bb1af8	Questo oggetto ti aiuta a strappare prezzi migliori ai mercanti.
+7de5b27b0a	Questo oggetto agisce su quanto sei maledetto o benedetto.
+d3e579ceb9	Questo oggetto agisce su quanto sei protetto o indebolito.
+26705a5cc3	Questo oggetto agisce su quanto sei avvelenato.
+6dec05b63e	Questo oggetto agisce su quanto sei accelerato o rallentato.
+2b4784c83c	Questo oggetto ti rende invulnerabile per un po'.
+dcb00803f9	Questo oggetto ti rende resistente alla magia per un po'.
+3fae78aced	Questo oggetto agisce su quanta ragnatela ti copre.
+73c22ca4cf	Questo oggetto agisce su quanto sei malato.
+9def182365	Cura/causa sonno
+5762c803ff	Questo oggetto agisce su quanto sei paralizzato.
+e5aa3b8789	Questo oggetto agisce su quanto acido ti affligge.
+15c3897fbe	Questo oggetto ti cura e ti benedice.
+69d9415ddf	Questo oggetto ti cura e guarisce veleno e malattie.
+c30afa33bb	Questo oggetto ti rende molto più feroce in combattimento.
+4e0d081588	Usare questo oggetto agisce sulla tua esperienza.
+3364af4007	Usare questo oggetto agisce sui tuoi punti abilità.
+eedc4a2d50	Usare questo oggetto agisce sulla tua salute.
+98a2e2f592	Usare questo oggetto agisce sulla tua energia magica.
+937fbbe159	Non riesci a capire cosa fa questo oggetto.
+580e698b8d	Usare questo oggetto dissipa l'oscurità per un po'.
+d8057efb25	Usare questo oggetto ti permette per un po' di saltare giù dalle scogliere senza danni.
+90f0e593f1	Usare questo oggetto ti fa andare su tutte le furie per un po'.

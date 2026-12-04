@@ -1,0 +1,53 @@
+# Aiuto 9: cose da fare in città
+6acf9b4d6b	Sezione 6 - Cose da fare in città
+f0039786c3	Nella Valle dell'Ombra passerete quasi tutto il tempo al chiuso, nelle città (posti allegri e ben illuminati, pieni di gente che vuole esservi amica) o nei sotterranei (termine generico per posti bui e paurosi dove tutti vogliono uccidervi). Le città cambiano parecchio a seconda che giochiate con i Romani o con i Celti. Per esempio, se andate al Tempio di Brigantia con una banda di Celti verrete accolti calorosamente; se entrate con un gruppo di Romani verrete attaccati ferocemente.
+0d21814eeb	Per muovervi fate clic sulla schermata del terreno nella direzione in cui volete andare, oppure usate il tastierino numerico o le frecce (il tastierino di solito è il modo più comodo).
+f154d1e60f	In città c'è molto da fare ...
+7b823eb9b3	Porte, porte chiuse a chiave e porte segrete
+0ef6121fca	Spesso dovrete attraversare delle porte per arrivare da qualche parte. Per aprire una porta andateci contro. Facile.
+d922e9f2d3	A volte, però, le porte sono chiuse a chiave. Quando andate contro una porta chiusa a chiave, vi verrà chiesto se volete scassinare la serratura o cercare di sfondare la porta. Se scegliete Scassina, il personaggio con l'Uso attrezzi più alto e un grimaldello cercherà di aprirla. Se scegliete Sfonda, il personaggio attivo cercherà di abbattere la porta, e se fallisce subirà dei danni. Alcune porte sono chiuse con la magia: non si possono sfondare, e potete scassinarle solo se avete un grimaldello magico.
+1c7ddcc409	I Celti fanno fatica a scassinare serrature. Per fortuna possono lanciare l'incantesimo Apri varchi del Cerchio Artificio, che ha una probabilità di aprire le porte vicine.
+2321789551	Infine, alcune porte sono chiuse così bene che potete passarle solo con la chiave giusta. Quando vi avvicinate a una porta del genere, vi verrà detto se serve una chiave per aprirla e se siete riusciti ad aprirla.
+fb20a96dd9	Casse, barili, barriere magiche e così via.
+05a9aaa1a1	Nelle città trovate sparse varie cose interessanti ...
+87609a0534	Casse e barili:{0}{1} potete spingerli andandoci contro. Spesso contengono oggetti. Per perquisire un barile o una cassa, mettetevi accanto e guardatelo.
+6c472e7737	Ragnatele:{0}{1} quando un personaggio entra in una casella con delle ragnatele, ne resta avvolto. Premete il tasto Aspetta per toglierle.
+b43816998b	Macchie di sangue, melma, ossa:{0}{1} sono solo dettagli dello sfondo. Non fanno niente.
+51626f58df	Barriere magiche:{0}{1} alcune barriere magiche vi impediscono di passare. Altre infliggono danni magici quando le attraversate. C'è un certo oggetto magico che può distruggere una barriera magica, oppure potete usare l'incantesimo Spezza barriera del Cerchio Artificio.
+1a7130f5dd	Blocchi da spingere:{0}{1} alcuni enigmi richiedono di spingere grossi blocchi di pietra. Questi blocchi non si possono spingere in diagonale.
+54d273ded7	Luce e buio
+a5fce43675	Alcune zone sono buie. Non riuscirete a vedere oltre una casella da voi senza una fonte di luce (come una lampada o una candela) o senza lanciare l'incantesimo Crea luce del Cerchio Artificio.
+f50e138322	Parlare
+cbe3eb77e5	Per avere informazioni, ricevere incarichi e fare acquisti dovrete parlare con la gente. Con tanta gente. Per parlare con qualcuno premete il pulsante Parla (o premete t) e fate clic sull'uomo, la donna o l'orrendo mostro con cui volete conversare. Se è qualcuno disposto a parlarvi, passerete alla finestra di dialogo.
+b60b416040	La finestra di dialogo
+e8287c800f	Tutti rispondono se scegliete Guarda, Nome e Lavoro. Quando un personaggio dice una parola evidenziata in azzurro, ne sa qualcos'altro di interessante: fate clic sulla parola per chiedergliene. Per esempio, se chiedete a Bob del suo lavoro, potrebbe dire «Faccio spade». Se la parola spade è azzurra, Bob ne sa di più: fate clic sulla parola per avere altre informazioni.
+6e2ca2da55	A volte i personaggi vi offrono degli incarichi, che potete svolgere per fama o per una ricca ricompensa. Parlate con tutti per scoprire se hanno un incarico per voi. Quando avete completato una missione, di solito ottenete la ricompensa tornando a chiedere della parola chiave che vi aveva fatto avere il lavoro. Per esempio, supponiamo che chiediate a Bob della missione e che lui vi offra una spada magica se scoprite dov'è il suo cane. Quando trovate il cane, parlate con Bob e chiedete di nuovo della missione per avere la ricompensa.
+f4df47a5f3	In fondo alla finestra di dialogo ci sono diversi pulsanti:
+f04b506e95	Guarda, Nome, Lavoro:{0}{1} sceglieteli per avere una descrizione dell'aspetto del personaggio o per chiedergli il nome e il mestiere.
+7b0c046941	Chiedi di... :{0}{1} una parola non deve per forza essere azzurra perché possiate chiederne. Scegliete Chiedi di e vi verrà chiesta la parola chiave su cui interrogare il personaggio. Per esempio, se qualcuno vi dice di chiedere a Bob delle spade, quando gli parlate scegliete Chiedi di e rispondete spade per sentire cosa ha da dire. (Nella versione italiana scrivete la parola in italiano, come appare nei dialoghi: contano le prime quattro lettere.)
+b52a4b33e2	Compra:{0}{1} questa opzione compare solo se il personaggio vende qualcosa. Apre la finestra degli acquisti (descritta più sotto).
+00e14cb71e	Vendi:{0}{1} questa opzione compare solo se il personaggio compra oggetti. Quando la scegliete, accanto a ogni oggetto identificato e non equipaggiato compare un pulsante Vendi, con accanto il numero di monete che ricaverete vendendolo. Premete il pulsante Vendi per vendere l'oggetto. Quintus (al Forte della Valle dell'Ombra) e Morgan (nella Valle dell'Ombra) sono due persone che identificano e comprano gli oggetti che avete in più.
+0bb4eea2d1	Annota:{0}{1} annota nelle note d'avventura ciò che il personaggio ha appena detto. Potete leggerle in seguito scegliendo Vedi le note d'avventura nel menu Opzioni.
+abd02991d3	Indietro:{0}{1} torna a ciò che il personaggio ha detto prima.
+957943510b	Fatto: {0}{1}smette di parlare.
+78333cf1a4	Acquisti e identificazione
+b6d475bd4b	Se un personaggio ha qualcosa da vendere quando gli parlate, in fondo alla finestra di dialogo c'è un pulsante Compra. Premetelo per passare agli acquisti.
+865bf1b101	La finestra degli acquisti
+777f7a5eca	I negozi possono vendere oggetti, incantesimi o ricette di pozioni. Scegliete il ritratto di un personaggio per far fare a lui gli acquisti. Fate clic su un oggetto o un incantesimo per comprarlo. Fate clic sul pulsante I a destra del nome di qualcosa per averne la descrizione.
+9723d72a80	Quando avete finito gli acquisti, premete il pulsante Fatto.
+725ef4a939	Alcune persone non vendono oggetti ma identificazioni: a pagamento vi dicono cosa sono i vostri oggetti. Quando trovate qualcuno che sa farlo (come Quintus al Forte della Valle dell'Ombra o Morgan a Nethergate) e gli chiedete dell'identificazione, accanto agli oggetti non identificati della vostra lista compaiono dei pulsanti ID. Premetene uno per pagare e scoprire cos'è l'oggetto.
+11a63cced6	Guaritori
+94df85774a	Alcune persone non vendono oggetti ma salute. Se uno dei personaggi viene ferito, ucciso o trasformato in pietra, la persona giusta può, a pagamento, rimetterlo in sesto. Quando scegliete Compra parlandogli, entrate nella finestra degli acquisti e vedete l'elenco di tutti i mali del personaggio attivo. Scegliete un male per pagare e farlo curare.
+8074e47db8	Se giocate con i Romani, il guaritore più comodo è in una capanna nelle paludi a ovest del Forte della Valle dell'Ombra (anche se non potrete arrivarci prima del capitolo 2). Se giocate con i Celti, a Nethergate le cure le vende Mugain.
+e47f936cd9	Preparare pozioni
+1ed2080c09	In una lunga, estenuante avventura in una zona ostile, non c'è niente di più ristoratore di una bella sorsata di pozione curativa o di elisir energetico. Per fortuna, se avete le conoscenze e gli ingredienti giusti, potete preparare da soli pozioni potenti prima di partire per un lungo viaggio.
+e7a8a58da4	Si possono trovare dieci diverse ricette di pozioni. Per preparare una pozione dovete prima conoscere la ricetta (le prime due sono nascoste al Forte della Valle dell'Ombra e a Nethergate). Poi vi serve un'abilità Pozioni abbastanza alta. Potete scoprire il minimo necessario nella schermata dei personaggi, scegliendo un tipo di pozione (nella sezione Pozioni) e leggendo la descrizione nell'angolo in alto a destra.
+a2ff1a3f21	Infine vi servono gli ingredienti giusti. Ci sono quattro tipi di ingredienti: Vischio, Erbe curative, Erbe spirituali ed Erbe energetiche. Quando avete tutto il necessario, entrate in città e premete il pulsante Prepara pozione. Scegliete il personaggio con l'abilità Pozioni più alta (facendo clic sul ritratto o premendo da 1 a 6). Comparirà l'elenco delle pozioni che potete preparare. Scegliete la pozione voluta e vi verrà detto se ci siete riusciti. Se funziona, nel vostro inventario comparirà una nuova pozione!
+07fb0c788f	Gli ingredienti delle pozioni sono sparsi per la Valle dell'Ombra. All'aperto ci sono diversi posti nascosti dove trovare ogni ingrediente. Quando trovate uno di questi posti prendete le erbe: quando tornerete, potrebbero essere ricresciute.
+5c641eaf21	Raccogliere oggetti
+3f6fdadb94	Ah, la ricchezza. Cosa c'è di più utile? Gli oggetti sono sparsi ovunque nella Valle dell'Ombra: sul pavimento, sui tavoli, nei cassettoni e nei forzieri. Per prendere gli oggetti vicini premete il pulsante Raccogli (o premete g). Per prendere oggetti da un contenitore, mettetevi accanto e guardatelo.
+810fad5d25	Ogni personaggio può equipaggiare al massimo 12 oggetti e portarne fino a 20 non equipaggiati. Inoltre ogni oggetto ha un peso, e ogni personaggio può portare solo un certo carico: più è alta la Forza del personaggio, più può portare.
+a05390c065	Quando prendete un oggetto, compare nella vostra lista degli oggetti. Per usarlo o equipaggiarlo, fateci clic sopra.
+89bf357b86	Alcuni oggetti sono maledetti: quando li equipaggiate non riuscite più a toglierli! Per togliere la maledizione a un oggetto, trovate un guaritore o fate lanciare a uno dei personaggi l'incantesimo Togli maledizione del Cerchio Artificio.
+d91a0ab811	Quando avete un oggetto identificato che non vi serve, trovate qualcuno che lo compri. Per esempio, Quintus al Forte della Valle dell'Ombra e Morgan a Nethergate sono due persone che sanno identificare gli oggetti e pagano per quelli che avete in più.
+5f31092498	Infine, se lasciate un oggetto in una città, lo ritroverete lì al vostro ritorno. Per esempio, se non riuscite a portare tutti gli oggetti che volete tenere, lasciate quelli in più nel vostro alloggio a Nethergate o al Forte della Valle dell'Ombra.

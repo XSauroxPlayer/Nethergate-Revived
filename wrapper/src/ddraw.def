@@ -1,0 +1,3 @@
+LIBRARY ddraw
+EXPORTS
+    DirectDrawCreate = px_DirectDrawCreate @8

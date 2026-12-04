@@ -1,0 +1,229 @@
+# Finestre
+ed09a1b554	~Consiglio del giorno:
+9e3242c83a	Vuoi salvare la partita prima di uscire?
+# Risoluzione, editor dei personaggi
+cd3cb5a4fb	Cambia sempre risoluzione
+6e2a48e15d	Cambia risoluzione
+d35f59452d	Non cambiare mai risoluzione
+a63975a59d	Non cambiare risoluzione
+4576be757e	Se scegli Cambia sempre risoluzione, Nethergate farà sempre le modifiche necessarie. Potrai disattivarlo in seguito nella finestra Preferenze.
+db2a5361a0	Nethergate rende al meglio con una risoluzione di 800x600. Nethergate può impostare lo schermo alla risoluzione giusta? (Lo ripristinerà quando esci.)
+489706bcaf	Benvenuto nell'editor dei personaggi di Nethergate, un piccolo programma che ti permette di modificare i salvataggi: abilità dei personaggi, cure, oro, cibo, incantesimi e oggetti magici.
+47c6fe297d	C'è anche chi non sopporta la tentazione di avere l'editor a portata di mano. Scegli Disattiva l'editor dei personaggi dal menu Editor per spegnerlo per sempre.
+76d0e3f90c	Per modificare un salvataggio, scegli Apri dal menu File e seleziona il file. Per una descrizione completa delle funzioni dell'editor, consulta la documentazione.
+bcaa01c709	Nessuno degli oggetti maledetti che il gruppo porta con sé è più maledetto. Se li avete equipaggiati, ora potete toglierli.
+12f47de391	A volte si resta intrappolati in una città. Questa opzione fa comparire il personaggio fuori dalla città al prossimo caricamento del salvataggio. (Allontanati subito dalla città, o ti ritroverai dentro.)
+47cef00d28	ATTENZIONE - Usa questa opzione solo se sei sicuro di non poter uscire dalla città in altro modo. Fai prima una copia del salvataggio. Uscire così da una città può far saltare la trama in modi imprevisti.
+5e925210fd	Questa opzione disattiva l'editor per sempre. Uscito dall'editor, non potrai più attivarlo e non ti tenterà più a migliorare il gruppo. Assicurati di volerlo davvero. Procedo?
+7a9346ac46	L'editor dei personaggi ora è disattivato. Se un giorno vorrai riattivarlo, dovrai cercare le istruzioni sul sito di Spiderweb Software.
+e5a434130b	Questo personaggio non ha posto nell'inventario per l'oggetto. Anche se all'inizio dell'inventario ci sono spazi vuoti, quelli sono riservati a certi oggetti equipaggiati.
+47691d231d	Se smetti di modificare il salvataggio senza salvarlo, perderai le modifiche fatte. Smettere comunque?
+63631da9df	Tutte le città che avevate fatto arrabbiare (rubando qualcosa o attaccando qualcuno) sono tornate come prima. Gli abitanti sono di nuovo vivi e non vi odiano più.
+# Gioco
+4c85375ac7	Non puoi iniziare uno scenario senza un gruppo caricato. Fai clic su Load Game o Make New Party per avere un gruppo di avventurieri.
+f4e8f59a59	Davanti a voi fluttua un varco luminoso, a qualche centimetro da terra. Guardandoci attraverso, intravedete un luogo diverso dall'altra parte.
+caa1639515	Qui c'è un grosso pulsante che aspetta solo di essere premuto. Lo premete?
+46b6289731	Oh oh. Vi sembra di aver trovato una trappola. Provate a disinnescarla?
+fa34e82d96	Ci proverà il personaggio con l'abilità Uso attrezzi più alta.
+11f311a089	~Rispondete:
+19ce7df811	Grazie all'Arte dei boschi siete riusciti a evitare questi mostri ostili. Volete combatterli lo stesso?
+67e86ac220	Questo personaggio vorrebbe unirsi al gruppo. Potete prendere con voi un solo mercenario; dopo averlo accettato non potete prenderne un altro finché non vi liberate per sempre del primo. Lo accogliete?
+64331ecb41	Questo personaggio vorrebbe unirsi al gruppo come mercenario, ma potete averne uno solo alla volta. Per prenderlo dovete prima usare il comando Elimina un personaggio del menu Opzioni.
+b160cc6d9d	Questo personaggio ora fa parte del gruppo. Se vi stancate di averlo intorno, usate il comando Elimina un personaggio del menu Opzioni.
+5d3f730d31	La maniglia di questo armadietto ha una serratura particolare: 5 rotelle, ognuna con le lettere A, L, E e T. Girandole si formano parole di cinque lettere, come LEELA, ALETT o perfino LLLLL.
+9b81df7493	Per aprire l'armadietto dovete impostare la combinazione giusta. Scrivete il vostro tentativo qui sotto (esempio: LEELA o ALETT).
+e1155d8eee	Trovate una scala che sale.
+c0a5d9a38c	Trovate una scala che scende.
+f07521b3f1	Qui il passaggio che state percorrendo sale ripido.
+316f374526	Qui il passaggio che state percorrendo scende ripido.
+cee68fe403	Cominciate a salmodiare. È un canto lungo, lento e monotono, ma presto fa effetto. Goccia a goccia, il sigillo di cera si scioglie. Chiudete il canto con un ultimo svolazzo e il tappo di pietra si sbriciola. Il vaso è aperto!
+3b83007e19	Leggete la pergamena. La scrittura è rozza, ma riuscite a decifrarla:
+13d56e83fe	Voi vuole andare a distruggere tavole in passaggio a spirale giù in fondo. Questo dice come arrivare.
+161799f4c2	Salite a recinto di lucertole e cercate muro che non è davvero lì. Entrate e scendete scale. Ora voi in brutto territorio fomoriano.
+9c7e9affc4	Andate a est, sopra ponte e attraverso magazzino. Voi a ingresso di spirale. Scendete in spirale, tavole sono in fondo.
+bc47af30b4	Tornate fuori per strada fatta. Se avete problemi a tornare, da ingresso di spirale andate a est fino ad alberi e poco a sud fino a celle di autopunizione. Una cella ha uscita segreta. Passate e andate a nord per uscire.
+9be94aa9c5	Quando vi avvicinate, la creatura si innervosisce. Vi studia con attenzione, cercando di capire che posto occupate nella gerarchia e se può osare rivolgervi la parola. Alla fine sceglie la prudenza e tace.
+6b1a2bb7da	La selkie vi osserva diffidente mentre vi avvicinate. La presenza di un soldato romano la terrorizza. Si inchina, borbotta qualcosa e si allontana in fretta.
+07b86a2a00	La selkie vi osserva diffidente mentre vi avvicinate. Di recente le selkie hanno avuto molti motivi per diffidare degli umani. Alla fine sceglie la prudenza e se ne va in fretta.
+e099c61f11	La pergamena è scritta in una grafia chiara e semplice. È un ultimo messaggio per voi dalle vegliarde. Non avete difficoltà a capirlo.
+8c5cc486c6	Dice: _Presto Sylak attiverà il Portale e concluderà il patto con gli umani. In cambio lancerà una maledizione devastante sul vostro Impero. La vostra sorte non ci importa, ma non vogliamo che il suo piano vigliacco riesca.
+eb5f52e967	Quando sarete pronti, entrate nella torre. Per un po' possiamo nascondervi alle guardie. Dovete raggiungere il livello più alto della torre e impedire che il Portale si apra. Purtroppo non sappiamo come funziona.
+c93f319a70	Prima però dovete sapere che Sylak ha preparato uno scrigno di bacchette magiche da dare alla gente di Nethergate. Con quelle potranno sconfiggere voi Romani. I Romani non ci piacciono, ma gli indigeni hanno ucciso nostra sorella.
+6081436a6c	Addio, umani maledetti, e sia maledetto il giorno in cui abbiamo permesso a uno di voi di vivere._
+c4d27f2bb7	Devono pagare. Se la vostra gente su quest'isola deve salvarsi, trovate lo scrigno e distruggetelo. E ricordate: se non avessero ucciso una di noi, vi avremmo lasciati bruciare volentieri.
+c7e5b97a5e	Il guerriero fatato non sembra accorgersi di voi. L'incantesimo di occultamento della vegliarda funziona benissimo. Indietreggiate... meglio non sfidare la fortuna.
+2b6e8be870	La fata vi fa cenno di andarvene. _Silenzio! Mantenere il Portale è delicatissimo! Smettetela di disturbarmi._
+be3d195e75	La bestia vi guarda muta. Incrociate il suo sguardo, cercando un qualche terreno comune. Alla fine vi sentite arricchiti nell'animo, ma non imparate niente.
+1b22e9a99a	Chiacchierate un po' con questo abitante del villaggio, ma non scoprite niente di importante.
+c544f677d8	I capi di questa roccaforte sono molto delusi: dopo tanta fatica per portarvi qui, vi siete rivelati solo un'altra banda di briganti. Vi sopraffanno e vi imprigionano per un bel pezzo.
+6f46f7024e	Ma si rivela un grave errore. Senza il vostro aiuto, le guardie non sono abbastanza preparate quando il nemico arriva alle porte. Presto gli assalitori raggiungono la vostra cella...
+c72a13250e	Il prigioniero vi guarda con occhi vuoti. Gli anni in questa fossa non sono stati gentili con lui. Il corpo è vivo, ma lo sguardo è morto.
+9ddb5c003b	Provate ad avviare una conversazione, ma questa persona non riesce a staccare gli occhi dai marchi della maledizione sulle vostre mani. Finché siete maledetti, a Nethergate pochi vi parleranno.
+7e764c79f7	Voi deve presto andare e uccidere malvagia regina Rit, perché ora lei trama piano per mandare male giù a uccidere noi. Questo noi scopre, e noi deve difendere.
+3062321aa2	Bendbones fa guardia a scale per noi. Salite per scale vicino sua tana fino a magazzino di fortezza che una volta nostra casa. Fuori da magazzino e a nord è vecchia caserma, e porta nascosta in caserma porta a rovine.
+d636095533	Oltre rovine a ovest è passaggio segreto per magazzini dietro sala del trono. In magazzino ovest è porta nascosta per stanza dove grossi fomori nasconde vino a fomori piccoli, e a sud da stanza del vino si va a caserma.
+2d6f7e58eb	Fuori da caserma e a ovest a corridoio è tana di regina Rit. Là noi spera voi trova lei. A sud per corridoio sono scale giù che, quando fatto lavoro, sono buona fuga.
+e88dac266d	Ancora una cosa. A sud di magazzino dove voi entra in forte è arena. A sud di arena sono celle. Prima spia che noi manda resta presa in celle. Se voi ha guai, forse trova suo corpo e trova cosa che aiuta voi.
+526f1ca563	Chiacchierate un po' con questo fomoriano. Sa molto su come sopravvivere in grotte fredde e umide, ma niente che vi serva.
+3ce052a6ca	Qui c'è una chiave, identica a un'altra che avete già. Interessante... qualche fabbro della Valle dell'Ombra vendeva probabilmente copie della stessa serratura.
+6a2b259e18	Cominciate a salmodiare. È un canto lungo, lento e monotono, ma presto fa effetto. Goccia a goccia, il sigillo che tiene chiusa la porta si scioglie. Presto la cera è sparita e resta una serratura del tutto normale.
+9ab33acd65	Appena alzate la mano contro uno degli spiriti protetti di Annwn, sparite. Vi ritrovate davanti a Bel, signore di questo regno. Scuote la testa, deluso e adirato. Poi sparite di nuovo, stavolta per sempre.
+36fa253284	Parlate con i soldati romani che ora portano la Corona. Vi spiegano il piano per riportarla al Forte della Valle dell'Ombra. Sia il vostro gruppo sia Decimus con la sua scorta fanno da esca.
+1b53fbd273	Mentre voi attirate chiunque voglia rubare la corona, questo piccolo drappello la porterà al forte per sentieri nascosti. Sembra un piano ottimo. Sperate solo che il ruolo di _esca_ non vi porti troppi guai.
+89eda451bc	State per saltare giù da una sporgenza e potreste farvi molto male. Volete davvero farlo?
+38e33e64c2	Appena lanciate l'incantesimo, i minacciosi segni luminosi sul terreno perdono un po' di splendore. Sono ancora lì, ma li avete privati del loro potere.
+b4f3a731aa	Sylak, allarmato dal vostro improvviso attacco di follia, manda un'orda di guardie fatate a disarmarvi e imprigionarvi finché non tornate in voi.
+6a80b881d3	Purtroppo, quando tornate in voi e siete pronti a riprendere le avventure, i Romani attaccano la Guglia. Non vi fanno nemmeno uscire dalla cella prima di uccidervi. Infilano le lance tra le sbarre.
+bd0c41747a	Qui il passaggio che state percorrendo scende ripido, sprofondando nel buio più totale.
+42ac33fe9d	Mentre dormivate qualcuno vi ha lasciato un biglietto:
+5fe49bef26	Benvenuti al Forte della Valle dell'Ombra. Siamo certi che siate ansiosi di ricevere gli ordini e di compiere la missione per cui siete stati mandati qui. Andate al Comando dal comandante Vibius. Vi dirà di più.
+08cd37ed34	Il Comando è al centro del forte, all'estremità nord del cortile centrale. Guardate anche nella cassettiera e nel magazzino a est. Vi abbiamo lasciato dell'equipaggiamento in più che potrebbe esservi utile.
+cdd5ac55a0	Firmato, Praefectus Castrorum Decimus
+3dbe0d6483	Leggete la pergamena, sperando in un indizio, un incantesimo o qualcos'altro di utile. Niente da fare. È solo un altro pezzo della burocrazia con cui l'Impero manda avanti le cose.
+7bb0f3776c	La posate prima che vi faccia addormentare.
+285b85db24	La pergamena racconta una storia di avventure e conquiste, illustrata a vivaci colori, con qualche intermezzo amoroso. Non c'entra molto con la vostra missione, ma è proprio divertente.
+24bf077422	~Quanto cibo vuoi? (max. 900)
+77ca2d3937	~Quanto oro vuoi? (max. 7500)
+b869c9471e	~Il teschio parlante di Sylak dice:
+8eec6c6718	Presto esplorerai il mondo affascinante e mortale dell'antica Britannia. Puoi guidare un gruppo di guerrieri romani o di indigeni celti, e l'avventura cambia completamente a seconda della parte scelta. Due giochi in uno!
+92cecc90c4	All'inizio Nethergate può sembrare un po' complicato, ma offre molto aiuto. Se hai dubbi, guarda il menu Aiuto e leggi il capitolo _Beginner's Tutorial_ della guida.
+ad308e00de	Leggi il file 'Nethergate License'. Giocando accetti di rispettarne tutti i termini.
+5f6487aafc	Infine, nel caso improbabile che Nethergate non parta o che la grafica sembri strana, nel file 'Nethergate Read Me' trovi informazioni per risolvere i problemi.
+c81c383878	BENVENUTO IN NETHERGATE!
+b7ebdcc297	E ora, senza altri indugi, preparati a entrare nelle terre selvagge e devastate dalla guerra ai confini dell'Impero Romano. Benvenuto in Nethergate, e buon divertimento!
+694ad0a12f	+(posto vuoto)
+6b753b86d7	~Scegli il mostro da evocare:
+f994e83d4d	~#      Mostro
+430b68b8e3	Questa porta è chiusa a chiave. Cosa fate?
+8d23c192bd	~Note di Nethergate:
+60235e50cc	~Alchimia conosciuta:
+35919544d1	Il numero tra ( ) è l'abilità minima per prepararla.
+094c909ec5	~Informazioni sull'oggetto:
+231040d1af	~Immunità:
+3f0d5cbb4a	~Informazioni sul mostro:
+988b632521	Questo oggetto è chiaramente di qualcuno. Lo rubate?
+3d93f2cff0	~Quanti?
+c64228dc2f	testo del cartello
+27d2a21192	~Esaminate il cartello:
+50706c73fc	~Chiedere di cosa?
+7b6d87c86d	~Scegli un personaggio:
+06c7aad727	Qui dal terreno spunta una robusta leva di legno. La tirate?
+a7f035dc49	Questa creatura non è ostile. Volete farlo lo stesso? Attenzione: se lo fate, altre persone amichevoli nei paraggi potrebbero rivoltarsi contro di voi.
+9ce3bd4224	OK
+9d0c4ff177	Mappa:
+390e82997f	Non c'è posto nell'inventario.
+9be09feaf0	~Scegli il nuovo aspetto:
+3093e095f2	~Scegli un nome per il personaggio:
+c9360a4920	~Nome:
+1ec86002ec	Stai per consegnare il personaggio selezionato al vuoto eterno, da cui non si torna.||Sei sicuro di volerlo fare?
+6af19bdc56	Vuoi creare un altro personaggio?
+9f4f30905a	Qui c'è un portale luminoso.
+270c5e4992	Nethergate v1.0.2 |  Copyright 1999-2000, Spiderweb Software, Inc., tutti i diritti riservati.
+3b22936ea7	Nethergate è uno shareware da 30 $. Il libro dei suggerimenti costa 10 $ (7 $ con la registrazione del gioco). Per sapere come ordinarlo, scegli 'How To Order' nella schermata del titolo.
+b6a4e4ec4e	Commenti e domande? I creatori di Nethergate vogliono sentirli. Mandateli a:
+6b3a8ed7fc	Nethergate vi è offerto da Spiderweb Software - |   _Dove le nostre aberrazioni diventano la vostra realtà._ |_Nethergate_ e Spiderweb Software sono marchi di Spiderweb Software.
+145d118967	RICONOSCIMENTI: |   Idea, progettazione, programmazione: Jeff Vogel |   Icone: Andrew Hunter (Wormius@aol.com) |   Amministrazione: Mariann Krizsan (krizsan@spidweb.com)
+d4afe82dbc	Suoni: Benjamin Young |Schermata del titolo: Brian Snoddy|Disegni: Michael P O'Connor, Toivo Rovainen |Logo di Nethergate: E. Jordan Bojar
+31d3f365d0	Questo non è un salvataggio di Nethergate.
+7b8c6cf5f8	Caricamento del salvataggio di Nethergate non riuscito.|
+6c68525831	CREARE UN GRUPPO: |Ora passi alla schermata di creazione del gruppo. Riceverai un gruppo già pronto. Per creare personaggi da zero, premi il pulsante Delete accanto ai personaggi esistenti.
+7864f3bb38	Slithzerikai e Nephilim ricevono bonus alle statistiche, e i personaggi con abilità negli incantesimi da mago e da sacerdote ricevono bonus ai punti incantesimo. I bonus si aggiungono a creazione finita.
+5b4cd0eb25	Attenzione: se esci ora, la partita andrà persa.
+0fc8b0a711	Certo, dove cade una banda, un'altra sorgerà sempre a prenderne il posto, a combattere, a morire, a lottare per la libertà. Avanti!
+404708f335	Come innumerevoli guerrieri celti prima di voi, siete caduti nella buona e nobile lotta contro i conquistatori romani. Ora i vostri spiriti viaggiano verso Annwn, dove combatteranno le battaglie della vita, ancora e ancora, per sempre.
+59d7de0b60	Vai!
+f83b6fe3ae	Esci
+c97a303466	Potrebbe funzionare con meno colori, o non funzionare affatto. Vuoi provare?
+5397e0583f	Sì
+53b26b7849	Peggio ancora, non siete mai riusciti a iscrivervi al Collegio funerario del Forte della Valle dell'Ombra. Nessun soldato viene a recuperare i vostri corpi, che finiscono beccati dagli spazzini, coperti di polvere e dimenticati.
+262ffbe9a0	Speravate che le cose finissero meglio. Non volevate finire morti su un'isola barbara, nell'angolo più remoto dell'Impero.
+c60fd785a6	Volete riprovare?
+6968f9d2b4	Per fortuna vi eravate iscritti al Collegio funerario del Forte della Valle dell'Ombra. Quando tutto si sistema, i vostri corpi vengono ritrovati e ricevete una sepoltura decorosa, lapide compresa. Poco, ma il meglio che potevate sperare.
+89f156d5a4	Se avete vinto anche con i Celti, complimenti! Vi siete davvero dimostrati i Signori della Valle dell'Ombra. Se non avete giocato con i Celti, provateci: le avventure sono completamente diverse.
+3bf877747e	Congratulazioni! Avete raggiunto il miglior finale romano di Nethergate! Avete salvato l'Impero da un disastro terribile e vi siete guadagnati una vita lunga e proficua da soldati.
+e3345ea5a6	Avanti?
+cf06f137ff	Se avete vinto anche con i Romani, complimenti! Vi siete davvero dimostrati i Signori della Valle dell'Ombra. Se non avete giocato con i Romani, provateci: le avventure sono completamente diverse.
+6180bd87f4	Congratulazioni! Avete raggiunto il miglior finale celtico di Nethergate! Avete aiutato ad aprire il Portale e vi siete guadagnati una ricompensa davvero grande: fermare l'avanzata dell'Impero Romano.
+f7c17a92fa	Potete tornare indietro e riprovare. Oppure, se non avete giocato con i Celti, provateci: le avventure sono completamente diverse.
+f040b4f9fa	Avete raggiunto uno dei finali romani di Nethergate, ma purtroppo non il migliore. Vivete una lunga vita da soldati, anche se non felice.
+33b7bbf1a2	Ricominciare cancellerà il gruppo attuale. Sei sicuro di volerlo fare?
+0e3be513c4	Scegli l'oggetto da immergere nella vasca. Verrà trasformato dalla magia.
+736f17b45e	~Questo oggetto sparirà per sempre. Lo lasci comunque?
+# Ordinazione e problemi (testi del 1999)
+415a2e1e03	~Come ordinare Nethergate:
+9f93ed0f85	La versione completa di Nethergate (su CD-ROM) costa 30 $, pagabili con assegno (intestato a Spiderweb Software), vaglia o carta di credito, e include l'editor dei personaggi. Il libro dei suggerimenti costa 10 $ (7 $ con il gioco).
+8c4ea445b9	Un modulo d'ordine completo è nella documentazione. Scegli OK, premi F1 per aprire l'aiuto e scegli Order Form. Oppure...
+ca9055b3a9	ORDINI CON CARTA DI CREDITO:
+8f4f44a950	Spedisci assegno o vaglia a: |Spiderweb Software |PO Box 85659 |Seattle, WA 98145-1659
+ed2f459103	Telefono: (206) 789-4438   Fax: (206) 789-6016|E-mail: SpidWeb@spidweb.com |Indica numero e scadenza della carta, intestatario, indirizzo di fatturazione e i prodotti desiderati.
+88b8432fba	ORDINI PER POSTA:
+871f206d80	ORDINI DALL'ESTERO: benvenuti! Si paga con carta di credito, vaglia in dollari USA su una banca USA o vaglia postale in dollari USA. Fuori dal Nord America aggiungi 4 $ di spedizione.
+db2e334139	(VISA, MasterCard o AMEX)
+64c3f3e53d	Sul nostro sito c'è un modulo di registrazione sicuro: http://www.spidweb.com.
+b9a6d06bd0	ORDINI VIA WEB:
+eaff93abd7	~Bug e altro:
+f3823e51a2	Sei bloccato? Non trovi la terza pietra d'apertura nella Sala in rovina? Ti massacrano ad Annwn? Ti sei semplicemente perso? Esiste un libretto di suggerimenti a 10 $ (7 $ se lo ordini con il gioco).
+d37e26b576	Se vuoi ordinare Nethergate o il libretto, fai clic su How To Order nella schermata del titolo per le istruzioni complete.
+f2ce01ad44	COMMENTI: |Ci piace TANTISSIMO sapere cosa ne pensi. Commenti, domande e lamentele a spidweb@spidweb.com. E visita il sito di Spiderweb Software per le ultime novità: |    http://www.spidweb.com
+910061e0b9	Purtroppo, nonostante gli sforzi, in Nethergate saranno rimasti bug ed errori di battitura. Se ne trovi uno, manda una segnalazione a spidweb@spidweb.com. Ci fa piacere sentirti!
+# Aiuto
+33d4bf141a	Per muoverti, fai clic sul terreno nella direzione voluta o usa il tastierino.|I pulsanti in basso funzionano così:
+ef604ba4fd	~Aiuto di Nethergate: all'aperto
+309fa4203a	Per leggere un cartello o perquisire qualcosa, mettiti accanto e guardalo. Per entrare in una città, un sotterraneo, una torre, una fossa ecc., spostati sopra.
+453df8c17a	Scorciatoie da tastiera: quando guardi, compaiono delle lettere sulle cose che puoi guardare. Premi la lettera per sceglierla. Funziona anche in città (e per parlare, tirare ecc.).
+380a6b7532	Per muoverti, fai clic sul terreno nella direzione voluta o usa il tastierino. |I pulsanti d'azione (e i tasti corrispondenti) sono:
+9bbbd41612	~Aiuto di Nethergate: in città
+47d99dacfe	Per leggere un cartello, aprire un forziere, chiudere una porta o frugare in un barile o una cassa, mettiti accanto e guardalo. Per lasciare la città vai verso il bordo della mappa. Cammina contro una porta per aprirla.
+ea64df0eb0	Alcune porte sono chiuse a chiave: quando provi ad aprirle puoi scassinarle o sfondarle. Alcuni muri hanno porte segrete: per cercarle cammina contro il muro. Se c'è un passaggio segreto, lo attraversi.
+b6100174a3	Per parlare con qualcuno o guardare qualcosa, premi prima il pulsante giusto e poi fai clic sul bersaglio (o premi la lettera che compare sulla creatura o sull'oggetto).
+dd2c465c6f	In combattimento i personaggi agiscono uno alla volta. Per muoverti fai clic sul terreno o usa il tastierino. Per aspettare e togliere ragnatele premi Aspetta o '5' sul tastierino. I pulsanti in basso funzionano così:
+459cff4488	~Aiuto di Nethergate: combattere!
+fbbc8df577	All'aperto il combattimento finisce solo quando tutti i nemici sono morti. Per fuggire, porta tutti oltre il bordo del campo di battaglia. In città, esci dalla modalità combattimento e lascia la città.
+77c0a4a0bc	Ogni personaggio ha una base di 4 punti azione e ogni azione ne consuma. Armature pesanti, ragnatele e rallentamento li riducono, la velocità magica li aumenta. Il costo di ogni azione è...
+097b9a9aa7	Infine, più uno è veloce, prima agisce in combattimento. Velocità magica e Destrezza alta aiutano ad attaccare prima.
+d634e3ba51	~Aiuto di Nethergate: area personaggi
+732b84b7c3	Quest'area mostra gli avventurieri del gruppo. Fai clic su un volto (o premi '1'-'6') per selezionarlo. Ci sono anche due pulsanti:
+991a3fdb75	Se un personaggio è in una condizione insolita, un'icona sul ritratto la indica:
+5bb12632f8	Il primo pulsante apre l'importantissima scheda del personaggio, dove vedi le statistiche e fai l'addestramento. Per scambiare di posto due personaggi, fai clic sui loro pulsanti di scambio.
+79a08b4ddc	Personaggio attivo: è quello col ritratto in cornice blu. È il primo a provare a lanciare incantesimi, comprare nei negozi, sfondare porte ecc. Per renderlo attivo, fai clic sul ritratto o premi '1'-'6'.
+767d9fcfb7	Alcuni personaggi, addestrati nelle arti druidiche, sanno lanciare potenti incantesimi. Ci sono cinque cerchi: Salute, Guerra, Bestie, Artificio e Spirito.
+557cb07a8a	~Aiuto di Nethergate: la magia
+bd59a66216	Ogni cerchio ha otto incantesimi. Puoi lanciarne tanti quanti il tuo livello nel cerchio: per esempio, con Cerchio dell'Artificio a 4 puoi lanciare i primi 4 (su 8) incantesimi dell'Artificio.
+c696d5a5a6	Gli incantesimi fuori dai cerchi della Salute e della Guerra sono più difficili: non puoi lanciarli indossando un'armatura ingombrante.
+b8629e28b1	Alcuni incantesimi si lanciano sui nemici in combattimento: dopo averlo scelto, fai clic sui bersagli. Altri si lanciano su un personaggio: per sceglierlo, fai clic sul suo ritratto (o premi '1'-'6').
+379c662f67	All'inizio però non conosci tutti gli incantesimi. Alcuni vanno comprati nelle città, altri si trovano durante le missioni. Le descrizioni sono nella scheda del personaggio (pulsante '?' sotto il ritratto).
+1b721e8758	COME LANCIARE UN INCANTESIMO - Premi il pulsante dell'incantesimo (o 'c'). Compare l'elenco degli incantesimi che conosci e per cui hai abbastanza energia. Fai clic su quello voluto. Alcuni si lanciano solo in città o in combattimento.
+88df36362b	Nelle avventure nella Valle dell'Ombra troverai moltissimi oggetti. Per raccoglierli, avvicinati e premi il pulsante Prendi (o 'g'), poi nella finestra fai clic sull'oggetto da prendere.
+786a687b36	~Aiuto di Nethergate: inventario
+a96007fb08	Per usare un oggetto (come una pozione) o equipaggiarlo (come un'armatura o un'arma), fai clic sopra. Ci sono anche altri pulsanti:
+691bda218c	Gli oggetti dei mostri uccisi di solito non sono identificati. Se i personaggi hanno abbastanza Conoscenza oggetti capirete cosa sono; altrimenti certe persone in città possono identificarli (a pagamento).
+1d92f5c31e	Gli oggetti raccolti compaiono in questa finestra. Premi '1'-'6' o fai clic sul pulsante numerato per vedere l'inventario di un personaggio.
+c13dd38ba5	I pulsanti Vendi e Identifica compaiono solo parlando con certe persone in città. Molti mercanti comprano i tuoi oggetti, e certi saggi sanno identificare gli oggetti misteriosi.
+e4c3480c68	Un oggetto equipaggiato compare nell'area Inventario (a sinistra). Per toglierlo, fai di nuovo clic sopra.
+0b7565040d	~Aiuto di Nethergate: scegliere un oggetto
+37139da4d0	Per superare prove sempre più difficili, i personaggi devono guadagnare punti abilità ed essere addestrati. I punti abilità si ottengono uccidendo mostri: più ne uccidi, più punti accumuli.
+a6a5130f15	~Come addestrare i personaggi
+d58ffe3940	I punti abilità sono come denaro da spendere per migliorare le abilità. Per spenderli devi addestrare i personaggi.
+9ac7e43138	Per addestrarti vai alla Sala d'addestramento del Forte della Valle dell'Ombra (Romani) o di Nethergate (Celti) e fai clic sul punto interrogativo sotto il ritratto: si apre la scheda del personaggio, dove ti addestri.
+853b879b47	Per aumentare un'abilità, fai clic sul suo nome: a destra compaiono le frecce su e giù. Sotto vedi i punti abilità da spendere. Il costo di ogni livello in più è nella colonna del costo.
+77c73aed70	Premi la freccia su per comprare livelli dell'abilità e OK quando hai finito. Se non sai cos'è un'abilità, fai clic sopra: la descrizione compare in alto a destra.
+05e4475f28	Uno degli strumenti più importanti è la scheda del personaggio. Per aprirla, fai clic sul punto interrogativo sotto il ritratto di un personaggio.
+639c084aaa	~La scheda del personaggio
+f3cf374628	La metà sinistra elenca le abilità del personaggio. Le quattro colonne indicano il livello di base, quanto ne hai comprato, il costo in punti per aumentarla ancora e il totale attuale.
+1ed6fe8ec0	In basso a destra trovi le caratteristiche attuali del personaggio. Scegli un argomento in fondo all'area per vedere gli incantesimi, le abilità, i tratti e le ricette che possiede.
+51cf2bbc3d	Qui trovi le descrizioni di tutti gli incantesimi, le abilità, le ricette alchemiche e i pregi e difetti dei personaggi. Qui fai anche l'addestramento (quando sei nell'edificio giusto della città di partenza).
+ab4581b45e	Qui scopri anche gli oggetti speciali trovati dai personaggi: scegli Oggetti speciali per vederne l'elenco. Si usano da soli quando arrivi al punto giusto del gioco.
+dd6079292f	Infine, in alto a destra nella scheda vedi le descrizioni di oggetti e abilità. Quando scegli un'abilità, una ricetta, un incantesimo ecc., qui ne compare la descrizione.
+d409c1611e	Le pozioni sono un ottimo strumento per mantenere le forze nelle missioni lunghe, soprattutto se non sai lanciare incantesimi.
+00c5450c06	~Aiuto di Nethergate: preparare pozioni
+b8da189a49	Puoi preparare dieci pozioni diverse con quattro tipi di ingredienti: Vischio, Erbe curative, Erbe energetiche ed Erbe spirituali.
+4d6915cc8f	Per preparare una pozione devi comprare o imparare la ricetta in una città e avere abbastanza abilità in Pozioni. Le descrizioni delle pozioni sono nella scheda del personaggio (pulsante '?' sotto il ritratto).
+2ad1ef11df	Quando sei in città, scegli Prepara pozione e poi la pozione. Se hai gli ingredienti e ci riesci (più alta è l'abilità, più alte le probabilità), la pozione compare nell'inventario.
+a5c1a93f94	Da questa finestra prendi gli oggetti vicini e li aggiungi all'inventario. Passa il cursore su un oggetto per vederne una breve descrizione. Fai clic su un oggetto per prenderlo.
+f73b3e72d2	~Aiuto di Nethergate: prendere oggetti
+237de8d623	Ogni personaggio può portare solo un certo peso. Se uno è pieno, seleziona il ritratto di un altro (o premi '1'-'6') perché prenda lui gli oggetti.
+40966ccbd2	Un oggetto segnato con 'NY' non è vostro. Se lo prendi e qualcuno ti vede, la gente nei paraggi si arrabbierà moltissimo.
+e50a3ad5b5	~Preferenze di Nethergate:
+43cc710556	~Velocità di gioco:
+d692aae62d	~Altre opzioni:
+78f1c058ad	~Difficoltà:

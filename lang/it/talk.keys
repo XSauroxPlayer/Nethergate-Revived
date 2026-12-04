@@ -1,0 +1,678 @@
+# Chiavi di conversazione: "inglese<TAB>italiano" per tutte le città, "blocco inglese<TAB>italiano" per una sola
+# (es. "roman_t28 esca<TAB>fuga"). Le prime 4 lettere, minuscole, della parola italiana che nelle risposte deve
+# illuminarsi. Le chiavi non elencate restano uguali (nomi propri). Verifica: python tools/lang.py keys [blocco]
+aban	abba
+accu	abit
+acqu	otte
+acti	azio
+advi	cons
+agre	acco
+alon	solo
+anci	anti
+arme	arma
+arts	arti
+assi	aiut
+beas	best
+bles	bene
+bloo	sang
+body	corp
+brot	frat
+buri	sepo
+chea	imbr
+comm	coma
+cour	cort
+cowa	vigl
+cron	vegl
+crow	coro
+crum	bric
+dark	oscu
+dead	mort
+deat	mort
+deed	gest
+demo	retr
+dese	dise
+died	mort
+disc	scop
+dise	mala
+door	port
+duti	dove
+ears	orec
+empe	impe
+empi	impe
+enem	nemi
+esca	fuga
+eyeb	occh
+fact	fazi
+faer	fate
+fail	fall
+fath	padr
+feas	banc
+figh	comb
+food	cibo
+forb	proi
+free	libe
+frie	amic
+gard	giar
+gate	port
+ghos	fant
+grea	gran
+hall	sala
+happ	succ
+hast	rapi
+heal	guar
+hear	sent
+hedg	siep
+help	aiut
+herb	erbo
+hero	eroe
+hidd	nasc
+hide	nasc
+holy	sacr
+hono	onor
+horr	orri
+host	osti
+huma	uman
+hung	fame
+hunt	cacc
+huts	capa
+inju	lesi
+inst	istr
+isle	isol
+item	ogge
+join	iscr
+jour	viag
+keys	chia
+kill	ucci
+know	sape
+land	terr
+libr	bibl
+live	vive
+lock	serr
+lord	sign
+lose	perd
+lost	perd
+luck	fort
+meat	carn
+mine	mini
+moth	madr
+myst	mist
+nigh	nott
+paci	paci
+patr	patt
+peac	pace
+peop	gent
+plac	post
+pool	vasc
+poti	pozi
+pric	prez
+prid	orgo
+prie	sace
+pris	prig
+quee	regi
+rati	razi
+rebe	ribe
+reci	rice
+refu	rifu
+rele	libe
+repa	ripa
+resc	salv
+reve	vend
+revo	rivo
+rewa	rico
+ritu	riti
+room	stan
+ruin	rovi
+rumo	voci
+sage	sagg
+sava	selv
+seat	post
+secr	segr
+shad	ombr
+shop	nego
+shri	sant
+sick	mala
+sist	sore
+skul	tesc
+slai	ucci
+slau	mass
+spel	inca
+spri	foll
+stol	ruba
+ston	piet
+supp	prov
+talk	parl
+task	comp
+trav	viag
+trop	trof
+tunn	gall
+vaul	crip
+veng	vend
+warr	guer
+watc	sorv
+weap	armi
+witc	stre
+work	lavo
+woun	feri
+year	anni
+youn	giov
+wine	vino
+ward	prot
+warn	avve
+weal	ricc
+tric	truc
+true	vero
+time	temp
+tire	stan
+pull	tira
+ages	seco
+area	zona
+awai	atte
+club	coll
+cros	croc
+cruc	croc
+deni	abit
+enco	inco
+envy	invi
+expl	espl
+fore	semp
+hamm	mart
+leav	lasc
+malc	scon
+much	molt
+nati	indi
+poin	punt
+pond	medi
+reco	recu
+rome	roma
+satc	bors
+shap	form
+soft	ramm
+spir	gugl
+thre	mina
+weir	stra
+worr	preo
+wors	pegg
+thin	cose
+star	comi
+find	trov
+
+# Eccezioni per città
+roman_t01 empi	domi
+roman_t02 empi	domi
+roman_t17 dead	defu
+roman_t00 cron	vecc
+roman_t00 loca	post
+roman_t00 norm	soli
+roman_t00 scou	espl
+roman_t00 trav	attr
+roman_t01 bein	esse
+roman_t01 fail	rius
+roman_t01 inte	sape
+roman_t01 paci	pace
+roman_t01 sick	male
+roman_t01 trul	davv
+roman_t01 vein	vene
+roman_t02 acti	atti
+roman_t02 inju	cura
+roman_t02 paci	pace
+roman_t02 real	davv
+roman_t02 reas	moti
+roman_t02 seve	dici
+roman_t02 here	arri
+roman_t03 allo	razi
+roman_t03 craw	stri
+roman_t03 hand	gest
+roman_t03 ours	arra
+roman_t03 terr	pess
+roman_t06 ants	form
+roman_t06 neth	port
+roman_t06 true	vera
+roman_t08 conc	preo
+roman_t08 effo	impr
+roman_t08 esca	fugg
+roman_t08 plan	fugg
+roman_t08 lock	grim
+roman_t08 neth	varc
+roman_t08 piti	mise
+roman_t12 craf	arti
+roman_t12 spir	spir
+roman_t12 keep	cust
+roman_t12 mast	padr
+roman_t12 nice	graz
+roman_t12 ramp	deva
+roman_t12 rule	rego
+roman_t12 smal	picc
+roman_t12 stab	stal
+roman_t12 usef	util
+roman_t12 visi	ospi
+roman_t14 coun	cons
+roman_t14 emer	usci
+roman_t14 endi	fine
+roman_t14 peel	sbuc
+roman_t14 rule	gove
+roman_t16 join	unir
+roman_t16 pecu	curi
+roman_t16 stay	ferm
+roman_t16 thre	sogn
+roman_t17 acqu	proc
+roman_t17 obta	proc
+roman_t17 beca	dive
+roman_t17 craf	arti
+roman_t17 fell	comp
+roman_t17 moth	mamm
+roman_t17 runn	into
+roman_t17 smoo	into
+roman_t17 thro	attr
+roman_t17 wond	mera
+roman_t19 crit	cruc
+roman_t19 coop	gove
+roman_t19 join	gove
+roman_t19 sole	unic
+roman_t24 foul	immo
+roman_t24 gibb	farf
+roman_t24 ledg	ceng
+roman_t24 mooo	muuu
+roman_t24 neth	port
+roman_t24 trap	intr
+roman_t24 here	arri
+roman_t24 unde	capi
+roman_t25 down	abba
+roman_t25 hair	cape
+roman_t25 long	lung
+roman_t25 mast	sign
+roman_t25 mous	baff
+roman_t25 rott	marc
+roman_t25 wild	selv
+roman_t25 wond	chie
+roman_t28 neth	port
+roman_t28 patr	rond
+roman_t28 real	vero
+roman_t02 goin	scen
+roman_t02 read	scri
+roman_t03 bonu	extr
+roman_t12 away	asse
+roman_t12 rele	lasc
+roman_t14 ways	sent
+roman_t16 hard	duri
+roman_t17 inst	inse
+roman_t19 char	affi
+roman_t24 feel	ranc
+roman_t24 hard	ranc
+roman_t24 shri	rest
+roman_t25 agai	anco
+roman_t28 pull	tras
+shared_t01 bani	esil
+shared_t01 beau	bell
+shared_t01 cour	natu
+shared_t01 curs	male
+shared_t01 depa	temp
+shared_t01 earr	orec
+shared_t01 fadi	svan
+shared_t01 hand	ance
+shared_t01 happ	feli
+shared_t01 herb	erbe
+shared_t01 herm	erem
+shared_t01 hmmm	mmmh
+shared_t01 ladi	dame
+shared_t01 lege	legg
+shared_t01 life	vita
+shared_t01 memo	rico
+shared_t01 natt	chia
+shared_t01 paci	pace
+shared_t01 poor	pove
+shared_t01 song	cant
+shared_t01 spea	parl
+shared_t03 allo	razi
+shared_t03 bonu	extr
+shared_t03 deal	rapp
+shared_t03 look	cerc
+shared_t03 lurk	acqu
+shared_t03 ours	arra
+shared_t03 quar	furi
+shared_t03 scro	raci
+shared_t03 wait	aspe
+shared_t03 worl	mond
+shared_t04 apar	dist
+shared_t04 tell	dist
+shared_t04 argu	liti
+shared_t04 avoi	evit
+shared_t04 babi	picc
+shared_t04 baby	picc
+shared_t04 tiny	minu
+shared_t04 bugs	inse
+shared_t04 buil	cost
+shared_t04 cowa	coda
+shared_t04 flee	scap
+shared_t04 evil	catt
+shared_t04 nast	brut
+shared_t04 fema	femm
+shared_t04 flie	mosc
+shared_t04 hard	diff
+shared_t04 lead	guid
+shared_t04 legs	zamp
+shared_t04 less	meno
+shared_t04 used	meno
+shared_t04 lone	sola
+shared_t04 mate	comp
+shared_t04 neat	bell
+shared_t04 pixi	foll
+shared_t04 prec	prez
+shared_t04 scar	paur
+shared_t04 sill	scio
+shared_t04 spid	ragn
+shared_t04 walk	marc
+shared_t04 webs	tela
+shared_t04 wido	vedo
+shared_t04 yumm	buon
+shared_t09 arts	arte
+shared_t09 chil	figl
+shared_t09 drya	dria
+shared_t09 wood	bosc
+shared_t10 busi	affa
+shared_t10 comm	merc
+shared_t10 erra	comm
+shared_t10 esta	eser
+shared_t10 good	serv
+shared_t10 heig	alte
+shared_t10 insu	inco
+shared_t10 mann	modo
+shared_t10 need	biso
+shared_t10 obje	ripr
+shared_t10 owne	prop
+shared_t10 pelt	vell
+shared_t10 pfah	puah
+shared_t10 rent	affi
+shared_t10 soul	anim
+shared_t10 spir	spir
+shared_t10 trif	inez
+shared_t10 unab	grad
+shared_t10 valu	prez
+shared_t11 crue	crud
+shared_t11 peop	popo
+shared_t11 vale	vall
+shared_t11 watc	guar
+shared_t11 wise	sagg
+shared_t12 audi	udie
+shared_t12 curs	male
+shared_t12 depa	lasc
+shared_t12 endu	sopp
+shared_t12 erra	comm
+shared_t12 liza	luce
+shared_t12 neth	pron
+shared_t12 pain	dolo
+shared_t12 peri	risc
+shared_t12 scal	scag
+shared_t12 wait	aspe
+shared_t12 wrat	coll
+shared_t13 mast	padr
+shared_t13 trav	pass
+shared_t14 adve	avve
+shared_t14 ange	arra
+shared_t14 anno	fast
+shared_t14 boot	stiv
+shared_t14 bush	cesp
+shared_t14 buyi	comp
+shared_t14 cell	cant
+shared_t14 dang	peri
+shared_t14 earn	guad
+shared_t14 eggs	uova
+shared_t14 glov	guan
+shared_t14 kind	spec
+shared_t14 love	bell
+shared_t14 near	vici
+shared_t14 obje	ogge
+shared_t14 obta	aver
+shared_t14 othe	altr
+shared_t14 real	regn
+shared_t14 reas	moti
+shared_t14 scro	perg
+shared_t14 spid	ragn
+shared_t14 tiny	picc
+shared_t14 wido	vedo
+shared_t14 wors	ador
+shared_t15 almo	quas
+shared_t15 ceas	fine
+shared_t15 chil	figl
+shared_t15 fury	infu
+shared_t15 grou	cacc
+shared_t15 mind	chia
+shared_t15 misu	capi
+shared_t15 murd	ucci
+shared_t15 recu	guar
+shared_t15 shif	camb
+shared_t15 spea	parl
+shared_t15 woma	donn
+shared_t16 audi	udie
+shared_t16 buil	edif
+shared_t16 depa	part
+shared_t16 envo	invi
+shared_t16 fall	cado
+shared_t16 faul	colp
+shared_t16 feat	penn
+shared_t16 hero	eroi
+shared_t16 hill	coll
+shared_t16 lady	dama
+shared_t16 late	ulti
+shared_t16 misf	disg
+shared_t16 miss	scom
+shared_t16 mist	sign
+shared_t16 obje	ogge
+shared_t16 obta	otte
+shared_t16 popu	vann
+shared_t16 rent	affi
+shared_t16 summ	conv
+shared_t16 weev	punt
+shared_t17 acqu	acqu
+shared_t17 aliv	vive
+shared_t17 busy	inte
+shared_t17 conf	affr
+shared_t17 deal	trat
+shared_t17 elde	anzi
+shared_t17 forc	forz
+shared_t17 glad	vole
+shared_t17 horn	corn
+shared_t17 litt	poco
+shared_t17 mund	comu
+shared_t17 powe	pote
+shared_t17 skin	pell
+shared_t17 slew	ucci
+shared_t17 song	canz
+celt_t05 encr	inva
+celt_t05 fate	fine
+celt_t05 goal	scop
+celt_t05 hags	mege
+celt_t06 ants	form
+celt_t06 neth	dist
+celt_t06 true	vera
+celt_t09 hags	mege
+celt_t09 powe	pote
+celt_t10 ance	ante
+celt_t10 chal	sfid
+celt_t10 chos	pres
+celt_t10 dadd	padr
+celt_t10 drin	bere
+celt_t10 gold	vell
+celt_t10 inst	inse
+celt_t10 neth	oscu
+celt_t10 pelt	tomb
+celt_t10 plac	luog
+celt_t10 reas	perc
+celt_t10 skin	magr
+celt_t10 slay	ucci
+celt_t10 tell	inse
+celt_t11 obta	acqu
+celt_t11 take	port
+celt_t11 tool	attr
+celt_t12 away	asse
+celt_t12 chos	pres
+celt_t12 clea	puli
+celt_t12 craf	arti
+celt_t12 curs	male
+celt_t12 elix	elis
+celt_t12 keep	cust
+celt_t12 mast	padr
+celt_t12 nice	gent
+celt_t12 rule	rego
+celt_t12 scal	scag
+celt_t12 smal	picc
+celt_t12 spir	spir
+celt_t12 stab	stal
+celt_t12 usef	util
+celt_t16 arti	manu
+celt_t16 bani	esil
+celt_t16 beli	cred
+celt_t16 blad	lama
+celt_t16 bone	ossa
+celt_t16 cham	stan
+celt_t16 ches	forz
+celt_t16 curs	male
+celt_t16 drea	sogn
+celt_t16 empt	svuo
+celt_t16 enli	illu
+celt_t16 envo	invi
+celt_t16 even	gran
+celt_t16 fled	fugg
+celt_t16 foes	nemi
+celt_t16 hatr	odio
+celt_t16 join	unir
+celt_t16 orde	prov
+celt_t16 pecu	curi
+celt_t16 pigg	suin
+celt_t16 purp	scop
+celt_t16 self	rinu
+celt_t16 spea	parl
+celt_t16 spee	fior
+celt_t16 tric	sche
+celt_t16 unfo	sven
+celt_t16 uppe	supe
+celt_t17 beca	perc
+celt_t17 befo	prim
+celt_t17 chos	pres
+celt_t17 craf	arti
+celt_t17 curs	male
+celt_t17 dead	defu
+celt_t17 deat	mort
+celt_t17 inst	lezi
+celt_t17 mayo	sind
+celt_t17 obta	otte
+celt_t17 oppo	avve
+celt_t17 runn	funz
+celt_t17 smoo	fret
+celt_t17 sphe	sfer
+celt_t17 thro	attr
+celt_t17 trea	teso
+celt_t19 pois	vele
+celt_t19 skil	capa
+celt_t19 stor	mess
+celt_t19 wast	spre
+celt_t20 cele	fest
+celt_t20 lear	impa
+celt_t20 maid	sgua
+celt_t20 mist	erro
+celt_t20 righ	gius
+celt_t20 sanc	sant
+celt_t20 unex	inat
+celt_t20 wiza	maga
+celt_t20 wrec	mace
+celt_t21 digg	scav
+celt_t21 nast	catt
+celt_t21 plan	pian
+celt_t21 trap	boto
+celt_t21 trou	guai
+celt_t23 chal	sfid
+celt_t23 dest	dist
+celt_t23 hidi	nasc
+celt_t23 neth	port
+celt_t24 bewa	atte
+celt_t24 disa	scom
+celt_t24 endu	sopp
+celt_t24 girl	raga
+celt_t24 gold	mone
+celt_t24 lear	sape
+celt_t24 mour	pian
+celt_t25 adva	vant
+celt_t25 aske	chie
+celt_t25 boon	favo
+celt_t25 dela	rita
+celt_t25 depa	part
+celt_t25 down	abba
+celt_t25 firs	prim
+celt_t25 thir	terz
+celt_t25 long	lung
+celt_t25 mast	sign
+celt_t25 mous	baff
+celt_t25 reme	rico
+celt_t25 rott	marc
+celt_t25 stru	fati
+celt_t25 test	prov
+celt_t25 wild	selv
+celt_t25 wond	mera
+celt_t25 prov	dimo
+celt_t26 wort	degn
+celt_t27 arti	manu
+celt_t27 busy	occu
+celt_t27 chos	pres
+celt_t27 esca	fugg
+celt_t27 oppo	avve
+celt_t27 tale	stor
+celt_t28 maze	prig
+celt_t28 resc	libe
+celt_t29 iden	rico
+celt_t29 supp	scor
+celt_t29 wand	bacc
+celt_t30 band	grup
+celt_t30 deal	affa
+celt_t30 raid	incu
+celt_t30 smal	picc
+celt_t31 allo	lasc
+celt_t31 beli	cred
+celt_t31 chan	camb
+celt_t31 crus	schi
+celt_t31 curs	male
+celt_t31 eeri	inqu
+celt_t31 hill	coll
+celt_t31 holl	cave
+celt_t31 mood	umor
+celt_t31 remo	togl
+celt_t31 toke	gett
+celt_t31 trou	guai
+celt_t31 warf	guer
+celt_t31 watc	osse
+celt_t31 wise	sagg
+celt_t31 woma	donn
+celt_t32 betr	trad
+celt_t32 dang	peri
+celt_t32 envo	invi
+celt_t32 erra	comm
+celt_t32 fled	fugg
+celt_t32 fool	scio
+celt_t32 goal	obie
+celt_t32 grou	mugu
+celt_t32 quie	tace
+celt_t32 repo	rife
+celt_t32 requ	chie
+celt_t32 slay	ucci
+celt_t32 stay	rest
+celt_t32 chie	capo
+celt_t33 good	merc
+celt_t33 miss	razz
+celt_t33 mooo	muuu
+celt_t33 murd	amma
+celt_t33 patr	suff
+celt_t33 plan	pian
+celt_t33 raid	razz
+celt_t33 real	conc
+celt_t33 scro	perg
+celt_t33 smit	fabb
+celt_t33 usef	util
+celt_t33 good	buon
+celt_t34 bake	cuoc
+celt_t34 brea	pane
+celt_t34 cows	mucc
+celt_t34 feed	mang
+celt_t34 gaul	gall
+celt_t34 hara	mole
+celt_t34 kind	gent
+celt_t34 long	temp
+celt_t34 nobl	nobi
+celt_t34 trai	adde

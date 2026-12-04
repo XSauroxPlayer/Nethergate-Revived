@@ -1,0 +1,166 @@
+# Scene della trama: rapporti al comandante Vibius (4201-4292), al capo Cartumnus (4320-4404), sogni (4801-4818),
+# il teschio parlante di Sylak (4850-4880)
+1492636f1b	Tornate nell'ufficio del comandante, ancora turbati da ciò che avete visto nelle miniere. Vibius vi legge lo sguardo e per un attimo sembra comprensivo.
+44e6ce3854	_Bentornati,_ dice. _Conosco quello sguardo. L'ho visto molte volte, sul volto di ogni soldato che finisce qui. Non potevo avvertirvi di cosa c'è là fuori. Nessuno ci crede finché non lo vede con i propri occhi._
+b928d52ba4	Si accascia sulla sedia e posa le mani sullo stomaco. Cominciate a vedere quanto tutto questo lo stanchi. _Nessuno ci crede. Fuori da questo forte nessuno sa che cose strane vivono qui. E nessuno lo saprà. Non finché non sarà sicuro._
+b1980458f6	_Stanno succedendo cose. Cose terribili. Non sappiamo ancora quali, ma Decimus e io siamo convinti che un indizio sia nella borsa del corriere nella miniera abbandonata. Per questo è vitale che ce la riportiate al più presto._
+94ed3690ad	Poi, con il labbro inferiore storto dal disgusto, torna al suo lavoro.
+62c049ef9b	Frugate negli zaini cercando il messaggio trovato nelle miniere abbandonate. È macchiato di un po' di sangue, probabilmente vostro, ma è ancora intatto. Vibius, felicissimo, ve lo strappa di mano.
+cfa02a9703	Vibius fissa le pagine così intensamente che potreste anche non esserci. È scritto in una specie di codice, ma questo non lo rallenta affatto. Aspettate un'ora, mentre legge il documento, lo rilegge e riflette.
+a0a5fda275	Alla fine si volta verso di voi. _Interessante. Preoccupante e interessante. I nostri amici del villaggio di Nethergate sembrano avere in mente qualcosa di più della sensata obbedienza a Roma. Cosa, non lo sappiamo, ma va indagato._
+48fd155eb3	Vi fa cenno di avvicinarvi. _Venite. Parlate con me. C'è un altro compito per voi. Ci sono ancora molte cose da scoprire. Avete avuto un assaggio delle stranezze della Valle dell'Ombra. Ora dovete scendere e berne a fondo._
+d915d6ffcf	O quel che è.
+31300726d2	Entrate nell'ufficio del comandante e presentate le pergamene di cuoio. Vibius le guarda dubbioso. Poi ve le prende di mano e le esamina più da vicino.
+dd8b1d86d0	_Be'. Ditemi dove le avete trovate._ Descrivete l'avventura nella Sala in rovina. _Interessante, ma poco promettente. Queste pergamene erano sepolte lontano dalla sala delle riunioni. È difficile che contengano informazioni utili._
+34c9100c5e	_E poi non ci capisco niente. Mmm. Però Gaius sa molto di scritture antiche. Gliele farò guardare. Forse riusciremo a ricavarne qualcosa._
+6aaf628b88	_Tornate nei vostri alloggi per la notte e venite domani. Vedremo se riusciamo a capirci qualcosa._
+9f458e71b1	Il comandante Vibius scuote la testa. _Siete tornati troppo presto. Stiamo ancora esaminando le pergamene. Andate a riposare nei vostri alloggi e tornate domani._
+8bcc32cb5c	Tornate nell'ufficio del comandante. Ieri sembrava abbattuto, oggi è al settimo cielo. _Siamo riusciti a capire parte delle pergamene! Non molto, ma abbastanza da capire cosa succede._
+d97c460be1	_Non dovrei esserne contento. È un messaggio terribile. Però finalmente abbiamo fatto qualche progresso. È un patto tra le creature della valle e il villaggio di Nethergate._
+c23a0c0f67	_Gli indigeni lavorano per le fate. Questo spiega molte cose, per esempio perché ci sono così ostili. Devono recuperare per loro tre oggetti, in cambio di qualcosa di terribile che accadrà a noi._
+f510a6f091	_Abbiamo tradotto solo parte delle pergamene, abbastanza per sapere qual è il primo oggetto che devono recuperare. Ci arriveremo prima noi._
+9a6fdb366f	_Dovete andare in un luogo chiamato le Cripte di Goagh-Nar e trovare una cosa chiamata il Teschio di Pietra. È nell'angolo nordovest della valle. Non sappiamo che posto sia, né chi ci viva._
+965005b21c	_Però prendere questi oggetti prima dei Briganti è l'unico modo per impedire che rispettino i termini del patto. Andate, e buona fortuna._
+6addd36d68	Tornate nell'ufficio del comandante. _Avete recuperato questo... ehm... questo Teschio di Pietra?_ Scuotete la testa.
+3febb6adec	_Mmm. Vi rinfresco la memoria. Dovete andare nelle Cripte di Goagh-Nar e trovare una cosa chiamata il Teschio di Pietra. Almeno così dice il patto. È nell'angolo nordovest della valle._
+3f0ef3e2d1	_So che va ben oltre la vostra esperienza. Ma finora avete fatto benissimo. Non dubito che continuerete così._ Molto strano. Ancora non sapete perché Vibius abbia chiesto proprio voi e non altri soldati.
+92b2479594	Entrate con cautela nell'ufficio del comandante. Ci avete pensato con molta ansia. I Romani non tollerano i fallimenti, e la perdita del Teschio di Pietra è stata una disfatta di prim'ordine.
+b0918c0d9f	E infatti, quando raccontate al comandante Vibius che avete recuperato il teschio e poi l'avete perso, la sua risposta è lunga, rumorosa e molto oscena. Mentre sbraita, sospettate che stia per sguainare la spada e attaccarvi.
+4a68a561d4	Per fortuna alla fine si calma abbastanza da ragionare. _Folletti!_ sputa. _Vi siete fatti prendere il Teschio dai folletti! Chissà quando avremo un'occasione così per fermare i Briganti! Avete deluso il vostro Impero._
+85cea07146	Sospira. _Però ci sono altre occasioni e, purtroppo, siete la nostra speranza migliore. Abbiamo decifrato altre parti della pergamena. Il prossimo oggetto che Nethergate deve recuperare si chiama l'Occhio di Cathrac._
+3f11aaddad	_È nel... ehm..._ Fruga tra le carte. _È nel Castello Aethdoc, nell'angolo sudovest della Valle dell'Ombra. Andate più in fretta che potete, scoprite cos'è questo Occhio e portatelo qui._
+e757462895	_E giuro che se perdete anche l'Occhio, Nerone non avrà modo di occuparsi di voi. Vi ucciderò io stesso._
+6113fd2b2b	Tornando nell'ufficio del comandante vi preparate ad altre sfuriate. Con vostra grande sorpresa, non sembra più arrabbiato. Anzi, sembra vergognarsi. Vergognarsi ed essere molto turbato. Riesce a malapena a guardarvi.
+595600c72c	Alla fine, a fatica, riesce a parlare. _Bentornati al forte. Bravi ad aver recuperato l'Occhio di Cathrac. Purtroppo ho notizie gravissime._
+5975793287	Per un attimo è sopraffatto da rabbia e paura. Sul volto di un superiore è un brutto miscuglio. _L'Occhio è sparito. Ieri sera l'abbiamo messo in un magazzino vicino ai vostri alloggi. Di notte è scomparso. Non sappiamo cosa sia successo._
+314ce57181	_Decimus ha riportato l'Occhio. Sapevo che l'avrebbe fatto: non mi ha mai deluso. L'abbiamo messo in magazzino. Il mattino dopo non c'era più. Abbiamo perso il secondo dei tre oggetti. Ma c'è ancora speranza: abbiamo la vostra prossima missione._
+e0afd32faa	_Dovete trovare una cosa chiamata la Corona dei Guerrieri Perduti. È in un luogo chiamato Annwn, nascosto vicino ad alcune guglie di pietra a metà strada tra qui e Nethergate. Parlate con me per saperne di più._
+bc3aaee3b0	_Prima però dobbiamo scoprire come è sparito l'Occhio, per non perdere anche la Corona quando la recuperate. Andate a riposare. Passate la notte nei vostri alloggi. Forse domani potremo dirvi di più._
+ea26501ac8	Il comandante Vibius sospira. _Mi dispiace. So che siete impazienti di trovare la Corona dei Guerrieri Perduti, qualunque cosa sia. Ma non potete partire finché non scopriamo come è sparito l'Occhio, perché la Corona non venga rubata._
+b1f72de267	_Tornate negli alloggi a dormire. Domani forse avremo altre notizie._ Mentre parla, notate che Vibius si massaggia lo stomaco come se avesse dolore. Probabilmente indigestione, per lo stress.
+bb92f509a2	Scossi dagli incubi della notte, tornate nell'ufficio del comandante. È ancora furioso, ma non sembra più spaventato. _Buongiorno. Spero abbiate dormito bene. Abbiamo buone notizie._
+f6910e6dc3	_Sappiamo come i selvaggi sono entrati a rubare l'Occhio. Hanno scavato una galleria. Ci credete? Una galleria nella nostra fortezza. Non immagino a quali poteri si siano rivolti per non farsi scoprire._
+47ac00e3a3	_Purtroppo non potete ancora andare a prendere la Corona. Servite qui. La galleria è lunga e buia, e non sappiamo che nemici ci si nascondano. Serve qualcuno che la esplori e la ripulisca._
+0fa68fb5c1	_E il qualcuno migliore per questo lavoro siete voi, naturalmente. Chi altri manderemmo?_ Sorride, come per una battuta tutta sua. _L'ingresso è in fondo al magazzino nell'angolo nordest del forte._
+b617cfd510	_Esplorate tutta la galleria e assicuratevi che non ci sia niente di ostile. Se c'è, uccidetelo, naturalmente. Fatto questo, potrete proseguire la vostra missione._
+1603a27374	Il comandante Vibius alza lo sguardo quando tornate. _Benvenuti. Siete scesi nella galleria, naturalmente, e vi siete assicurati che non ci sia niente che ci minacci. Giusto?_
+7a3541f1e3	Ammettete di non averlo fatto. Vibius, come prevedevate, si irrita. _E da quando avete l'abitudine di eseguire gli ordini con tanta lentezza e inefficienza? Andate, e non tornate finché il lavoro non è fatto._
+7f550ccf85	Fate a Vibius un rapporto dettagliato sulle gallerie, compreso un racconto colorito e drammatico della battaglia con le creature in fondo. Approva.
+04d4da990a	_Ottimo. Manderò qualche soldato a far crollare la galleria. Voi intanto andate al più presto a cercare la Corona dei Guerrieri Perduti in questo Annwn. Decimus ha detto di sapere qualcosa su come arrivarci._
+54ee2f3f8a	_Se avete parlato con i soldati, avrete sentito che la Valle dell'Ombra è diventata molto ostile. Non siamo ancora riusciti a impedire a Nethergate di recuperare un oggetto, ma abbiamo preoccupato i nostri nemici._
+e879725cb6	_Visto che è così importante che riusciate, abbiamo dell'equipaggiamento speciale per voi. Finora l'abbiamo protetto con certe arti imparate dalla gente del posto._
+879614caa9	_Gli oggetti sono oltre una porta nascosta nella sala del consiglio._ Indica a nord. _Erano riservati alla difesa del forte, ma ora la vostra missione è molto più importante._
+853180c277	_Che il divino Augusto vegli su di voi. Andate a prendere la corona. Ovunque sia._ Posa in silenzio la mano sullo stomaco e fa una smorfia. Vibius sembra soffrire molto.
+eb38f8bf00	Quando entrate nell'ufficio del comandante Vibius, ha l'aria malata. Non solo nel corpo, anche se si tiene lo stomaco: è anche sconvolto. Non serve nemmeno chiedere. Hanno perso la Corona.
+b741977ae5	_Abbiamo perso la Corona. Poco dopo la vostra partenza. Le guardie a cui l'avevate data guardavano a ovest, lontano dal portale. Poi alcuni Briganti sono usciti dal portale alle loro spalle e le hanno colte di sorpresa._
+62cbeef860	_Quel piccolo gruppo di selvaggi ci è sfuggito a ogni passo. Hanno recuperato i tre oggetti che servivano. Ora li useranno per aprire il Portale. Possiamo solo restare qui ad aspettare la fine._
+a4d482f4c7	_Gaius sta ancora cercando di decifrare il resto del patto. Forse troverà un filo di speranza. Tornate nei vostri alloggi e venite domattina. Forse avrò pronto un buon piano di difesa per i nostri ultimi giorni._
+2ed2b1de87	Entrate nell'ufficio e sorprendete il comandante Vibius. Si stringe lo stomaco e dondola avanti e indietro, chiaramente in preda a un dolore atroce.
+09f02d614d	Quando si accorge che lo state guardando in un momento di debolezza, vi aggredisce. _Che state facendo? Vi ho detto di andare nei vostri alloggi! È un ordine!_
+065e182201	Tornate nell'ufficio del comandante. È pallido e ha il volto velato di sudore. Eppure sembra molto più di buon umore di ieri.
+b5b7270e6e	_Buongiorno, guerrieri. Non userò giri di parole: c'è poco tempo. C'è speranza, e viene da due fonti. Primo, Gaius ha finito di decifrare il patto. Dovete andare da lui al più presto._
+f9b7af93e6	_Secondo, ho fatto un sogno. Sì, un sogno. Entravate in una torre. Dietro di voi c'erano tutte le forze del forte, pronte all'attacco. Ho visto tutto. È così che è andata. C'è ancora speranza._
+cdda48d7d2	Ride, un po' troppo forte. Non è un suono rassicurante. Soffre molto. _Questa era la mia visione. Un enorme portale si apriva nell'aria e, come dono alla gente di Nethergate per averlo aperto, l'Impero Romano veniva maledetto._
+de76127316	_Dovete fermarli. Dovete andare alla torre. La Guglia dei Secoli, al centro della Valle dell'Ombra. Così deve essere. La torre. La torre è la nostra speranza. Parlate con Gaius. Ve lo dirà lui. Lui capisce._
+99aec4bde4	Entrate nella sala dei banchetti dei guerrieri e vi trovate davanti al capo Cartumnus, l'enorme e segnato condottiero di Nethergate. Gli mancano un occhio e parecchi denti, e ha dei baffi particolarmente vistosi.
+ee04c4c4df	Una mano poggia sull'enorme spada al fianco. L'altra tiene la catena del suo lupo. Vi osserva mentre entrate, ridacchiando mentre vi valuta.
+d086f761fe	_Bene, bene,_ dice. _Ho saputo che avete avuto qualche scaramuccia con i nostri amici goblin. Un buon inizio. Sembra che non siate deboli come temevamo._
+74ddb35ba1	_Il vostro lavoro è appena cominciato. Avete ricevuto una benedizione. Gli spiriti vi hanno scelti. Mi hanno detto che tutti i presagi indicano i vostri nomi. Siete voi, dicono, che porterete la libertà al nostro popolo._
+a6dfaa8b6f	Alcuni guerrieri brontolano. Li zittisce con un'occhiata. _Il problema è che non sappiamo come accadrà. I sidhe, il popolo fatato, ci hanno chiesto di mandarvi come inviati. Il gettone di bronzo vi farà riconoscere._
+16a0a7797b	_Dovete andare alla Sala in rovina a incontrarli. È a sud di qui, in cima a un'alta collina. Entrate e parlate con me, e vi dirò di più._
+3d713efee2	Quando entrate il capo Cartumnus sta grattando il suo lupo dietro le orecchie. Si alza e vi guarda incuriosito. _Allora? Siete già stati alla Sala in rovina? Cosa dicono?_
+bf056df133	Gli dite che non ci siete ancora stati. _Cosa? A bere? A far baldoria? Lo capiamo, ma ci sono cose più importanti in ballo. Andate alla Sala in rovina. È a sud._ Torna a occuparsi del lupo.
+4fa26f2be5	Notate che i guerrieri vi guardano con invidia. È chiaro che non sopportano che dei novellini ricevano tante attenzioni e tanta gloria.
+e518b19711	Tornate a casa di Cartumnus e gli presentate fieri il patto. Lo guarda, lo capovolge, lo rigira, scuote la testa e dice: _Per me non ha senso._
+1db1cb1a85	Dà il patto a un guerriero e dice: _Portalo a Cerridwen. Senti cosa dice._ Mentre aspettate il ritorno del guerriero, Cartumnus vi offre del buon vino e vi delizia con i racconti delle sue tante straordinarie imprese in battaglia.
+e75023de71	Dopo un'ora il guerriero torna, senza il patto, e parla sottovoce con Cartumnus per qualche istante.
+b3f6aa7647	Il capotribù vi squadra, riflettendo con cura. _Sono un guerriero, non un diplomatico. I segreti non sono affar mio. Eppure non posso dirvi tutto quello che so. Posso dirvi solo questo._
+3e7bb6cdfa	_Al nostro popolo è stata offerta una grande occasione. Potremmo liberare la nostra bella isola dal flagello romano. Per riuscirci dobbiamo solo recuperare tre oggetti particolari e consegnarli a... non posso dire dove._
+6ce682f813	_Prima ci serve una cosa chiamata il Teschio di Pietra. È in un luogo chiamato Goagh-Nar, nell'angolo nordovest della Valle dell'Ombra. Attenti però: Goagh-Nar è la casa delle creature più ripugnanti, i fomoriani._
+3374680dc7	Cartumnus si erge fiero. _Ora abbiamo la nostra occasione! L'occasione di riprenderci il potere e la libertà! Per questo vi mandiamo a Goagh-Nar a rubare il Teschio._
+bda3d374b9	_Noi resteremo qui a molestare i Romani del Forte della Valle dell'Ombra, perché non vi intralcino. Prima però dobbiamo ingraziarci gli dèi. Andate nei vostri alloggi e dormite per la notte._
+cabef5c119	_Domani faremo un sacrificio, e allora la vostra missione potrà davvero cominciare._
+fa7364b6e6	Cartumnus sembra seccato che siate già tornati. _I riti necessari a darvi forza e fortuna nei vostri viaggi non sono ancora compiuti._
+c538a10cb1	_Passate la notte nei vostri alloggi e poi andate alla collina nell'angolo nordest del villaggio. Poi potrete andare a Goagh-Nar e noi potremo cominciare ad attaccare a sud._
+592adc2e4a	Qui nessuno sembra felice di vedervi. Non riescono a staccare gli occhi dai marchi polverosi e indelebili sulle vostre mani. Nessuno incrocia il vostro sguardo. Solo Cartumnus ha il coraggio di affrontarvi.
+997bfa6ddc	_Be',_ dice debolmente, _è una brutta piega. Siete maledetti, e tutti lo vedono. Immagino che avrete vita difficile finché la maledizione non sarà tolta._
+cb9f13fd59	_Io vi parlerò e vi guiderò. È mio dovere. Ma pochi altri qui vi aiuteranno finché la maledizione non sarà tolta._
+216e5f34bf	Riflette. _Un momento. Io non so togliere una maledizione, ma Cerridwen sì. Vive nella capanna a sud di questo recinto. Sa quasi tutto di ombre e maledizioni, anche se di rado ha voglia di aiutare la gente._
+a9d705708e	_Andate a parlarle e continuate le vostre missioni come prima. Buona fortuna._ Indietreggia, come se temesse di essere contagiato.
+0097070a75	Cartumnus scuote la testa. _A quanto pare molti poteri ci si oppongono nel recupero dei tre oggetti. Non importa. Le ricompense sono troppo allettanti per rinunciare._
+6bbe8922ed	_La vostra missione resta la stessa, maledizione o no. Andate a Goagh-Nar, nell'angolo nordovest della Valle dell'Ombra, combattete i fomoriani e portatemi il Teschio di Pietra._
+00208dbe11	Avanzate fieri davanti a Cartumnus, con il pesante e lucido teschio di pietra. Si alza, vi viene incontro e ve lo prende.
+a2cf6f2f4f	Dopo una breve occhiata annuisce e sorride. _Ottimo! Cos'altro potrebbe essere se non l'oggetto che cerchiamo? Ben fatto._ Vi versa boccali di ottimo vino romano e porta via il teschio. Restate a parlare con i guerrieri finché non torna.
+d403f807fa	_Bene,_ tuona quando torna pochi minuti dopo. _Basta riposare. Sarete impazienti di partire per la prossima missione. Il Castello Aethdoc. Non so dove sia, ma è lì che andate._
+5b8713a357	Prende un boccale di vino, ne beve un sorso, si pulisce i baffi e continua. _È nell'angolo sudovest della Valle dell'Ombra. Nascosto, o così dicono. Dovete andarci e riportare una cosa chiamata l'Occhio di Cathrac._
+ae2cbc053e	_A me sembra un po' inquietante. Ma è quello che serve, se le fate devono maledire i Romani come hanno promesso. Chiedete in giro a Nethergate... qualcuno potrebbe saperne di più. Quando trovate l'Occhio, portatelo qui._
+09863ce850	Cartumnus vi guarda dubbioso quando entrate. _Già tornati? Avete l'Occhio di Cathrac?_ Scuotete la testa.
+32c9ec136e	_Non so cosa sia. Probabilmente una gemma o qualcosa del genere. Il patto dice di trovare l'Occhio al Castello Aethdoc. Tutto qui. Ora sbrigatevi!_
+0034747edb	Cartumnus è contento di vedervi tornare. All'inizio. Vi trascina dentro, vi mette in mano boccali di ottimo vino romano d'importazione e vi chiede delle vostre avventure per recuperare l'Occhio di Cathrac.
+facdbac481	Poi vi sfugge che i Romani vi hanno preceduti. All'inizio non sembra arrabbiato. Poi, con un solo gesto fluido, vi fa volare il boccale di mano. Comincia a urlare prima ancora che si schianti contro il muro.
+71bc912fd9	Alla fine la sfuriata contiene più informazioni e meno oscenità. _Sapete cosa significa? Dovremo farvi entrare di nascosto nel Forte della Valle dell'Ombra. Possiamo farlo, ma che potessimo era un segreto._
+839a6d6b52	_Così sapranno che abbiamo una galleria nel loro forte. Avremo perso il nostro segreto prima di poterlo usare davvero! Maledetti loro, maledetti i loro soldati e..._ Si ferma e si prende un attimo per ricomporsi.
+428398e771	_Andate a parlare con Vaughn. Dovrebbe essere al cancello principale. Vi dirà di più sulla galleria. Andate a sud al Forte della Valle dell'Ombra e trovatemi quell'occhio. A qualunque costo._ Frustrato e preoccupato, torna a sedersi.
+432b9b8482	Quando entrate Cartumnus sta spazzolando il pelo del lupo. _Che ci fate di nuovo qui? Andate a parlare con Vaughn, poi andate al Forte della Valle dell'Ombra e trovate l'occhio. E sbrigatevi! Abbiamo meno tempo di quanto pensiate._
+07e2bc5d19	Quando tornate trionfanti con l'Occhio di Cathrac, Cartumnus sembra molto sommesso. Vi fa avvicinare e chiede a bassa voce: _Avete recuperato l'occhio?_ Lo tirate fuori di tasca e glielo date.
+34a7d4eb6e	_Ottimo. Seguirà il Teschio alla Guglia dei Secoli. Dobbiamo parlare piano. Uno degli agenti della regina Cartimandua è qui a ficcanasare. Si chiama Boutell. State lontani da lui e non ditegli niente._
+1d6a89452b	Cartumnus si guarda intorno per assicurarsi che Boutell non sia lì ad ascoltare. _Dovete recuperare un ultimo oggetto. Si chiama la Corona dei Guerrieri Perduti. È..._ Si interrompe, cupo.
+d9c6e0a641	_È ad Annwn. La Terra dei Morti. È lì che dovete andare ora. Io non ne so niente, ma ho sentito che Mugain sì. Chiedetele di Annwn. E state lontani da Boutell!_ Si appoggia allo schienale.
+632615b7be	_Ah, un'altra cosa,_ dice triste. _Per tutto il vostro duro lavoro meritate una ricompensa. Andate a casa mia e guardate nella cassa a nord. Potete prendere quello che c'è dentro._
+2962f8d50b	Cartumnus vi guarda con aria interrogativa, chiedendosi di certo se avete trovato la Corona dei Guerrieri Perduti. Scuotete la testa. Vi fa avvicinare.
+9187fa02c1	_Sbrigatevi,_ sussurra, _e, se non l'avete ancora fatto, chiedete a Mugain di Annwn. Può aiutarvi._
+547cfb9adb	Tornate trionfanti dal capo Cartumnus con la Corona dei Guerrieri Perduti. Dopo essersi assicurato che non ci siano agenti della regina Cartimandua nei paraggi, ve la prende.
+6cf46fd345	_Sono colpito,_ dice serio. _Nessuno di noi pensava che sareste riusciti a recuperare tutti e tre gli oggetti, ma in qualche modo ce l'avete fatta. Vi leggo negli occhi che aspettate la ricompensa. Presto._
+56a48b036a	Si alza ed esce. Pochi minuti dopo torna con una cassetta di legno e ve la porge. Dentro, invece di una ricca ricompensa, trovate l'Occhio di Cathrac e il Teschio di Pietra. _Vi resta solo un'ultima cosa da fare._
+b59a984706	_Il patto dice che, per avere l'aiuto delle fate, dobbiamo portare questi oggetti alla loro torre e aiutarle ad aprire il Portale, qualunque cosa voglia dire. Portateli alla Guglia dei Secoli, proprio al centro della Valle dell'Ombra._
+bb11b1c6f7	_Ah. Per strada potreste avere qualche piccolo scontro. Per aiutarvi ho lasciato qualche oggetto nella cassa a sud della mia capanna. Servitevi, e buona fortuna. Siamo vicinissimi alla vittoria. Non rovinate tutto._
+c62b1cdfe8	Cartumnus vi viene incontro. _Siete ancora qui?_ chiede. _Siamo a un passo dal rispettare la nostra parte del patto e voi state ancora qui a gingillarvi? Sbrigatevi! Andate alla Guglia dei Secoli, al centro della Valle dell'Ombra._
+4569aff205	Sfiniti dall'avventura nella Sala in rovina, vi sdraiate e cercate di dormire.
+c0927be508	Il sonno arriva, ma è un misero riposo. Vi girate e rigirate. Poi, nel cuore della notte, sentite delle voci.
+3b5d4f863d	_Vi osserviamo. Vediamo cosa fate. Vediamo cosa fate ai nostri fratelli._
+b91346a688	_La via per il cuore della Valle è aperta, ma nemmeno lì potete sfuggirci. Siamo sempre accanto a voi._
+eb605b3918	_Viviamo nei vostri sogni, e un giorno vi divoreremo da dentro._
+b3a9cc2bbd	Poi vi svegliate, madidi di sudore. È mattina.
+bc3b258a19	Mentre scivolate nel sonno, tornano gli incubi.
+3bc2aad4d6	Correte per i corridoi di Goagh-Nar, inseguiti da una cosa nera e informe. Mentre vi raggiunge, sentite la voce:
+4572136fc8	_Ci avviciniamo. Istante dopo istante, ci avviciniamo alla vostra mente._
+27e923055c	_Tutto ciò che ottenete possiamo disfarlo. Tutto ciò che prendete possiamo prenderlo._
+751c90a096	_Arrendetevi ora e morite in pace. Agite ancora una volta e divoreremo la vostra anima._
+d9fad8257b	Poi la forma nera vi balza addosso e vi svegliate urlando.
+b08164ea1d	All'alba fate tutti un altro sogno.
+fe1ed0f9d3	Siete in cima a una torre luminosa. Sotto di voi si avvicinano creature strane e ostili di ogni sorta.
+ba5165f07b	Sentite la voce dei sogni precedenti. _Accadrà. Avete fallito._
+f2cc64affb	_Anche se ci trovate, la trappola è pronta. Ci riusciremo. È il nostro destino._
+d59ef3c168	Le creature cominciano a entrare nella torre, una massa ondeggiante e assetata di sangue di fate, folletti e altro.
+55fbbb4741	Arrendendovi, vi gettate giù dalla torre e, proprio quando toccate terra, vi svegliate.
+776624253d	_Non mettermi nello zaino. Dentro si soffoca. E c'è un odore strano._
+b0f5646437	_Lucidami! Sono impolverato!_
+069d1815f9	_Guarda i miei denti! Brillano!_
+25f35dbbc5	_Ahi! Ho ancora le irritazioni!_
+f0cfb90085	_Nella Valle delle Anime c'è un incantesimo delle Arti oscure._
+737e874570	_Sai qual è la cosa migliore dell'essere un teschio? Non lo so neanch'io._
+65cf936944	_Il caffè espresso non l'hanno ancora inventato. Che schifo._
+638c1a6027	_Ho sentito che se non ti adatti finisci teletrasportato in una serie di caverne molto sotto la superficie della Terra. O era un altro gioco?_
+2ca9cb9dba	_Faccio fatica ad aprirmi all'amore incondizionato degli altri._
+35738abce9	_Questa struttura ossea mi fa sembrare grasso?_
+3f308a243b	_Con me non perderai mai la testa. Capito? La testa? Mi faccio morire._
+1806462633	_Dovresti comprare un po' di cera per teschi. Comincio a sembrare opaco._
+d94fe53696	_C'è un passaggio segreto che porta al Sangue di drago. Sotto il Bazar delle Fate, intendo._
+9d9eb4242f	_Portami con più attenzione. Mi irriti!_
+347e68b945	_Sotto il Bazar delle Fate c'è un incantesimo delle Arti oscure._
+fc2fbdd77a	_Nella Valle della Sepoltura c'è un incantesimo delle Arti oscure._
+40340433ff	_Nel Santuario celtico c'è un incantesimo delle Arti oscure._
+e614cae45a	_Nel Labirinto di Spine c'è un incantesimo delle Arti oscure._
+bd4b848b09	_Uccidi innocenti all'aperto e altri verranno a sapere delle tue malefatte._
+f853a8b16e	_Grazie per aver registrato lo shareware. Sei un grande!_
+f61ebb0685	_Lasciami andare e ti esaudirò tre desideri. Scherzavo!_
+c73c2316bb	_Aaaaah!!! Aaaaahhh!!!! Ho un ragno dentro! Toglilo! Toglilo! Mi fa il solletico!_
+961d85bc27	_Guardami! Sono un teschio parlante!_
+2ac4608120	_Scommetto che non hai mai conosciuto un teschio parlante. Sono ricco di calcio!_
+13e9a62f2c	_Non provocare la Palla Felice e Divertente._
+2a8b80414f	_Mmmmm. Mi farei proprio un panino imbottito. Mmmmm._
+69cb39fb46	_Mmmmm. Mi farei proprio un po' di pane fritto dolce. Mmmmm._
+a9a45f7ce9	_Desidero la dolce carezza di un bel teschio femmina._
+e80da10835	_Mi servirebbe un cappello. Un bel cappello. Con le piume o qualcosa del genere. Perché non mi compri un cappello? Se tu fossi il teschio e io il tonto con la spada che va in giro dappertutto, io te lo comprerei._
+b0b661653d	_Perché il teschio ha attraversato la strada? Perché l'hai portato tu! Ah ah! Uccidetemi, vi prego._
+0aafdefe49	_Ehi! Conosco questo posto! C'è qualcosa di bello nascosto dietro la statua di un cavallo!_

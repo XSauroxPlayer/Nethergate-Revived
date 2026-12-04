@@ -1,0 +1,28 @@
+# Aiuto 12: l'editor dei personaggi (resta in inglese nel gioco)
+dd6522ef38	Sezione 9: L'editor dei personaggi
+2e3423ca7e	La Valle dell'Ombra è piena di creature che vorrebbero pestarvi. E alcune, ahimè, sanno pestare sul serio. Per fortuna, quando è proprio necessario, avete dalla vostra l'arma definitiva.
+9e4fc9fb6e	L'editor dei personaggi di Nethergate.
+35c2ffd986	Nella schermata del titolo scegliete Character Editor ed entrerete in un nuovo regno di potere assoluto, dove si possono imbrigliare energie incredibili. Potete dare ai vostri personaggi statistiche più alte, oggetti magici, incantesimi e altre cose carine. (L'editor non è tradotto: i suoi menu e pulsanti restano in inglese.)
+9f56c6ac1f	La schermata principale dell'editor
+814ab21419	Una volta nella schermata principale dell'editor, scegliete Open dal menu File per scegliere una partita salvata. Ora potete modificare quel gruppo quanto vi pare (anche se, con Nethergate non registrato, non potrete usare tutte le funzioni).
+bb5e17afb5	Naturalmente qualcuno pensa che usare un editor dei personaggi sia barare, nella sua forma più pura e più vile. Per fortuna c'è un'opzione che disattiva per sempre l'editor dei personaggi. Nessuno sarà mai, mai più tentato dalla sua malvagità.
+f82d05b2e9	Se invece sapete resistere alla tentazione, ecco le opzioni dell'editor:
+8168734754	Edit Statistics -{0}{1} apre la schermata dei personaggi come se doveste addestrarvi, ma potete spendere tutti i punti abilità che volete per migliorare le abilità.
+505ac3deae	Negli elenchi degli incantesimi e delle ricette di pozioni, ogni incantesimo e ogni ricetta ha un pulsante a destra. Se conoscete quell'incantesimo o quella ricetta, il pulsante è acceso. Se è spento, fateci clic sopra e si accenderà: ora conoscete quell'incantesimo o quella ricetta. Purtroppo non funziona con gli incantesimi delle arti oscure: sono troppo rari e potenti perfino per l'editor dei personaggi.
+7b44cd0ef6	Nella schermata dell'editor potete anche aggiungere e togliere vantaggi e svantaggi. Quando avete finito, premete il pulsante Done.
+3285f96d42	Do Healing -{0}{1} riporta il personaggio in piena salute e toglie lo sfortunatissimo stato di morto, polvere o pietra. Se il personaggio è avvelenato, malato, paralizzato eccetera, cura anche questi stati.
+fae8729f2c	Energize -{0}{1} restituisce tutti i punti magia di un personaggio.
+c1044fcf65	Tutti gli oggetti del personaggio sono elencati sul lato destro della schermata. Per guardare un altro personaggio fate clic sul suo ritratto. Se un oggetto non è identificato, il suo nome è in grassetto: fate clic sul nome per identificarlo.
+d4602d6862	Nell'editor dei personaggi in cima alla schermata ci sono due menu nuovi: Editor e Add Items.
+5de7ef15c7	Il menu Editor:
+3a4b84c12b	Edit Gold -{0}{1} vi permette di stabilire quante monete possiedono i personaggi.
+0512cb9548	Edit Food -{0}{1} vi permette di stabilire quanto cibo possiedono i personaggi.
+833641e167	Uncurse Items -{0}{1} toglie ogni maledizione dagli oggetti che portate.
+f7dd328874	Take Party Out Of Town -{0}{1} se i vostri avventurieri sono in una città e usate questo comando, al prossimo caricamento del salvataggio saranno all'aperto. All'inizio non li vedrete (sono ancora dentro la città): allontanatevi dalla città e li rivedrete.
+1e561f404d	Questa opzione serve nel caso siate rimasti completamente intrappolati in una città senza poter uscire. Se potete, evitate di usarla: saltar fuori dalle città può far prendere alla trama pieghe inattese.
+2b43ace235	Reset Hostile Towns -{0}{1} a volte, se rubate in una città o attaccate qualcuno, la città si arrabbia con voi. Questa opzione fa tornare amichevoli tutte le città arrabbiate e riporta in vita chiunque abbiate ucciso in quelle città.
+b8f9330336	Turn Off Character Editor -{0}{1} se proprio non vi piace avere l'editor dei personaggi tra i piedi, scegliete questa opzione. Dopo una conferma, l'editor verrà disattivato per sempre.
+782ca7b2dc	In realtà c'è un modo segreto per riattivare l'editor se ve ne pentite. Per scoprirlo, guardate la pagina di Nethergate sul nostro sito (http://www.spidweb.com/nethergate).
+e4bbc7025d	Il menu Add Items:
+a819ba7769	Questo menu elenca venti oggetti diversi. Sceglietene uno e verrà dato all'istante al personaggio scelto (fate clic su un ritratto per scegliere un personaggio).
+62f06077e4	Lo scopo della maggior parte degli oggetti è abbastanza ovvio. L'unico oggetto insolito è il Cristallo perforante: quando lo usate, cerca di distruggere tutte le barriere magiche vicine.
